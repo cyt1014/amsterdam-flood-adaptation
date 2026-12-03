@@ -1,0 +1,21 @@
+```{=html}
+<figure class="integrated-matrix-figure">
+  <table class="integrated-matrix caption-top table" data-quarto-disable-processing="true"
+         aria-label="Physical flood impacts by Social Vulnerability Index class">
+    <colgroup><col class="matrix-impact-column"></colgroup>
+    <colgroup span="5"></colgroup>
+    <thead>
+      <tr><th scope="col" rowspan="2">Physical Flood Impact</th><th scope="colgroup" colspan="5">Social Vulnerability (SVI)</th></tr>
+      <tr><th scope="col">Very Low</th><th scope="col">Low</th><th scope="col">Medium</th><th scope="col">High</th><th scope="col">Very High</th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">High Hazard and Exposure</th><td>5</td><td>7</td><td>10</td><td class="matrix-integrated">8</td><td class="matrix-integrated">1</td></tr>
+      <tr><th scope="row">High Exposure Only</th><td>11</td><td>14</td><td>18</td><td class="matrix-exposure">9</td><td class="matrix-exposure">6</td></tr>
+      <tr><th scope="row">High Hazard Only</th><td>15</td><td>11</td><td>13</td><td class="matrix-hazard">11</td><td class="matrix-hazard">8</td></tr>
+      <tr><th scope="row">Neither High</th><td>55</td><td>53</td><td>45</td><td>57</td><td>71</td></tr>
+    </tbody>
+  </table>
+  <figcaption class="figure-caption">FIG. 04.01 — FLOOD IMPACT AND SOCIAL VULNERABILITY MATRIX</figcaption>
+</figure>
+<p class="integrated-matrix-note">89 neighborhoods lack a complete assessment. Of these, 84 have a known physical flood-impact class. Available indicators for all 89 remain accessible on the map.</p>
+```

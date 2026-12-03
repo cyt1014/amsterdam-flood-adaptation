@@ -1,0 +1,326 @@
+---
+title: "Research Framework"
+number-sections: false
+toc-depth: 2
+---
+
+## Research Objectives {.research-framework}
+
+::: {.framework-objectives}
+
+**Where and how should Amsterdam prioritize adaptation to pluvial flooding?**
+
+- Map the depth and extent of modeled surface flooding.
+- Assess confirmed building exposure and relative social vulnerability by neighborhood.
+- Identify where drainage, building protection and community support may be needed.
+
+:::
+
+## Analytical Framework {.research-framework}
+
+Chapter 02 combines its High Exposure Rate with Chapter 01’s Flood Hazard Index to define four physical flood-impact groups. Chapter 04 crosses those groups with Chapter 03’s five SVI levels to identify adaptation priorities.
+
+```{=html}
+<svg class="framework-diagram" viewBox="0 0 900 550" role="img"
+     aria-labelledby="framework-diagram-title framework-diagram-desc">
+  <title id="framework-diagram-title">Amsterdam pluvial flood adaptation research framework</title>
+  <desc id="framework-diagram-desc">Chapter 01 produces the Flood Hazard Index. Chapter 02 produces the High Exposure Rate. Together they define the Physical Flood Impact Classification. Chapter 03 produces the Social Vulnerability Index. Chapter 04 combines the physical classification and SVI to identify hazard-based, exposure-based and integrated priorities and guide differentiated adaptation strategies.</desc>
+  <defs>
+    <marker id="framework-arrow" viewBox="0 0 10 10" refX="9.5" refY="5"
+            markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z"/>
+    </marker>
+  </defs>
+
+  <g class="framework-connections" aria-hidden="true">
+    <path d="M 145 68 V 95"/>
+    <path d="M 450 68 V 95"/>
+    <path d="M 755 68 V 95"/>
+    <path d="M 145 147 V 156 H 230 V 174"/>
+    <path d="M 450 147 V 156 H 365 V 174"/>
+    <path d="M 297 230 V 247 H 370 V 270"/>
+    <path d="M 755 147 V 247 H 530 V 270"/>
+    <path d="M 450 344 V 353 H 145 V 374"/>
+    <path d="M 450 344 V 374"/>
+    <path d="M 450 344 V 353 H 755 V 374"/>
+    <path d="M 145 428 V 456 H 365 V 482"/>
+    <path d="M 450 428 V 482"/>
+    <path d="M 755 428 V 456 H 535 V 482"/>
+  </g>
+
+  <g class="framework-node framework-hazard framework-section-node" transform="translate(12 10)">
+    <rect width="266" height="58" rx="8"/>
+    <text class="framework-chapter" x="133" y="17">01</text>
+    <text x="133" y="48">Pluvial Flood Hazard</text>
+  </g>
+  <g class="framework-node framework-exposure framework-section-node" transform="translate(317 10)">
+    <rect width="266" height="58" rx="8"/>
+    <text class="framework-chapter" x="133" y="17">02</text>
+    <text x="133" y="48">Building Exposure</text>
+  </g>
+  <g class="framework-node framework-vulnerability framework-section-node" transform="translate(622 10)">
+    <rect width="266" height="58" rx="8"/>
+    <text class="framework-chapter" x="133" y="17">03</text>
+    <text x="133" y="48">Social Vulnerability</text>
+  </g>
+
+  <g class="framework-node framework-screen framework-hazard" transform="translate(12 95)">
+    <rect width="266" height="52" rx="8"/>
+    <text x="133" y="33">Flood Hazard Index</text>
+  </g>
+  <g class="framework-node framework-screen framework-exposure" transform="translate(317 95)">
+    <rect width="266" height="52" rx="8"/>
+    <text x="133" y="33">High Exposure Rate</text>
+  </g>
+  <g class="framework-node framework-screen framework-vulnerability" transform="translate(622 95)">
+    <rect width="266" height="52" rx="8"/>
+    <text x="133" y="23">Social Vulnerability<tspan x="133" y="43">Index</tspan></text>
+  </g>
+
+  <g class="framework-node framework-impact" transform="translate(132 174)">
+    <rect width="330" height="56" rx="8"/>
+    <text x="165" y="24">Physical Flood Impact<tspan x="165" y="46">Classification</tspan></text>
+  </g>
+
+  <g class="framework-node framework-priority framework-assessment" transform="translate(275 270)">
+    <rect width="350" height="74" rx="8"/>
+    <text class="framework-chapter" x="175" y="17">04</text>
+    <text x="175" y="47">Integrated Adaptation<tspan x="175" y="67">Assessment</tspan></text>
+  </g>
+
+  <g class="framework-node framework-hazard" transform="translate(12 374)">
+    <rect width="266" height="54" rx="8"/>
+    <text x="133" y="23">Hazard-based<tspan x="133" y="44">Priority Only</tspan></text>
+  </g>
+  <g class="framework-node framework-exposure" transform="translate(317 374)">
+    <rect width="266" height="54" rx="8"/>
+    <text x="133" y="23">Exposure-based<tspan x="133" y="44">Priority Only</tspan></text>
+  </g>
+  <g class="framework-node framework-priority" transform="translate(622 374)">
+    <rect width="266" height="54" rx="8"/>
+    <text x="133" y="34">Integrated Priority</text>
+  </g>
+
+  <g class="framework-node framework-strategies" transform="translate(270 482)">
+    <rect width="360" height="56" rx="8"/>
+    <text x="180" y="27">Differentiated Adaptation<tspan x="180" y="48">Strategies</tspan></text>
+  </g>
+</svg>
+```
+
+## Data Sources {.research-framework}
+
+::::: {.framework-grid .framework-grid-two}
+
+::: {.framework-card .framework-source .data-hazard}
+
+[01]{.framework-marker}
+
+### Pluvial Flood Depth Raster
+
+[Nelen & Schuurmans · Climate Impact Atlas, 2026]{.framework-source-name}
+
+[Raster · 0.5 m × 0.5 m]{.framework-data-type}
+
+Rana model estimates of maximum surface-water depth for 70 mm of rainfall in one hour. Tiles were mosaicked and clipped to Amsterdam for display and neighborhood analysis. [Map documentation](https://www.klimaateffectatlas.nl/nl/waterdiepte-bij-korte-extreme-regen) · [Data download](https://www.klimaateffectatlas.nl/nl/download-data-waterdiepte-bij-hevige-neerslag) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+:::
+
+::: {.framework-card .framework-source .data-exposure}
+
+[02]{.framework-marker}
+
+### Basisregistratie Adressen en Gebouwen (BAG)
+
+[Kadaster via PDOK · November 2026 snapshot]{.framework-source-name}
+
+[Building footprints and attributes]{.framework-data-type}
+
+The Dutch Address and Building Register provides footprints and attributes for selecting eligible buildings, matching exposure scores and aggregating results. [PDOK BAG data service](https://api.pdok.nl/kadaster/bag/ogc/v2?f=html&lang=nl) · [Public Domain Mark 1.0](https://creativecommons.org/publicdomain/mark/1.0/)
+
+:::
+
+::: {.framework-card .framework-source .data-exposure}
+
+[03]{.framework-marker}
+
+### FCAB Pluvial Flood Exposure Score
+
+[Climate Adaptation Services · Climate Impact Atlas, 2026]{.framework-source-name}
+
+[Building-level exposure classes · v20260806]{.framework-data-type}
+
+The Framework for Climate Adaptive Buildings (FCAB) uses the pluvial flood exposure layer, *FCAB omgevingsscore wateroverlast*, for the same rainfall scenario. We link the official scores to BAG and aggregate them by neighborhood. [FCAB methodology](https://www.dgbc.nl/publicaties/framework-climate-adaptive-buildings/) · [Data download](https://www.klimaateffectatlas.nl/nl/download-data-waterdiepte-bij-hevige-neerslag) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+:::
+
+::: {.framework-card .framework-source .data-vulnerability}
+
+[04]{.framework-marker}
+
+### CBS Neighborhoods and Statistics
+
+[Statistics Netherlands (CBS) and the Kadaster · 2024–2025]{.framework-source-name}
+
+[Neighborhood boundaries and population statistics]{.framework-data-type}
+
+CBS and the Kadaster provide the 2025 neighborhood boundaries. CBS January 2025 age shares and preliminary 2024 poverty rates are joined on the same boundaries. [CBS/Kadaster map credit](https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2025) · [2025 boundaries and age shares](https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1) · [CBS poverty series, table 5](https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/wijk-en-buurtstatistieken/tijdreeks-wijk-en-buurtcijfers) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+:::
+
+:::::
+
+### Social Vulnerability Indicator Definitions {#social-vulnerability-indicator-definitions}
+
+| Indicator | Reference period | Population base |
+|---|---|---|
+| Share aged 65 and over | January 2025 | Neighborhood residents |
+| Share under age 15 | January 2025 | Neighborhood residents |
+| People living in poverty | Preliminary 2024 figures | People in private households |
+
+[Third-party software and font notices](licenses/THIRD-PARTY-NOTICES.txt)
+
+## Spatial Data Processing {.research-framework}
+
+::::: {.framework-grid .framework-grid-two}
+
+::: {.framework-card .framework-step .data-hazard}
+
+[01]{.framework-marker}
+
+### Study Area and Coordinate System
+
+Use the Dutch national grid, Amersfoort / RD New (EPSG:28992), for spatial analysis. The study covers 517 CBS 2025 non-water neighborhoods in Amsterdam, including Weesp.
+
+:::
+
+::: {.framework-card .framework-step .data-hazard}
+
+[02]{.framework-marker}
+
+### Raster Zonal Statistics
+
+Mosaic the 0.5 m raster tiles and clip to Amsterdam. Use neighborhood zonal statistics to summarize valid depth cells and count cells meeting each depth threshold. Record valid raster coverage separately.
+
+:::
+
+::: {.framework-card .framework-step .data-exposure}
+
+[03]{.framework-marker}
+
+### Building Scores and Spatial Assignment
+
+Match FCAB records to BAG footprints by building ID. Assign each eligible building to the neighborhood with the largest positive footprint overlap so it contributes to only one neighborhood.
+
+:::
+
+::: {.framework-card .framework-step .data-priority}
+
+[04]{.framework-marker}
+
+### Neighborhood Data Linkage
+
+Join flood, building exposure and social statistics by the CBS neighborhood code (buurtcode). Keep all study neighborhoods and carry forward indicator availability.
+
+:::
+
+:::::
+
+```{=html}
+<dl class="framework-study-details">
+  <div><dt>EPSG:28992</dt><dd>Spatial analysis CRS</dd></div>
+  <div><dt>517 Neighborhoods</dt><dd>CBS study units</dd></div>
+  <div><dt><code>buurtcode</code></dt><dd>Neighborhood join key</dd></div>
+</dl>
+```
+
+## Indicator Construction {#indicators-and-methods .research-framework}
+
+::::: {.framework-grid .framework-grid-three}
+
+::: {.framework-card .framework-indicator .data-hazard}
+
+[H]{.framework-marker}
+
+### Flood Hazard Index {#flood-hazard}
+
+Use the median depth of valid raster cells and the neighborhood area shares flooded to at least 10 cm and 30 cm. Divide flooded area by the full neighborhood polygon area.
+
+Min–max normalize the three indicators to 0–1, then average them with equal weights. [Chapter 01](hazard.qmd)
+
+:::
+
+::: {.framework-card .framework-indicator .data-exposure}
+
+[E]{.framework-marker}
+
+### High Exposure Rate
+
+Divide the confirmed count in the two highest FCAB classes (20–30 cm and above 30 cm) by all eligible buildings, then multiply by 100. Eligible buildings are existing BAG buildings with at least one registered occupancy unit.
+
+Buildings with unknown, unmatched or other unscored values remain in the denominator. The physical classification uses the confirmed rate for neighborhoods with at least one valid score. Counts, building use and construction period support the analysis of intervention scale and building types. [Chapter 02](exposure.qmd)
+
+:::
+
+::: {.framework-card .framework-indicator .data-vulnerability}
+
+[V]{.framework-marker}
+
+### Social Vulnerability Index
+
+Min–max normalize the 65-and-over share, under-15 share and poverty rate using the 428 neighborhoods with all three values. Weight the age shares at 25% each and poverty at 50%.
+
+Use quintiles of the resulting SVI to define five relative classes. Neighborhoods with missing inputs remain unscored. [Chapter 03](vulnerability.qmd)
+
+:::
+
+:::::
+
+### SVI Normalization Ranges {#svi-normalization-ranges}
+
+Min–max normalization subtracts the observed minimum and divides by the observed range. Among the 428 complete neighborhoods, the ranges were 0–52% for residents aged 65 and over, 0–40% for residents under 15 and 0–26.2% for people living in poverty.
+
+## Integrated Assessment {#adaptation-priority-assessment .research-framework}
+
+For the 512 neighborhoods with usable values for both physical indicators, Chapter 02 identifies high values at or above each P80 cutoff. The displayed cutoffs are **0.30306** for FHI and **30.78%** for High Exposure Rate. The classification uses full precision.
+
+The four physical groups are High Hazard and Exposure, High Exposure Only, High Hazard Only and Neither High. Chapter 04 combines them with the saved SVI classes.
+
+| Final classification | Assignment rule |
+|---|---|
+| Integrated Priority | Both physical indicators are high and SVI is High or Very High. |
+| Exposure-based Priority Only | Exposure alone is high and SVI is High or Very High. |
+| Hazard-based Priority Only | Hazard alone is high and SVI is High or Very High. |
+| Other Assessed | All three indicators are available and no priority rule is met. |
+| Incomplete Assessment | At least one indicator is unavailable. Known values are retained. |
+
+The assessment identifies 43 priority neighborhoods among the 428 with complete data. The building counts shown in Chapter 04 describe the scale of potential work.
+
+[Explore the assessment in Chapter 04](priority.qmd){.btn .btn-outline-primary}
+
+## Sensitivity Analysis {.research-framework}
+
+::::: {.framework-grid .framework-grid-two}
+
+::: {.framework-card .framework-step .data-hazard}
+
+[01]{.framework-marker}
+
+### Flood Hazard Index
+
+Chapter 01 compares the equal-weight baseline with three scenarios that give 60% weight to median depth, area flooded to at least 10 cm or area flooded to at least 30 cm, respectively. Twelve neighborhoods appear in the top 15 under all four scenarios. [FHI sensitivity analysis](hazard.qmd#sensitivity-analysis)
+
+:::
+
+::: {.framework-card .framework-step .data-vulnerability}
+
+[03]{.framework-marker}
+
+### Social Vulnerability Index
+
+Chapter 03 compares the baseline, equal-weight, demographic-focused and economic-focused scenarios across the same 428 neighborhoods. Spearman rank correlations with the baseline range from 0.778 to 0.844 for the alternatives. Three neighborhoods appear in the top 15 under all four schemes. [SVI sensitivity analysis](vulnerability.qmd#sensitivity-analysis)
+
+:::
+
+:::::
+

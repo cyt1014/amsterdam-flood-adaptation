@@ -1,0 +1,131 @@
+---
+title: "Prioritizing Urban Flood Adaptation in Amsterdam"
+subtitle: "A Spatial Analysis of Pluvial Flood Risk, Building Exposure, and Social Vulnerability"
+author: "Victoria Zeng and Johnny Chen"
+toc: false
+---
+
+::: {.hero-section}
+
+## Where and how should Amsterdam prioritize urban flood adaptation?
+
+Extreme rainfall presents growing challenges for urban
+environments. In Amsterdam, the spatial distribution of
+flood hazard, building exposure, and social vulnerability
+creates uneven adaptation needs across neighborhoods.
+
+The study examines where adaptation is most needed and how responses can
+address the different needs of Amsterdam's neighborhoods.
+
+[Explore Adaptation Priorities](priority.qmd){.btn .btn-primary}
+
+:::
+
+## Explore the Analysis
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .indicator-card .hazard-card}
+
+### Pluvial Flood Hazard {#flood-hazard}
+
+Identifies the intensity and spatial extent of
+surface-water flooding under an extreme rainfall
+scenario.
+
+[Explore Pluvial Flood Hazard](hazard.qmd)
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .indicator-card .exposure-card}
+
+### Building Exposure
+
+Examines the exposure of the built environment
+to potential flooding.
+
+[Explore Building Exposure](exposure.qmd)
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .indicator-card .vulnerability-card}
+
+### Social Vulnerability
+
+Examines socioeconomic conditions that may influence
+communities' capacity to prepare for, respond to,
+and recover from flooding.
+
+[Explore Social Vulnerability](vulnerability.qmd)
+
+:::
+
+:::
+
+## Study Area
+
+::::: {.grid}
+
+:::: {.g-col-12 .g-col-md-4}
+
+The study focuses on the municipality of Amsterdam. It uses 517 CBS neighborhoods
+(*buurten*) as the spatial unit of analysis, excluding two records classified as water.
+
+::::
+
+:::: {.g-col-12 .g-col-md-8}
+
+<img class="img-fluid" src="outputs/hazard/study_area.png" alt="Map of the 517 study neighborhoods in the municipality of Amsterdam">
+
+::: {.figure-caption}
+FIG. 01 — AMSTERDAM STUDY AREA / 517 NEIGHBORHOODS
+:::
+
+::::
+
+:::::
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .stat-card}
+
+### 517
+
+Neighborhoods
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .stat-card}
+
+### 70 mm / 1 h
+
+Rainfall Scenario
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .stat-card}
+
+### 3
+
+Analytical Dimensions
+
+:::
+
+:::
+
+## From Spatial Analysis to Planning Decisions
+
+Explore the research design and how the assessment translates the analysis
+into differentiated priorities for flood adaptation.
+
+[View Research Framework](methodology.qmd){.btn .btn-outline-primary}
+
+[Explore Adaptation Priorities](priority.qmd){.btn .btn-outline-primary}
+
+---
+
+**MUSA 5500 — Geospatial Data Science in Python**
+
+Weitzman School of Design
+
+University of Pennsylvania | Fall 2026

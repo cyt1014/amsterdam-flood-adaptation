@@ -1,0 +1,84 @@
+---
+title: "Integrated Adaptation Priority"
+subtitle: "Connecting flood hazard, building exposure and social vulnerability"
+toc: true
+include-in-header:
+  text: '<link rel="stylesheet" href="outputs/priority/integrated-priority.css">'
+---
+
+::: {.chapter-label .chapter-theme-priority}
+
+SPATIAL ANALYSIS / CHAPTER 04
+
+:::
+
+::: {.chapter-introduction}
+::: {.chapter-number}
+04
+:::
+
+### Which neighborhoods need flood adaptation, and what kinds of support should they receive? {.unlisted .unnumbered}
+
+The physical flood-impact groups from Chapter 02 describe where surface flooding or building exposure is high. We combine these groups with the social vulnerability levels from Chapter 03 to identify neighborhoods that may need both physical improvements and additional support.
+
+:::
+
+## 04.1 Integrated Assessment
+
+The matrix crosses the four physical flood-impact groups with the five existing SVI levels. The six shaded cells identify the priority groups. Dark blue marks the neighborhoods where high flood hazard, high exposure and High or Very High SVI coincide.
+
+{{< include _integrated-assessment-matrix.qmd >}}
+
+Among the 428 neighborhoods with complete assessments, 43 meet a priority criterion. The High and Very High SVI cells contain 9 neighborhoods with both physical indicators high, 15 with high exposure only and 19 with high hazard only.
+
+## 04.2 Integrated Adaptation Priority
+
+Filter the table by priority type, or select a neighborhood on the map or in the table to highlight it in both. The table reports the number of highly exposed buildings to describe the scale of potential work.
+
+<iframe class="chapter-explorer integrated-priority-dashboard" title="Interactive map and table of integrated flood adaptation priorities" loading="lazy" scrolling="no" src="outputs/priority/integrated-priority.html"></iframe>
+
+::: {.figure-caption}
+FIG. 04.02 — INTEGRATED ADAPTATION PRIORITIES
+:::
+
+The nine integrated priorities include four neighborhoods in Burgwallen-Nieuwe Zijde and two in Museumkwartier. Exposure-based priorities include parts of Jordaan and Nieuwmarkt/Lastage. Hazard-based priorities are more dispersed, reaching Slotermeer-Noordoost, IJplein/Vogelbuurt, southeastern Amsterdam and Weesp. The patterns point to different locations for building protection, surface-water interventions and community support.
+
+## 04.3 Planning Recommendations
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .indicator-card .integrated-strategy-integrated}
+### Integrated Priority {.unlisted .unnumbered}
+
+Coordinate drainage and surface-water storage with building-level protection. Pair physical improvements with accessible warnings, emergency assistance and targeted recovery support.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .indicator-card .integrated-strategy-exposure}
+### Exposure-based Priority Only {.unlisted .unnumbered}
+
+Assess building entrances, ground floors and critical services for flood protection. Provide practical advice, retrofit assistance and recovery support to residents and building owners.
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .indicator-card .integrated-strategy-hazard}
+### Hazard-based Priority Only {.unlisted .unnumbered}
+
+Investigate drainage bottlenecks, surface-water storage and safe routes through public space. Work with residents to identify access and mobility needs and plan emergency assistance.
+
+:::
+
+:::
+
+## 04.4 Limitations
+
+Priorities depend on a single rainfall scenario, two relative P80 cutoffs and the existing SVI classes. Missing FCAB scores and incomplete social data limit the assessment. Site investigations and community consultation are needed before choosing interventions.
+
+::: {.chapter-nav}
+
+[Previous Chapter — Social Vulnerability](vulnerability.qmd){.btn .btn-outline-primary}
+
+[View the classification rules](methodology.qmd#adaptation-priority-assessment){.btn .btn-outline-primary}
+
+:::
+

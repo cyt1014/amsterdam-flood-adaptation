@@ -1,0 +1,198 @@
+---
+title: "Building Exposure"
+subtitle: "Where intense rainfall affects the built environment"
+toc: true
+---
+
+::: {.chapter-label .chapter-theme-exposure}
+
+SPATIAL ANALYSIS / CHAPTER 02
+
+:::
+
+::: {.chapter-introduction}
+
+::: {.chapter-number}
+02
+:::
+
+### Which neighborhoods have the greatest building exposure to flooding? {.unlisted .unnumbered}
+
+Flood hazard describes where surface flooding may be severe. The building exposure rate measures the share of eligible buildings with confirmed high exposure.
+
+This chapter compares exposure rates and counts across neighborhoods, building uses and construction periods. It identifies priorities for building protection and concludes by examining where high flood hazard and high building exposure coincide.
+
+:::
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .stat-card}
+
+### 137,685 {.unlisted .unnumbered}
+
+Eligible Buildings
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .stat-card}
+
+### 16,869 {.unlisted .unnumbered}
+
+Confirmed High-Exposure Buildings
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .stat-card}
+
+### 12.25%–13.69% {.unlisted .unnumbered}
+
+Estimated High-Exposure Rate Range
+
+:::
+
+:::
+
+Buildings are classified as highly exposed when modeled water depths around them reach or exceed 20 cm under the 70 mm/h rainfall scenario. Exposure is assessed using both the number and proportion of highly exposed buildings.
+
+```{=html}
+<div class="single-map-display">
+  <figure class="single-map-figure">
+    <div class="single-map-viewport">
+      <img src="outputs/exposure/exposure-rate.svg" width="3020" height="1590"
+           alt="Confirmed high building exposure rates across Amsterdam. Five unevaluated neighborhoods are gray."
+           decoding="async">
+    </div>
+    <figcaption class="figure-caption">FIG. 02.01 — HIGH BUILDING EXPOSURE RATE</figcaption>
+  </figure>
+  <p class="single-map-reading">Higher building exposure rates are visible in parts of central Amsterdam, contrasting with the large, continuous flood patches observed along the urban periphery in Chapter 01.</p>
+  <a class="single-map-fullsize" href="outputs/exposure/exposure-rate.svg">View the full-size map and legend</a>
+</div>
+```
+
+## 02.1 Exposure by Building Use
+
+To understand how flooding may affect different urban functions, we compare high-exposure rates and building counts across different building uses.
+
+::::: {.grid}
+
+:::: {.g-col-12 .g-col-md-6}
+
+::: {.chapter-figure}
+
+<img src="outputs/exposure/use-rates.svg" alt="Ranked bar chart with accommodation and offices showing the highest confirmed exposure shares" loading="lazy">
+
+::: {.figure-caption}
+FIG. 02.02 — EXPOSURE RATE BY BUILDING USE
+:::
+
+:::
+
+::::
+
+:::: {.g-col-12 .g-col-md-6}
+
+::: {.chapter-figure}
+
+<img src="outputs/exposure/use-counts.svg" alt="Ranked bar chart with residential buildings showing the largest confirmed exposure count" loading="lazy">
+
+::: {.figure-caption}
+FIG. 02.03 — EXPOSURE COUNT BY BUILDING USE
+:::
+
+:::
+
+::::
+
+:::::
+
+Accommodation and office buildings have the highest confirmed exposure rates (38.58% and 30.88%). Residential buildings have the lowest exposure rate but the largest number of highly exposed buildings (14,774), reflecting their dominant share of the building stock.
+
+## 02.2 Exposure by Construction Period
+
+We further examine building exposure by construction period to understand how flooding may affect Amsterdam's historic built environment.
+
+::::: {.grid .exposure-age-figures}
+
+:::: {.g-col-12 .g-col-md-6}
+
+::: {.chapter-figure}
+
+<img src="outputs/exposure/construction-period.svg" alt="Bar chart showing the highest confirmed exposure share among buildings constructed before 1900" loading="lazy">
+
+::: {.figure-caption}
+FIG. 02.04 — EXPOSURE RATE BY CONSTRUCTION PERIOD
+:::
+
+[The Unknown category contains 169 buildings.]{.small .text-body-secondary}
+
+:::
+
+::::
+
+:::: {.g-col-12 .g-col-md-6}
+
+::: {.chapter-figure}
+
+<img src="outputs/exposure/historic-buildings.svg" alt="Map showing the concentration of highly exposed pre-1900 buildings in central Amsterdam" loading="lazy">
+
+::: {.figure-caption}
+FIG. 02.05 — HIGHLY EXPOSED PRE-1900 BUILDINGS
+:::
+
+:::
+
+::::
+
+:::::
+
+Buildings constructed before 1900 have the highest confirmed exposure rate (40.50%), with 6,657 highly exposed buildings concentrated primarily in central Amsterdam. This highlights the importance of considering historic building preservation in flood adaptation planning.
+
+## 02.3 Building Exposure and Protection Priority
+
+Select a construction period to compare exposure rates and counts across neighborhoods. **Highlight Protection Priority** switches to **All Buildings** and shows neighborhoods that meet or exceed both 80th-percentile cutoffs, **30.78% confirmed high exposure** and **53 confirmed highly exposed buildings**. These cutoffs are based on the 512 neighborhoods with valid FCAB scores. In this mode, **Show Historic Building Focus** highlights neighborhoods identified by the pre-1900 building screen.
+
+<iframe class="chapter-explorer exposure-dashboard" title="Interactive building exposure and protection priority map and scatterplot" loading="lazy" scrolling="no" src="outputs/exposure/neighborhood-explorer.html"></iframe>
+
+::: {.figure-caption}
+FIG. 02.06 — BUILDING EXPOSURE AND PROTECTION PRIORITY
+:::
+
+Neighborhoods with similar exposure rates can have very different numbers of highly exposed buildings. The highest confirmed counts are in Bloemgrachtbuurt (321), Felix Meritisbuurt (297) and Weteringbuurt (286).
+
+The 61 neighborhoods meeting both cutoffs cluster around Burgwallen, Jordaan and the canal belt, with further concentrations in Museumkwartier and De Pijp. Together they contain 8,327 confirmed highly exposed buildings, or 49.4% of the citywide total in the study.
+
+Historic building exposure shows where flood protection may need to be coordinated with building preservation.
+
+[Open the interactive figure in a separate tab](outputs/exposure/neighborhood-explorer.html){target="_blank" rel="noopener"}
+
+## 02.4 Flood Hazard and Building Exposure
+
+This comparison identifies where relatively severe surface flooding and high building exposure occur together under the study rainfall scenario. A neighborhood is high on an indicator if it meets or exceeds that indicator's 80th percentile, calculated among the 512 neighborhoods with both measures available. Select a neighborhood on the map or scatterplot to highlight it in both.
+
+<iframe class="chapter-explorer hazard-exposure-dashboard" title="Interactive map and scatterplot comparing flood hazard and building exposure" loading="lazy" scrolling="no" src="outputs/exposure/hazard-exposure.html"></iframe>
+
+::: {.figure-caption}
+FIG. 02.07 — FLOOD HAZARD AND BUILDING EXPOSURE
+:::
+
+The **33 neighborhoods with both high hazard and high exposure** show where relatively severe surface flooding and high building exposure coincide. They cluster around Burgwallen-Nieuwe Zijde, Jordaan, the southern canal belt and Museumkwartier. Another 70 neighborhoods have high hazard only, and 70 have high exposure only. The weak correlations and the differences between these groups show why both measures are useful when identifying where surface flooding and exposure of buildings warrant attention.
+
+## 02.5 Limitations
+
+This assessment measures potential building exposure under a single rainfall scenario. It does not estimate indoor flooding, structural damage, or repair costs. Exposure rates may also be sensitive to small building counts.
+
+Unknown FCAB scores introduce additional uncertainty. The lower exposure bound includes only confirmed high-exposure buildings, while the upper bound assumes all buildings with unknown scores are highly exposed. Both use all eligible buildings as the denominator.
+
+This uncertainty is particularly relevant in Weesp, where lower score coverage (87.58%) results in a wider exposure range of 3.00%–15.41%.
+
+---
+
+Flood hazard and building exposure show where surface flooding and building protection may warrant attention. Chapter 03 turns to social vulnerability to examine which communities may need more support preparing for, responding to and recovering from flooding.
+
+::: {.chapter-nav}
+
+[Previous Chapter — Pluvial Flood Hazard](hazard.qmd){.btn .btn-outline-primary}
+
+[Next Chapter — Social Vulnerability](vulnerability.qmd){.btn .btn-outline-primary}
+
+:::

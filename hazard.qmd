@@ -1,0 +1,297 @@
+---
+title: "Pluvial Flood Hazard"
+subtitle: "Mapping the intensity and spatial extent of surface flooding"
+toc: true
+---
+
+::: {.chapter-label .chapter-theme-hazard}
+SPATIAL ANALYSIS / CHAPTER 01
+:::
+
+::: {.hazard-introduction}
+
+::: {.chapter-number}
+01
+:::
+
+### Where is pluvial flood hazard greatest? {.unlisted .unnumbered}
+
+This chapter examines the depth and spatial extent of modeled surface flooding across Amsterdam's 517 study neighborhoods under a rainfall scenario of 70 mm in one hour.
+
+The aim is to identify neighborhoods with relatively high flood hazard using a composite Flood Hazard Index, providing spatial context for the subsequent assessment of building exposure and social vulnerability.
+
+:::
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4 .stat-card}
+
+### 70 mm/h
+
+Rainfall Scenario
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .stat-card}
+
+### 0.5 m
+
+Raster Resolution
+
+:::
+
+::: {.g-col-12 .g-col-md-4 .stat-card}
+
+### 517
+
+Study Neighborhoods
+
+:::
+
+:::
+
+```{=html}
+<div class="hazard-map-display">
+<figure id="hazard-opening-map" class="hazard-opening-map">
+  <div class="hazard-map-viewport">
+    <img src="outputs/hazard/flood_depth_p95.png"
+         srcset="outputs/hazard/flood_depth_p95_1440.png 1440w, outputs/hazard/flood_depth_p95.png 3020w"
+         sizes="(min-width: 1440px) 1175px, (min-width: 992px) calc(100vw - 270px), calc(100vw - 3rem)"
+         width="3020" height="1590" alt="Modeled surface-water depths in Amsterdam under 70 mm of rainfall in one hour, with depths at and above the 0.329 m display cutoff shown in the darkest blue and labeled at or above 0.33 m">
+  </div>
+  <figcaption class="figure-caption">
+    FIG. 01.01 — PLUVIAL FLOOD DEPTH DISTRIBUTION
+    <a class="hazard-map-fullsize" href="outputs/hazard/flood_depth_p95.png">View the full-size map and legend</a>
+  </figcaption>
+</figure>
+<p id="flood-depth-distribution" class="hazard-map-reading">Flooding appears in large, continuous patches along the urban periphery, while the city center exhibits smaller, scattered concentrations.</p>
+</div>
+```
+
+## 01.1 Neighborhood-Level Flood Indicators
+
+Flood hazard is evaluated through both the intensity
+and spatial extent of identified flooding.
+
+### Median Flood Depth {#flood-intensity}
+
+```{=html}
+<iframe
+    id="hazard-median-depth"
+    class="chapter-map-frame"
+    title="Median flood depth in centimeters by neighborhood"
+    src="outputs/hazard/median_flood_depth.html"
+    height="620">
+</iframe>
+<script>
+(() => {
+  const expectedOrigin = location.protocol === 'file:' ? 'null' : location.origin;
+  window.addEventListener('message', event => {
+    if (event.origin !== expectedOrigin || event.data?.type !== 'amsterdam-single-map-height') return;
+    const height = event.data.height;
+    if (!Number.isFinite(height) || height < 100 || height > 2000) return;
+    for (const frame of document.querySelectorAll('iframe.chapter-map-frame')) {
+      if (event.source === frame.contentWindow) frame.style.height = height + 'px';
+    }
+  });
+})();
+</script>
+```
+
+::: {.figure-caption}
+FIG. 01.02 — MEDIAN FLOOD DEPTH
+:::
+
+While large, continuous flood patches are visible along the urban periphery, relatively high median flood depths are also concentrated in parts of the historic city center. This suggests that flooding in central Amsterdam can be relatively deep despite its fragmented spatial distribution, highlighting the importance of assessing flood depth and spatial extent separately.
+
+### Spatial Extent
+
+Median flood depth describes how deep the water is but does not indicate how much of a neighborhood is flooded. To measure spatial extent, we calculate the percentage of each neighborhood’s total polygon area where modeled water depth reaches or exceeds 10, 20, and 30 cm. These thresholds allow us to compare the extent of flooding at different levels of severity.
+
+```{=html}
+<iframe
+    id="hazard-threshold-comparison"
+    class="chapter-explorer"
+    title="Flooded share of neighborhood polygon area at 10, 20, and 30 cm"
+    src="outputs/hazard/flood_area_thresholds.html"
+    width="100%"
+    height="360"
+    style="height:360px;display:block;">
+</iframe>
+<script>
+(() => {
+  if (location.protocol !== 'file:') return;
+  const frame = document.getElementById('hazard-threshold-comparison');
+  window.addEventListener('message', event => {
+    const height = event.data?.height;
+    if (event.source === frame.contentWindow && event.origin === 'null'
+        && event.data?.type === 'amsterdam-explorer-height'
+        && Number.isFinite(height) && height >= 100 && height <= 4000) {
+      frame.style.height = Math.ceil(height + 2) + 'px';
+    }
+  });
+})();
+</script>
+```
+
+::: {.figure-caption}
+FIG. 01.03 — FLOODED SHARE OF NEIGHBORHOOD POLYGON AREA AT 10, 20, AND 30 CM
+:::
+
+At the 10 cm threshold, neighborhoods with relatively high flooded-area shares are widely distributed across both the city center and urban periphery. As the depth threshold increases, flooding becomes more localized, revealing differences in the extent of deeper flooding across neighborhoods. These spatial patterns complement the median flood depth map and provide a more comprehensive understanding of flood hazard.
+
+### Explore Flood Indicators
+
+```{=html}
+<iframe
+    class="chapter-map-frame"
+    title="Interactive neighborhood map and linked Top 15 ranking for five flood indicators"
+    src="outputs/hazard/flood_indicator_dashboard.html"
+    height="620">
+</iframe>
+```
+
+::: {.figure-caption}
+FIG. 01.04 — INTERACTIVE FLOOD INDICATORS
+:::
+
+The interactive dashboard allows users to switch between flood indicators, compare spatial patterns and neighborhood rankings, and explore individual neighborhoods through linked maps and charts. Changes in neighborhood rankings across indicators highlight the importance of combining multiple indicators to assess overall flood hazard.
+
+## 01.2 Indicator Selection
+
+To construct a composite Flood Hazard Index, we examine the correlations between the five flood indicators and select three that capture different dimensions of flood hazard while reducing redundancy.
+
+::::: {.grid .indicator-selection}
+
+:::: {.g-col-12 .g-col-md-7}
+
+<iframe
+    class="chapter-map-frame"
+    title="Correlation between five flood hazard indicators"
+    src="outputs/hazard/correlation_matrix.html"
+    height="350">
+</iframe>
+
+::: {.figure-caption}
+FIG. 01.05 — CORRELATION BETWEEN FLOOD INDICATORS
+:::
+
+::::
+
+:::: {.g-col-12 .g-col-md-5}
+
+**Selected Indicators**
+
+01 — Median Flood Depth
+:   Represents typical flood depth and is less sensitive to extreme values than mean flood depth.
+
+02 — Flooded Area ≥ 10 cm
+:   Captures the broader spatial extent of flooding.
+
+03 — Flooded Area ≥ 30 cm
+:   Captures the extent of deeper flooding. The 20 cm threshold is excluded to reduce redundancy, given its strong correlation with the 30 cm threshold (r = 0.85).
+
+::::
+
+:::::
+
+## 01.3 Composite Flood Hazard Index
+
+### Index Construction
+
+::::: {.grid .fhi-weight-cards}
+
+:::: {.g-col-12 .g-col-md-4}
+
+::: {.stat-card}
+### 33.3%
+
+Median Flood Depth
+:::
+
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+
+::: {.stat-card}
+### 33.3%
+
+Flooded Area ≥ 10 cm
+:::
+
+::::
+
+:::: {.g-col-12 .g-col-md-4}
+
+::: {.stat-card}
+### 33.3%
+
+Flooded Area ≥ 30 cm
+:::
+
+::::
+
+:::::
+
+The three selected indicators are normalized to a common 0–1 scale using Min-Max normalization and combined with equal weights.
+
+For neighborhood $i$, $D_i$ is the median depth of valid water-depth pixels.
+$A_{10,i}$ and $A_{30,i}$ are the shares of its total polygon area flooded to
+at least 10 cm and 30 cm, respectively. The subscript $\mathrm{norm}$ denotes
+a normalized value.
+
+$$
+H_i = \frac{D_{i,\mathrm{norm}} + A_{10,i,\mathrm{norm}} + A_{30,i,\mathrm{norm}}}{3}
+$$
+
+The index uses a 0–1 scale, with higher
+values indicating greater relative flood hazard.
+
+### Composite Flood Hazard Results
+
+```{=html}
+<iframe
+    class="chapter-map-frame"
+    title="Linked composite Flood Hazard Index map and Top 15 neighborhood ranking"
+    src="outputs/hazard/fhi_dashboard.html"
+    height="550">
+</iframe>
+```
+
+::: {.figure-caption}
+FIG. 01.06 — COMPOSITE FLOOD HAZARD INDEX AND TOP 15 NEIGHBORHOODS
+:::
+
+High-hazard neighborhoods are distributed across both the historic city center and the urban periphery. The composite index captures areas where different combinations of flood depth and spatial extent contribute to relatively high flood hazard.
+
+## 01.4 Sensitivity Analysis
+
+To evaluate the stability of the Flood Hazard Index, we compare four weighting scenarios, including the equal-weight baseline and three scenarios emphasizing different flood indicators.
+
+```{=html}
+<figure class="sensitivity-comparison">
+  <div class="sensitivity-panels">
+    <iframe class="chapter-map-frame"
+        title="Weighting scenarios for the Flood Hazard Index"
+        src="outputs/hazard/scenario_weights.html"
+        height="325"></iframe>
+    <iframe class="chapter-map-frame"
+        title="Neighborhoods in the top 15 under all four weighting scenarios"
+        src="outputs/hazard/ranking_stability.html"
+        height="480"></iframe>
+  </div>
+  <figcaption class="figure-caption">FIG. 01.07 — WEIGHTING SCENARIOS AND RANKING STABILITY</figcaption>
+</figure>
+```
+
+Despite changes in indicator weights, 12 neighborhoods consistently rank among the top 15 across all four scenarios, indicating relatively stable results under the tested weighting assumptions.
+
+**Limitations**
+
+The analysis considers a single rainfall scenario, and missing raster values do not necessarily indicate the absence of flooding. The Flood Hazard Index represents relative flood hazard rather than actual flood losses or annual flood probability.
+
+---
+
+Understanding flood hazard is only the first step. The next chapter examines how flooding affects the built environment across Amsterdam.
+
+[Next Chapter — Building Exposure](exposure.qmd){.btn .btn-outline-primary}

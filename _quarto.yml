@@ -1,0 +1,100 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - methodology.qmd
+    - hazard.qmd
+    - exposure.qmd
+    - vulnerability.qmd
+    - priority.qmd
+  # Dependencies of the six public pages, including files loaded by iframes.
+  resources:
+    - licenses/THIRD-PARTY-NOTICES.txt
+    - outputs/exposure/construction-period.svg
+    - outputs/exposure/construction-periods.js
+    - outputs/exposure/dashboard.css
+    - outputs/exposure/dashboard.js
+    - outputs/exposure/exposure-rate.svg
+    - outputs/exposure/hazard-exposure-data.js
+    - outputs/exposure/hazard-exposure.html
+    - outputs/exposure/hazard-exposure.js
+    - outputs/exposure/historic-buildings.svg
+    - outputs/exposure/neighborhood-explorer.html
+    - outputs/exposure/use-counts.svg
+    - outputs/exposure/use-rates.svg
+    - outputs/hazard/correlation_matrix.html
+    - outputs/hazard/fhi_dashboard.html
+    - outputs/hazard/fhi_dashboard.js
+    - outputs/hazard/flood_area_thresholds.html
+    - outputs/hazard/flood_depth_p95_1440.png
+    - outputs/hazard/flood_depth_p95.png
+    - outputs/hazard/flood_indicator_dashboard.html
+    - outputs/hazard/flood_indicator_dashboard.js
+    - outputs/hazard/median_flood_depth.html
+    - outputs/hazard/ranking_stability.html
+    - outputs/hazard/scenario_weights.html
+    - outputs/hazard/study_area.png
+    - outputs/priority/integrated-priority-data.js
+    - outputs/priority/integrated-priority.css
+    - outputs/priority/integrated-priority.html
+    - outputs/priority/integrated-priority.js
+    - outputs/priority/physical-dashboard-data.js
+    - outputs/priority/priority-dashboard-spec.js
+    - outputs/shared/chapter-theme.css
+    - outputs/shared/frame.js
+    - outputs/shared/linked-neighborhood-charts.js
+    - outputs/shared/single-map.css
+    - outputs/shared/single-map.js
+    - outputs/shared/vega-embed.js
+    - outputs/shared/vega-lite.js
+    - outputs/shared/vega.js
+    - outputs/vulnerability/explorer.css
+    - outputs/vulnerability/map-age-65.svg
+    - outputs/vulnerability/map-poverty.svg
+    - outputs/vulnerability/map-under-15.svg
+    - outputs/vulnerability/neighborhood-explorer.html
+    - outputs/vulnerability/svi-classes.svg
+    - outputs/vulnerability/svi-completeness.svg
+    - outputs/vulnerability/svi-dashboard.js
+    - outputs/vulnerability/svi-top15.svg
+    - outputs/vulnerability/svi-weights.svg
+
+website:
+  title: "Amsterdam Flood Adaptation"
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+      - href: methodology.qmd
+        text: Research Framework
+
+      - text: Spatial Analysis
+        menu:
+          - href: hazard.qmd
+            text: Pluvial Flood Hazard
+          - href: exposure.qmd
+            text: Building Exposure
+          - href: vulnerability.qmd
+            text: Social Vulnerability
+          - href: priority.qmd
+            text: Integrated Adaptation Priority
+
+  page-footer:
+    center: "Victoria Zeng & Johnny Chen | University of Pennsylvania | 2026"
+
+format:
+  html:
+    theme: cosmo
+    css:
+      - styles.css
+      - outputs/shared/chapter-theme.css
+    toc: true
+    page-layout: full
+    grid:
+      body-width: 1080px
+      margin-width: 225px
+    include-after-body:
+      text: '<script defer src="outputs/shared/frame.js"></script>'

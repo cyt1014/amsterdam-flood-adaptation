@@ -1,0 +1,4 @@
+html { overflow: hidden; }
+body { margin: 0; color: #212529; background: #fff; font: 1rem system-ui, sans-serif; }
+#vis.vega-embed { display: flex; justify-content: center; }
+#vis svg { display: block; max-width: 100%; height: auto; }

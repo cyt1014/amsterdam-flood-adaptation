@@ -1,0 +1,78 @@
+/* Chapter accents are shared by the Quarto pages and the standalone dashboards. */
+:root {
+  --chapter-hazard-color: #3978D4;
+  --chapter-exposure-color: #D95F32;
+  --chapter-vulnerability-color: #7950B2;
+  --chapter-priority-color: #25476A;
+}
+
+.chapter-theme-hazard,
+#quarto-content:has(> main > .chapter-label.chapter-theme-hazard) {
+  --chapter-accent: var(--chapter-hazard-color);
+}
+
+.chapter-theme-exposure,
+#quarto-content:has(> main > .chapter-label.chapter-theme-exposure) {
+  --chapter-accent: var(--chapter-exposure-color);
+}
+
+.chapter-theme-vulnerability,
+#quarto-content:has(> main > .chapter-label.chapter-theme-vulnerability) {
+  --chapter-accent: var(--chapter-vulnerability-color);
+}
+
+.chapter-theme-priority,
+#quarto-content:has(> main > .chapter-label.chapter-theme-priority) {
+  --chapter-accent: var(--chapter-priority-color);
+}
+
+#quarto-content:has(> main > .chapter-label[class*="chapter-theme-"]) {
+  & main a[href]:not(.btn, .anchorjs-link) {
+    color: var(--chapter-accent);
+  }
+
+  & #TOC a.active {
+    /* Quarto marks its active contents-link color as important. */
+    color: var(--chapter-accent) !important;
+    border-left-color: var(--chapter-accent);
+  }
+
+  & main .btn-outline-primary {
+    --bs-btn-color: var(--chapter-accent);
+    --bs-btn-border-color: var(--chapter-accent);
+    --bs-btn-hover-color: var(--chapter-accent);
+    --bs-btn-hover-bg: color-mix(in srgb, var(--chapter-accent) 9%, white);
+    --bs-btn-hover-border-color: var(--chapter-accent);
+    --bs-btn-active-color: var(--chapter-accent);
+    --bs-btn-active-bg: color-mix(in srgb, var(--chapter-accent) 16%, white);
+    --bs-btn-active-border-color: var(--chapter-accent);
+  }
+
+  & main a:focus-visible {
+    outline: 2px solid var(--chapter-accent);
+    outline-offset: 3px;
+    box-shadow: none;
+  }
+}
+
+.chapter-dashboard button {
+  color: var(--chapter-accent);
+  border-color: var(--chapter-accent);
+}
+
+.chapter-dashboard button:hover {
+  background: color-mix(in srgb, var(--chapter-accent) 9%, white);
+}
+
+.chapter-dashboard :is(button, select, input):focus-visible {
+  outline: 3px solid var(--chapter-accent);
+  outline-offset: 3px;
+}
+
+.chapter-dashboard input[type="checkbox"] {
+  accent-color: var(--chapter-accent);
+}
+
+.chapter-dashboard #selection-summary[data-selected] {
+  color: var(--chapter-accent);
+}
