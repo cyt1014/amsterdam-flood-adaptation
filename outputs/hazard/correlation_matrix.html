@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="../shared/single-map.css">
+  <script src="../shared/vega.js"></script>
+  <script src="../shared/vega-lite.js"></script>
+  <script src="../shared/vega-embed.js"></script>
+</head>
+<body>
+  <main><div id="vis"></div></main>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300, "stroke": null}, "background": "transparent"}, "layer": [{"mark": {"type": "rect", "stroke": "white"}, "encoding": {"color": {"field": "Correlation", "scale": {"domain": [0, 1], "scheme": "blues"}, "title": "Correlation", "type": "quantitative"}, "tooltip": [{"field": "Indicator 1", "type": "nominal"}, {"field": "Indicator 2", "type": "nominal"}, {"field": "Correlation", "format": ".3f", "type": "quantitative"}], "x": {"field": "Indicator 1", "sort": ["Mean Depth", "Median Depth", "\u2265 10 cm", "\u2265 20 cm", "\u2265 30 cm"], "title": null, "type": "nominal"}, "y": {"field": "Indicator 2", "sort": ["Mean Depth", "Median Depth", "\u2265 10 cm", "\u2265 20 cm", "\u2265 30 cm"], "title": null, "type": "nominal"}}}, {"mark": {"type": "text", "fontSize": 12}, "encoding": {"color": {"condition": {"test": "(datum.Correlation > 0.6)", "value": "white"}, "value": "black"}, "text": {"field": "Correlation", "format": ".2f", "type": "quantitative"}, "tooltip": [{"field": "Indicator 1", "type": "nominal"}, {"field": "Indicator 2", "type": "nominal"}, {"field": "Correlation", "format": ".3f", "type": "quantitative"}], "x": {"field": "Indicator 1", "sort": ["Mean Depth", "Median Depth", "\u2265 10 cm", "\u2265 20 cm", "\u2265 30 cm"], "title": null, "type": "nominal"}, "y": {"field": "Indicator 2", "sort": ["Mean Depth", "Median Depth", "\u2265 10 cm", "\u2265 20 cm", "\u2265 30 cm"], "title": null, "type": "nominal"}}}], "data": {"name": "data-ea18028161d32727bbc33b3a2c2b1a5b"}, "height": 280, "width": 280, "$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "datasets": {"data-ea18028161d32727bbc33b3a2c2b1a5b": [{"Indicator 1": "Mean Depth", "Indicator 2": "Mean Depth", "Correlation": 1.0}, {"Indicator 1": "Mean Depth", "Indicator 2": "Median Depth", "Correlation": 0.7060149074485957}, {"Indicator 1": "Mean Depth", "Indicator 2": "\u2265 10 cm", "Correlation": 0.16340545190494318}, {"Indicator 1": "Mean Depth", "Indicator 2": "\u2265 20 cm", "Correlation": 0.5849649909371817}, {"Indicator 1": "Mean Depth", "Indicator 2": "\u2265 30 cm", "Correlation": 0.7378850432751553}, {"Indicator 1": "Median Depth", "Indicator 2": "Mean Depth", "Correlation": 0.7060149074485957}, {"Indicator 1": "Median Depth", "Indicator 2": "Median Depth", "Correlation": 1.0}, {"Indicator 1": "Median Depth", "Indicator 2": "\u2265 10 cm", "Correlation": 0.537880897599345}, {"Indicator 1": "Median Depth", "Indicator 2": "\u2265 20 cm", "Correlation": 0.7460728225757652}, {"Indicator 1": "Median Depth", "Indicator 2": "\u2265 30 cm", "Correlation": 0.642837665708176}, {"Indicator 1": "\u2265 10 cm", "Indicator 2": "Mean Depth", "Correlation": 0.16340545190494318}, {"Indicator 1": "\u2265 10 cm", "Indicator 2": "Median Depth", "Correlation": 0.537880897599345}, {"Indicator 1": "\u2265 10 cm", "Indicator 2": "\u2265 10 cm", "Correlation": 1.0}, {"Indicator 1": "\u2265 10 cm", "Indicator 2": "\u2265 20 cm", "Correlation": 0.7648393348610001}, {"Indicator 1": "\u2265 10 cm", "Indicator 2": "\u2265 30 cm", "Correlation": 0.4262776366269913}, {"Indicator 1": "\u2265 20 cm", "Indicator 2": "Mean Depth", "Correlation": 0.5849649909371817}, {"Indicator 1": "\u2265 20 cm", "Indicator 2": "Median Depth", "Correlation": 0.7460728225757652}, {"Indicator 1": "\u2265 20 cm", "Indicator 2": "\u2265 10 cm", "Correlation": 0.7648393348610001}, {"Indicator 1": "\u2265 20 cm", "Indicator 2": "\u2265 20 cm", "Correlation": 1.0}, {"Indicator 1": "\u2265 20 cm", "Indicator 2": "\u2265 30 cm", "Correlation": 0.8549697936624447}, {"Indicator 1": "\u2265 30 cm", "Indicator 2": "Mean Depth", "Correlation": 0.7378850432751553}, {"Indicator 1": "\u2265 30 cm", "Indicator 2": "Median Depth", "Correlation": 0.642837665708176}, {"Indicator 1": "\u2265 30 cm", "Indicator 2": "\u2265 10 cm", "Correlation": 0.4262776366269913}, {"Indicator 1": "\u2265 30 cm", "Indicator 2": "\u2265 20 cm", "Correlation": 0.8549697936624447}, {"Indicator 1": "\u2265 30 cm", "Indicator 2": "\u2265 30 cm", "Correlation": 1.0}]}};
+      const main = document.querySelector('main');
+      function sendHeight() {
+        if (window.parent === window) return;
+        const origin = location.protocol === 'file:' ? '*' : location.origin;
+        window.parent.postMessage({
+          type: 'amsterdam-single-map-height',
+          height: Math.ceil(main.getBoundingClientRect().height)
+        }, origin);
+      }
+      new ResizeObserver(sendHeight).observe(main);
+      var embedOpt = {"mode": "vega-lite", "renderer": "svg"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

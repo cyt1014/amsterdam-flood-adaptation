@@ -1,0 +1,247 @@
+[
+  {
+    "objectID": "priority.html",
+    "href": "priority.html",
+    "title": "Integrated Adaptation Priority",
+    "section": "",
+    "text": "SPATIAL ANALYSIS / CHAPTER 04"
+  },
+  {
+    "objectID": "priority.html#integrated-assessment",
+    "href": "priority.html#integrated-assessment",
+    "title": "Integrated Adaptation Priority",
+    "section": "04.1 Integrated Assessment",
+    "text": "04.1 Integrated Assessment\nThe matrix crosses the four physical flood-impact groups with the five existing SVI levels. The six shaded cells identify the priority groups. Dark blue marks the neighborhoods where high flood hazard, high exposure and High or Very High SVI coincide.\n\n  \n    \n    \n    \n      Physical Flood ImpactSocial Vulnerability (SVI)\n      Very LowLowMediumHighVery High\n    \n    \n      High Hazard and Exposure571081\n      High Exposure Only11141896\n      High Hazard Only151113118\n      Neither High5553455771\n    \n  \n  FIG. 04.01 — FLOOD IMPACT AND SOCIAL VULNERABILITY MATRIX\n\n89 neighborhoods lack a complete assessment. Of these, 84 have a known physical flood-impact class. Available indicators for all 89 remain accessible on the map.\nAmong the 428 neighborhoods with complete assessments, 43 meet a priority criterion. The High and Very High SVI cells contain 9 neighborhoods with both physical indicators high, 15 with high exposure only and 19 with high hazard only."
+  },
+  {
+    "objectID": "priority.html#integrated-adaptation-priority",
+    "href": "priority.html#integrated-adaptation-priority",
+    "title": "Integrated Adaptation Priority",
+    "section": "04.2 Integrated Adaptation Priority",
+    "text": "04.2 Integrated Adaptation Priority\nFilter the table by priority type, or select a neighborhood on the map or in the table to highlight it in both. The table reports the number of highly exposed buildings to describe the scale of potential work.\n\n\n\nFIG. 04.02 — INTEGRATED ADAPTATION PRIORITIES\n\nThe nine integrated priorities include four neighborhoods in Burgwallen-Nieuwe Zijde and two in Museumkwartier. Exposure-based priorities include parts of Jordaan and Nieuwmarkt/Lastage. Hazard-based priorities are more dispersed, reaching Slotermeer-Noordoost, IJplein/Vogelbuurt, southeastern Amsterdam and Weesp. The patterns point to different locations for building protection, surface-water interventions and community support."
+  },
+  {
+    "objectID": "priority.html#planning-recommendations",
+    "href": "priority.html#planning-recommendations",
+    "title": "Integrated Adaptation Priority",
+    "section": "04.3 Planning Recommendations",
+    "text": "04.3 Planning Recommendations\n\n\nIntegrated Priority\nCoordinate drainage and surface-water storage with building-level protection. Pair physical improvements with accessible warnings, emergency assistance and targeted recovery support.\n\n\nExposure-based Priority Only\nAssess building entrances, ground floors and critical services for flood protection. Provide practical advice, retrofit assistance and recovery support to residents and building owners.\n\n\nHazard-based Priority Only\nInvestigate drainage bottlenecks, surface-water storage and safe routes through public space. Work with residents to identify access and mobility needs and plan emergency assistance."
+  },
+  {
+    "objectID": "priority.html#limitations",
+    "href": "priority.html#limitations",
+    "title": "Integrated Adaptation Priority",
+    "section": "04.4 Limitations",
+    "text": "04.4 Limitations\nPriorities depend on a single rainfall scenario, two relative P80 cutoffs and the existing SVI classes. Missing FCAB scores and incomplete social data limit the assessment. Site investigations and community consultation are needed before choosing interventions.\n\nPrevious Chapter — Social Vulnerability\nView the classification rules"
+  },
+  {
+    "objectID": "exposure.html",
+    "href": "exposure.html",
+    "title": "Building Exposure",
+    "section": "",
+    "text": "SPATIAL ANALYSIS / CHAPTER 02\nBuildings are classified as highly exposed when modeled water depths around them reach or exceed 20 cm under the 70 mm/h rainfall scenario. Exposure is assessed using both the number and proportion of highly exposed buildings."
+  },
+  {
+    "objectID": "exposure.html#exposure-by-building-use",
+    "href": "exposure.html#exposure-by-building-use",
+    "title": "Building Exposure",
+    "section": "02.1 Exposure by Building Use",
+    "text": "02.1 Exposure by Building Use\nTo understand how flooding may affect different urban functions, we compare high-exposure rates and building counts across different building uses.\n\n\n\n\n\nFIG. 02.02 — EXPOSURE RATE BY BUILDING USE\n\n\n\n\n\n\n\nFIG. 02.03 — EXPOSURE COUNT BY BUILDING USE\n\n\n\n\nAccommodation and office buildings have the highest confirmed exposure rates (38.58% and 30.88%). Residential buildings have the lowest exposure rate but the largest number of highly exposed buildings (14,774), reflecting their dominant share of the building stock."
+  },
+  {
+    "objectID": "exposure.html#exposure-by-construction-period",
+    "href": "exposure.html#exposure-by-construction-period",
+    "title": "Building Exposure",
+    "section": "02.2 Exposure by Construction Period",
+    "text": "02.2 Exposure by Construction Period\nWe further examine building exposure by construction period to understand how flooding may affect Amsterdam’s historic built environment.\n\n\n\n\n\nFIG. 02.04 — EXPOSURE RATE BY CONSTRUCTION PERIOD\n\nThe Unknown category contains 169 buildings.\n\n\n\n\n\n\nFIG. 02.05 — HIGHLY EXPOSED PRE-1900 BUILDINGS\n\n\n\n\nBuildings constructed before 1900 have the highest confirmed exposure rate (40.50%), with 6,657 highly exposed buildings concentrated primarily in central Amsterdam. This highlights the importance of considering historic building preservation in flood adaptation planning."
+  },
+  {
+    "objectID": "exposure.html#building-exposure-and-protection-priority",
+    "href": "exposure.html#building-exposure-and-protection-priority",
+    "title": "Building Exposure",
+    "section": "02.3 Building Exposure and Protection Priority",
+    "text": "02.3 Building Exposure and Protection Priority\nSelect a construction period to compare exposure rates and counts across neighborhoods. Highlight Protection Priority switches to All Buildings and shows neighborhoods that meet or exceed both 80th-percentile cutoffs, 30.78% confirmed high exposure and 53 confirmed highly exposed buildings. These cutoffs are based on the 512 neighborhoods with valid FCAB scores. In this mode, Show Historic Building Focus highlights neighborhoods identified by the pre-1900 building screen.\n\n\n\nFIG. 02.06 — BUILDING EXPOSURE AND PROTECTION PRIORITY\n\nNeighborhoods with similar exposure rates can have very different numbers of highly exposed buildings. The highest confirmed counts are in Bloemgrachtbuurt (321), Felix Meritisbuurt (297) and Weteringbuurt (286).\nThe 61 neighborhoods meeting both cutoffs cluster around Burgwallen, Jordaan and the canal belt, with further concentrations in Museumkwartier and De Pijp. Together they contain 8,327 confirmed highly exposed buildings, or 49.4% of the citywide total in the study.\nHistoric building exposure shows where flood protection may need to be coordinated with building preservation.\nOpen the interactive figure in a separate tab"
+  },
+  {
+    "objectID": "exposure.html#flood-hazard-and-building-exposure",
+    "href": "exposure.html#flood-hazard-and-building-exposure",
+    "title": "Building Exposure",
+    "section": "02.4 Flood Hazard and Building Exposure",
+    "text": "02.4 Flood Hazard and Building Exposure\nThis comparison identifies where relatively severe surface flooding and high building exposure occur together under the study rainfall scenario. A neighborhood is high on an indicator if it meets or exceeds that indicator’s 80th percentile, calculated among the 512 neighborhoods with both measures available. Select a neighborhood on the map or scatterplot to highlight it in both.\n\n\n\nFIG. 02.07 — FLOOD HAZARD AND BUILDING EXPOSURE\n\nThe 33 neighborhoods with both high hazard and high exposure show where relatively severe surface flooding and high building exposure coincide. They cluster around Burgwallen-Nieuwe Zijde, Jordaan, the southern canal belt and Museumkwartier. Another 70 neighborhoods have high hazard only, and 70 have high exposure only. The weak correlations and the differences between these groups show why both measures are useful when identifying where surface flooding and exposure of buildings warrant attention."
+  },
+  {
+    "objectID": "exposure.html#limitations",
+    "href": "exposure.html#limitations",
+    "title": "Building Exposure",
+    "section": "02.5 Limitations",
+    "text": "02.5 Limitations\nThis assessment measures potential building exposure under a single rainfall scenario. It does not estimate indoor flooding, structural damage, or repair costs. Exposure rates may also be sensitive to small building counts.\nUnknown FCAB scores introduce additional uncertainty. The lower exposure bound includes only confirmed high-exposure buildings, while the upper bound assumes all buildings with unknown scores are highly exposed. Both use all eligible buildings as the denominator.\nThis uncertainty is particularly relevant in Weesp, where lower score coverage (87.58%) results in a wider exposure range of 3.00%–15.41%.\n\nFlood hazard and building exposure show where surface flooding and building protection may warrant attention. Chapter 03 turns to social vulnerability to examine which communities may need more support preparing for, responding to and recovering from flooding.\n\nPrevious Chapter — Pluvial Flood Hazard\nNext Chapter — Social Vulnerability"
+  },
+  {
+    "objectID": "methodology.html",
+    "href": "methodology.html",
+    "title": "Research Framework",
+    "section": "",
+    "text": "Where and how should Amsterdam prioritize adaptation to pluvial flooding?\n\nMap the depth and extent of modeled surface flooding.\nAssess confirmed building exposure and relative social vulnerability by neighborhood.\nIdentify where drainage, building protection and community support may be needed."
+  },
+  {
+    "objectID": "methodology.html#research-objectives",
+    "href": "methodology.html#research-objectives",
+    "title": "Research Framework",
+    "section": "",
+    "text": "Where and how should Amsterdam prioritize adaptation to pluvial flooding?\n\nMap the depth and extent of modeled surface flooding.\nAssess confirmed building exposure and relative social vulnerability by neighborhood.\nIdentify where drainage, building protection and community support may be needed."
+  },
+  {
+    "objectID": "methodology.html#analytical-framework",
+    "href": "methodology.html#analytical-framework",
+    "title": "Research Framework",
+    "section": "Analytical Framework",
+    "text": "Analytical Framework\nChapter 02 combines its High Exposure Rate with Chapter 01’s Flood Hazard Index to define four physical flood-impact groups. Chapter 04 crosses those groups with Chapter 03’s five SVI levels to identify adaptation priorities.\n\n  Amsterdam pluvial flood adaptation research framework\n  Chapter 01 produces the Flood Hazard Index. Chapter 02 produces the High Exposure Rate. Together they define the Physical Flood Impact Classification. Chapter 03 produces the Social Vulnerability Index. Chapter 04 combines the physical classification and SVI to identify hazard-based, exposure-based and integrated priorities and guide differentiated adaptation strategies.\n  \n    \n      \n    \n  \n\n  \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n  \n\n  \n    \n    01\n    Pluvial Flood Hazard\n  \n  \n    \n    02\n    Building Exposure\n  \n  \n    \n    03\n    Social Vulnerability\n  \n\n  \n    \n    Flood Hazard Index\n  \n  \n    \n    High Exposure Rate\n  \n  \n    \n    Social VulnerabilityIndex\n  \n\n  \n    \n    Physical Flood ImpactClassification\n  \n\n  \n    \n    04\n    Integrated AdaptationAssessment\n  \n\n  \n    \n    Hazard-basedPriority Only\n  \n  \n    \n    Exposure-basedPriority Only\n  \n  \n    \n    Integrated Priority\n  \n\n  \n    \n    Differentiated AdaptationStrategies"
+  },
+  {
+    "objectID": "methodology.html#data-sources",
+    "href": "methodology.html#data-sources",
+    "title": "Research Framework",
+    "section": "Data Sources",
+    "text": "Data Sources\n\n\n01\n\nPluvial Flood Depth Raster\nNelen & Schuurmans · Climate Impact Atlas, 2026\nRaster · 0.5 m × 0.5 m\nRana model estimates of maximum surface-water depth for 70 mm of rainfall in one hour. Tiles were mosaicked and clipped to Amsterdam for display and neighborhood analysis. Map documentation · Data download · CC BY 4.0\n\n\n\n02\n\nBasisregistratie Adressen en Gebouwen (BAG)\nKadaster via PDOK · November 2026 snapshot\nBuilding footprints and attributes\nThe Dutch Address and Building Register provides footprints and attributes for selecting eligible buildings, matching exposure scores and aggregating results. PDOK BAG data service · Public Domain Mark 1.0\n\n\n\n03\n\nFCAB Pluvial Flood Exposure Score\nClimate Adaptation Services · Climate Impact Atlas, 2026\nBuilding-level exposure classes · v20260806\nThe Framework for Climate Adaptive Buildings (FCAB) uses the pluvial flood exposure layer, FCAB omgevingsscore wateroverlast, for the same rainfall scenario. We link the official scores to BAG and aggregate them by neighborhood. FCAB methodology · Data download · CC BY 4.0\n\n\n\n04\n\nCBS Neighborhoods and Statistics\nStatistics Netherlands (CBS) and the Kadaster · 2024–2025\nNeighborhood boundaries and population statistics\nCBS and the Kadaster provide the 2025 neighborhood boundaries. CBS January 2025 age shares and preliminary 2024 poverty rates are joined on the same boundaries. CBS/Kadaster map credit · 2025 boundaries and age shares · CBS poverty series, table 5 · CC BY 4.0\n\n\n\n\nSocial Vulnerability Indicator Definitions\n\n\n\n\n\n\n\n\nIndicator\nReference period\nPopulation base\n\n\n\n\nShare aged 65 and over\nJanuary 2025\nNeighborhood residents\n\n\nShare under age 15\nJanuary 2025\nNeighborhood residents\n\n\nPeople living in poverty\nPreliminary 2024 figures\nPeople in private households\n\n\n\nThird-party software and font notices"
+  },
+  {
+    "objectID": "methodology.html#spatial-data-processing",
+    "href": "methodology.html#spatial-data-processing",
+    "title": "Research Framework",
+    "section": "Spatial Data Processing",
+    "text": "Spatial Data Processing\n\n\n01\n\nStudy Area and Coordinate System\nUse the Dutch national grid, Amersfoort / RD New (EPSG:28992), for spatial analysis. The study covers 517 CBS 2025 non-water neighborhoods in Amsterdam, including Weesp.\n\n\n\n02\n\nRaster Zonal Statistics\nMosaic the 0.5 m raster tiles and clip to Amsterdam. Use neighborhood zonal statistics to summarize valid depth cells and count cells meeting each depth threshold. Record valid raster coverage separately.\n\n\n\n03\n\nBuilding Scores and Spatial Assignment\nMatch FCAB records to BAG footprints by building ID. Assign each eligible building to the neighborhood with the largest positive footprint overlap so it contributes to only one neighborhood.\n\n\n\n04\n\nNeighborhood Data Linkage\nJoin flood, building exposure and social statistics by the CBS neighborhood code (buurtcode). Keep all study neighborhoods and carry forward indicator availability.\n\n\n\n\n  EPSG:28992Spatial analysis CRS\n  517 NeighborhoodsCBS study units\n  buurtcodeNeighborhood join key"
+  },
+  {
+    "objectID": "methodology.html#indicators-and-methods",
+    "href": "methodology.html#indicators-and-methods",
+    "title": "Research Framework",
+    "section": "Indicator Construction",
+    "text": "Indicator Construction\n\n\nH\n\nFlood Hazard Index\nUse the median depth of valid raster cells and the neighborhood area shares flooded to at least 10 cm and 30 cm. Divide flooded area by the full neighborhood polygon area.\nMin–max normalize the three indicators to 0–1, then average them with equal weights. Chapter 01\n\n\n\nE\n\nHigh Exposure Rate\nDivide the confirmed count in the two highest FCAB classes (20–30 cm and above 30 cm) by all eligible buildings, then multiply by 100. Eligible buildings are existing BAG buildings with at least one registered occupancy unit.\nBuildings with unknown, unmatched or other unscored values remain in the denominator. The physical classification uses the confirmed rate for neighborhoods with at least one valid score. Counts, building use and construction period support the analysis of intervention scale and building types. Chapter 02\n\n\n\nV\n\nSocial Vulnerability Index\nMin–max normalize the 65-and-over share, under-15 share and poverty rate using the 428 neighborhoods with all three values. Weight the age shares at 25% each and poverty at 50%.\nUse quintiles of the resulting SVI to define five relative classes. Neighborhoods with missing inputs remain unscored. Chapter 03\n\n\n\n\nSVI Normalization Ranges\nMin–max normalization subtracts the observed minimum and divides by the observed range. Among the 428 complete neighborhoods, the ranges were 0–52% for residents aged 65 and over, 0–40% for residents under 15 and 0–26.2% for people living in poverty."
+  },
+  {
+    "objectID": "methodology.html#adaptation-priority-assessment",
+    "href": "methodology.html#adaptation-priority-assessment",
+    "title": "Research Framework",
+    "section": "Integrated Assessment",
+    "text": "Integrated Assessment\nFor the 512 neighborhoods with usable values for both physical indicators, Chapter 02 identifies high values at or above each P80 cutoff. The displayed cutoffs are 0.30306 for FHI and 30.78% for High Exposure Rate. The classification uses full precision.\nThe four physical groups are High Hazard and Exposure, High Exposure Only, High Hazard Only and Neither High. Chapter 04 combines them with the saved SVI classes.\n\n\n\n\n\n\n\nFinal classification\nAssignment rule\n\n\n\n\nIntegrated Priority\nBoth physical indicators are high and SVI is High or Very High.\n\n\nExposure-based Priority Only\nExposure alone is high and SVI is High or Very High.\n\n\nHazard-based Priority Only\nHazard alone is high and SVI is High or Very High.\n\n\nOther Assessed\nAll three indicators are available and no priority rule is met.\n\n\nIncomplete Assessment\nAt least one indicator is unavailable. Known values are retained.\n\n\n\nThe assessment identifies 43 priority neighborhoods among the 428 with complete data. The building counts shown in Chapter 04 describe the scale of potential work.\nExplore the assessment in Chapter 04"
+  },
+  {
+    "objectID": "methodology.html#sensitivity-analysis",
+    "href": "methodology.html#sensitivity-analysis",
+    "title": "Research Framework",
+    "section": "Sensitivity Analysis",
+    "text": "Sensitivity Analysis\n\n\n01\n\nFlood Hazard Index\nChapter 01 compares the equal-weight baseline with three scenarios that give 60% weight to median depth, area flooded to at least 10 cm or area flooded to at least 30 cm, respectively. Twelve neighborhoods appear in the top 15 under all four scenarios. FHI sensitivity analysis\n\n\n\n03\n\nSocial Vulnerability Index\nChapter 03 compares the baseline, equal-weight, demographic-focused and economic-focused scenarios across the same 428 neighborhoods. Spearman rank correlations with the baseline range from 0.778 to 0.844 for the alternatives. Three neighborhoods appear in the top 15 under all four schemes. SVI sensitivity analysis"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Prioritizing Urban Flood Adaptation in Amsterdam",
+    "section": "",
+    "text": "Extreme rainfall presents growing challenges for urban environments. In Amsterdam, the spatial distribution of flood hazard, building exposure, and social vulnerability creates uneven adaptation needs across neighborhoods.\nThe study examines where adaptation is most needed and how responses can address the different needs of Amsterdam’s neighborhoods.\nExplore Adaptation Priorities"
+  },
+  {
+    "objectID": "index.html#where-and-how-should-amsterdam-prioritize-urban-flood-adaptation",
+    "href": "index.html#where-and-how-should-amsterdam-prioritize-urban-flood-adaptation",
+    "title": "Prioritizing Urban Flood Adaptation in Amsterdam",
+    "section": "",
+    "text": "Extreme rainfall presents growing challenges for urban environments. In Amsterdam, the spatial distribution of flood hazard, building exposure, and social vulnerability creates uneven adaptation needs across neighborhoods.\nThe study examines where adaptation is most needed and how responses can address the different needs of Amsterdam’s neighborhoods.\nExplore Adaptation Priorities"
+  },
+  {
+    "objectID": "index.html#explore-the-analysis",
+    "href": "index.html#explore-the-analysis",
+    "title": "Prioritizing Urban Flood Adaptation in Amsterdam",
+    "section": "Explore the Analysis",
+    "text": "Explore the Analysis\n\n\nPluvial Flood Hazard\nIdentifies the intensity and spatial extent of surface-water flooding under an extreme rainfall scenario.\nExplore Pluvial Flood Hazard\n\n\nBuilding Exposure\nExamines the exposure of the built environment to potential flooding.\nExplore Building Exposure\n\n\nSocial Vulnerability\nExamines socioeconomic conditions that may influence communities’ capacity to prepare for, respond to, and recover from flooding.\nExplore Social Vulnerability"
+  },
+  {
+    "objectID": "index.html#study-area",
+    "href": "index.html#study-area",
+    "title": "Prioritizing Urban Flood Adaptation in Amsterdam",
+    "section": "Study Area",
+    "text": "Study Area\n\n\nThe study focuses on the municipality of Amsterdam. It uses 517 CBS neighborhoods (buurten) as the spatial unit of analysis, excluding two records classified as water.\n\n\n\n\nFIG. 01 — AMSTERDAM STUDY AREA / 517 NEIGHBORHOODS\n\n\n\n\n\n517\nNeighborhoods\n\n\n70 mm / 1 h\nRainfall Scenario\n\n\n3\nAnalytical Dimensions"
+  },
+  {
+    "objectID": "index.html#from-spatial-analysis-to-planning-decisions",
+    "href": "index.html#from-spatial-analysis-to-planning-decisions",
+    "title": "Prioritizing Urban Flood Adaptation in Amsterdam",
+    "section": "From Spatial Analysis to Planning Decisions",
+    "text": "From Spatial Analysis to Planning Decisions\nExplore the research design and how the assessment translates the analysis into differentiated priorities for flood adaptation.\nView Research Framework\nExplore Adaptation Priorities\n\nMUSA 5500 — Geospatial Data Science in Python\nWeitzman School of Design\nUniversity of Pennsylvania | Fall 2026"
+  },
+  {
+    "objectID": "hazard.html",
+    "href": "hazard.html",
+    "title": "Pluvial Flood Hazard",
+    "section": "",
+    "text": "SPATIAL ANALYSIS / CHAPTER 01"
+  },
+  {
+    "objectID": "hazard.html#neighborhood-level-flood-indicators",
+    "href": "hazard.html#neighborhood-level-flood-indicators",
+    "title": "Pluvial Flood Hazard",
+    "section": "01.1 Neighborhood-Level Flood Indicators",
+    "text": "01.1 Neighborhood-Level Flood Indicators\nFlood hazard is evaluated through both the intensity and spatial extent of identified flooding.\n\nMedian Flood Depth\n\n\n\n\nFIG. 01.02 — MEDIAN FLOOD DEPTH\n\nWhile large, continuous flood patches are visible along the urban periphery, relatively high median flood depths are also concentrated in parts of the historic city center. This suggests that flooding in central Amsterdam can be relatively deep despite its fragmented spatial distribution, highlighting the importance of assessing flood depth and spatial extent separately.\n\n\nSpatial Extent\nMedian flood depth describes how deep the water is but does not indicate how much of a neighborhood is flooded. To measure spatial extent, we calculate the percentage of each neighborhood’s total polygon area where modeled water depth reaches or exceeds 10, 20, and 30 cm. These thresholds allow us to compare the extent of flooding at different levels of severity.\n\n\n\n\nFIG. 01.03 — FLOODED SHARE OF NEIGHBORHOOD POLYGON AREA AT 10, 20, AND 30 CM\n\nAt the 10 cm threshold, neighborhoods with relatively high flooded-area shares are widely distributed across both the city center and urban periphery. As the depth threshold increases, flooding becomes more localized, revealing differences in the extent of deeper flooding across neighborhoods. These spatial patterns complement the median flood depth map and provide a more comprehensive understanding of flood hazard.\n\n\nExplore Flood Indicators\n\n\n\nFIG. 01.04 — INTERACTIVE FLOOD INDICATORS\n\nThe interactive dashboard allows users to switch between flood indicators, compare spatial patterns and neighborhood rankings, and explore individual neighborhoods through linked maps and charts. Changes in neighborhood rankings across indicators highlight the importance of combining multiple indicators to assess overall flood hazard."
+  },
+  {
+    "objectID": "hazard.html#indicator-selection",
+    "href": "hazard.html#indicator-selection",
+    "title": "Pluvial Flood Hazard",
+    "section": "01.2 Indicator Selection",
+    "text": "01.2 Indicator Selection\nTo construct a composite Flood Hazard Index, we examine the correlations between the five flood indicators and select three that capture different dimensions of flood hazard while reducing redundancy.\n\n\n\n\n\nFIG. 01.05 — CORRELATION BETWEEN FLOOD INDICATORS\n\n\n\nSelected Indicators\n\n01 — Median Flood Depth\n\nRepresents typical flood depth and is less sensitive to extreme values than mean flood depth.\n\n02 — Flooded Area ≥ 10 cm\n\nCaptures the broader spatial extent of flooding.\n\n03 — Flooded Area ≥ 30 cm\n\nCaptures the extent of deeper flooding. The 20 cm threshold is excluded to reduce redundancy, given its strong correlation with the 30 cm threshold (r = 0.85)."
+  },
+  {
+    "objectID": "hazard.html#composite-flood-hazard-index",
+    "href": "hazard.html#composite-flood-hazard-index",
+    "title": "Pluvial Flood Hazard",
+    "section": "01.3 Composite Flood Hazard Index",
+    "text": "01.3 Composite Flood Hazard Index\n\nIndex Construction\n\n\n\n\n33.3%\nMedian Flood Depth\n\n\n\n\n33.3%\nFlooded Area ≥ 10 cm\n\n\n\n\n33.3%\nFlooded Area ≥ 30 cm\n\n\n\nThe three selected indicators are normalized to a common 0–1 scale using Min-Max normalization and combined with equal weights.\nFor neighborhood \\(i\\), \\(D_i\\) is the median depth of valid water-depth pixels. \\(A_{10,i}\\) and \\(A_{30,i}\\) are the shares of its total polygon area flooded to at least 10 cm and 30 cm, respectively. The subscript \\(\\mathrm{norm}\\) denotes a normalized value.\n\\[\nH_i = \\frac{D_{i,\\mathrm{norm}} + A_{10,i,\\mathrm{norm}} + A_{30,i,\\mathrm{norm}}}{3}\n\\]\nThe index uses a 0–1 scale, with higher values indicating greater relative flood hazard.\n\nComposite Flood Hazard Results\n\n\n\nFIG. 01.06 — COMPOSITE FLOOD HAZARD INDEX AND TOP 15 NEIGHBORHOODS\n\nHigh-hazard neighborhoods are distributed across both the historic city center and the urban periphery. The composite index captures areas where different combinations of flood depth and spatial extent contribute to relatively high flood hazard."
+  },
+  {
+    "objectID": "hazard.html#sensitivity-analysis",
+    "href": "hazard.html#sensitivity-analysis",
+    "title": "Pluvial Flood Hazard",
+    "section": "01.4 Sensitivity Analysis",
+    "text": "01.4 Sensitivity Analysis\nTo evaluate the stability of the Flood Hazard Index, we compare four weighting scenarios, including the equal-weight baseline and three scenarios emphasizing different flood indicators.\n\n  \n    \n    \n  \n  FIG. 01.07 — WEIGHTING SCENARIOS AND RANKING STABILITY\n\nDespite changes in indicator weights, 12 neighborhoods consistently rank among the top 15 across all four scenarios, indicating relatively stable results under the tested weighting assumptions.\nLimitations\nThe analysis considers a single rainfall scenario, and missing raster values do not necessarily indicate the absence of flooding. The Flood Hazard Index represents relative flood hazard rather than actual flood losses or annual flood probability.\n\nUnderstanding flood hazard is only the first step. The next chapter examines how flooding affects the built environment across Amsterdam.\nNext Chapter — Building Exposure"
+  },
+  {
+    "objectID": "vulnerability.html",
+    "href": "vulnerability.html",
+    "title": "Social Vulnerability",
+    "section": "",
+    "text": "SPATIAL ANALYSIS / CHAPTER 03"
+  },
+  {
+    "objectID": "vulnerability.html#social-vulnerability-indicators",
+    "href": "vulnerability.html#social-vulnerability-indicators",
+    "title": "Social Vulnerability",
+    "section": "03.1 Social Vulnerability Indicators",
+    "text": "03.1 Social Vulnerability Indicators\nThe Social Vulnerability Index is based on three neighborhood-level indicators: the shares of older adults, children, and people living in poverty. These indicators capture different dimensions of social vulnerability, including mobility, support needs, and financial resources.\nEach map uses a linear color scale from zero to the 95th percentile of that indicator’s available neighborhood values. A value at or above the limit marked ≥ is shown in the darkest purple. The dashboard uses the same limits for the three indicators.\n\n  \n    \n      Population Aged 65 and Over (%)\n      \n    \n    \n      Population Under Age 15 (%)\n      \n    \n    \n      Population Living in Poverty (%)\n      \n    \n  \n  FIG. 03.02 — SPATIAL DISTRIBUTION OF SVI INDICATORS\n\nHigher shares of older residents appear in parts of Weesp, Zuid, and Noord. Higher child shares are visible in parts of Noord and Nieuw-West and reach 40% in Waterrijk and Lanenrijk in Weesp. Both neighborhoods report poverty rates below 1%, while higher poverty rates are more common in parts of Nieuw-West, Zuidoost, and Centrum. These patterns show why age and poverty provide different information about the support communities may need."
+  },
+  {
+    "objectID": "vulnerability.html#interactive-neighborhood-exploration",
+    "href": "vulnerability.html#interactive-neighborhood-exploration",
+    "title": "Social Vulnerability",
+    "section": "03.2 Interactive Neighborhood Exploration",
+    "text": "03.2 Interactive Neighborhood Exploration\nThis interactive dashboard shows where vulnerable communities are located and how different indicators contribute to their SVI scores. Select a neighborhood or switch off the weights to explore its vulnerability profile.\n\n\n\nFIG. 03.03 — INTERACTIVE SOCIAL VULNERABILITY DASHBOARD\n\nNeighborhoods with similar SVI scores may have different vulnerability profiles. Examining the individual indicators helps identify different demographic and economic support needs.\nOpen the interactive figure in a separate tab"
+  },
+  {
+    "objectID": "vulnerability.html#index-construction",
+    "href": "vulnerability.html#index-construction",
+    "title": "Social Vulnerability",
+    "section": "03.3 Index Construction",
+    "text": "03.3 Index Construction\nThe indicators have different observed ranges, and poverty rates are more tightly concentrated. We use min-max normalization to bring the three indicators onto a common 0–1 scale before combining them into the Social Vulnerability Index.\nThe Research Framework lists the input ranges used for normalization.\n\n\n25%\nPopulation Aged 65 and Over\n\n\n25%\nPopulation Under Age 15\n\n\n50%\nPopulation Living in Poverty\n\n\nThe two age measures together contribute half of the index as demographic sensitivity. Poverty contributes the other half as economic vulnerability.\n\\[\nSVI = 0.25\\,E_{\\mathrm{norm}} + 0.25\\,C_{\\mathrm{norm}} + 0.50\\,P_{\\mathrm{norm}}\n\\]\nHere \\(E\\), \\(C\\), and \\(P\\) are the shares of older residents, children, and people living in poverty. The analysis retains five relative SVI classes defined by quintiles."
+  },
+  {
+    "objectID": "vulnerability.html#sensitivity-analysis",
+    "href": "vulnerability.html#sensitivity-analysis",
+    "title": "Social Vulnerability",
+    "section": "03.4 Sensitivity Analysis",
+    "text": "03.4 Sensitivity Analysis\nTo test how the baseline weights affect the results, we compare four weighting schemes using the same 428 neighborhoods. The chart shows the indicator weights, and the map shows how often each neighborhood enters the top 15.\n\n  \n    \n      Weighting Scenarios\n      \n    \n    \n      Top 15 Stability by Neighborhood\n      \n    \n  \n  FIG. 03.04 — SVI WEIGHTS AND TOP 15 STABILITY\n\nThe overall rankings show some stability, with Spearman correlations of 0.778–0.844 against the baseline. Each alternative retains 8–10 of the baseline top 15. Only Melkweg/Oostzanerwerf, Bedrijventerrein Van Houten, and Johan Jongkindbuurt are in the top 15 under all four schemes.\nUsing 2023 poverty yields rank correlations of 0.909 after rescaling and 0.917 on the fixed 2024 scale. Substituting March 2025 social assistance produces a lower correlation of 0.574."
+  },
+  {
+    "objectID": "vulnerability.html#limitations",
+    "href": "vulnerability.html#limitations",
+    "title": "Social Vulnerability",
+    "section": "03.5 Limitations",
+    "text": "03.5 Limitations\nThe coverage map shows where the three indicators can be combined. A neighborhood needs all three values to receive an SVI.\n\n\n\nFIG. 03.05 — SVI DATA COVERAGE\n\n\nAll three indicators are available for 428 of 517 neighborhoods, including 20 of 22 in Weesp. The older adult share is available for 458 neighborhoods, the child share for 457, and the 2024 poverty share for 436. The 89 gray neighborhoods lack at least one input. The analysis retains published zeros and leaves an SVI unassigned when CBS reports a missing or suppressed input.\nThe index combines January 2025 age shares with preliminary 2024 poverty rates on 2025 neighborhood boundaries. These neighborhood-level percentages can be sensitive to rounding and small populations. The SVI measures relative social vulnerability. Household-level needs, building exposure, and flood depth require their own evidence. See the indicator definitions and reference periods.\n\nThe first three chapters establish where flooding may occur, which buildings may be exposed, and which communities may need more support. Chapter 04 brings these findings together to explore adaptation priorities.\n\nPrevious Chapter — Building Exposure\nNext Chapter — Integrated Adaptation Priority"
+  }
+]

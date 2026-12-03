@@ -1,0 +1,509 @@
+
+/* Shared presentation classes used by the original homepage and Chapter 01. */
+.hero-section {
+  background: var(--bs-tertiary-bg, #f4f6f8);
+  border-left: 4px solid var(--bs-primary);
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  margin-bottom: 2rem;
+}
+.chapter-label,
+.figure-caption {
+  color: var(--bs-secondary-color, #495057);
+  font-size: .875rem;
+}
+.chapter-label { font-weight: 700; letter-spacing: .08em; margin: 1.25rem 0; }
+.chapter-number {
+  color: var(--chapter-accent, var(--bs-primary));
+  font-size: clamp(3rem, 7vw, 5rem);
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: .75rem;
+}
+.stat-card,
+.indicator-card {
+  background: var(--bs-tertiary-bg, #f4f6f8);
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  padding: 1rem 1.25rem;
+}
+.stat-card h3, .indicator-card h3, .hero-section h2 { margin-top: 0; }
+.stat-card h3 { color: var(--chapter-accent, var(--bs-primary)); margin-bottom: .35rem; }
+.stat-card p:last-child, .indicator-card p:last-child { margin-bottom: 0; }
+.hazard-card { border-top: 3px solid #377eb8; }
+.exposure-card { border-top: 3px solid #d6604d; }
+.vulnerability-card { border-top: 3px solid #756bb1; }
+.figure-caption { margin: .25rem 0 1.2rem; }
+.chapter-figure { margin: 1rem 0; }
+.chapter-figure p { margin-bottom: .35rem; }
+.chapter-figure img { display: block; height: auto; margin-inline: auto; max-width: 100%; }
+.chapter-figure .figure-caption p { margin-bottom: 0; }
+.grid > div { min-width: 0; }
+.grid:has(> .stat-card) { margin-bottom: 1.5rem; }
+main .table th, main .table td { overflow-wrap: anywhere; }
+.chapter-explorer { border: 1px solid var(--bs-border-color, #dee2e6); width: 100%; height: 680px; display: block; }
+.chapter-nav { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.5rem; }
+@media (max-width: 767px) {
+  .chapter-label { margin-bottom: .75rem; }
+  .chapter-explorer { height: 920px; }
+}
+
+/* Chapter 01 findings */
+.hazard-findings .finding-item {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 24px;
+  padding: 28px 0;
+  border-top: 1px solid var(--bs-border-color, #dee2e6);
+}
+
+.hazard-findings .finding-number {
+  font-size: 42px;
+  font-weight: 300;
+  color: var(--chapter-accent, #ad8062);
+  line-height: 1.2;
+}
+
+.hazard-findings .finding-content h3 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 21px;
+}
+
+.hazard-findings .finding-content p {
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+@media (max-width: 767px) {
+  .hazard-findings .finding-item {
+    grid-template-columns: 2.75rem minmax(0, 1fr);
+    gap: .75rem;
+    padding: 1.25rem 0;
+  }
+  .hazard-findings .finding-number { font-size: 2rem; }
+}
+
+/* Use the chapter width limit on full-layout pages without a right TOC. */
+#quarto-content.page-layout-full:not(:has(> #quarto-margin-sidebar)) > main.column-page {
+  width: min(100%, 1175px);
+  justify-self: center;
+}
+
+/* Chapter 01 opening */
+.hazard-introduction,
+.chapter-introduction {
+  max-width: 80ch;
+  margin-bottom: 1.5rem;
+}
+
+.hazard-map-display,
+.single-map-display {
+  margin: 1.5rem 0 2rem;
+}
+
+.hazard-opening-map,
+.single-map-figure {
+  width: 100%;
+  margin: 0;
+}
+
+/* Match the existing figure slot to the new export's aspect ratio. */
+.hazard-map-viewport,
+.single-map-viewport {
+  aspect-ratio: 3020 / 1590;
+}
+
+.hazard-map-viewport img,
+.single-map-viewport img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.hazard-opening-map .figure-caption,
+.single-map-figure .figure-caption {
+  margin: .65rem 0 .45rem;
+}
+
+.hazard-map-reading,
+.single-map-reading {
+  margin: 0;
+}
+
+
+.hazard-map-fullsize,
+.single-map-fullsize {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .hazard-map-fullsize,
+  .single-map-fullsize {
+    display: block;
+    width: fit-content;
+    margin-top: .35rem;
+  }
+}
+
+/* Research Framework */
+#quarto-content:has(> main > .research-framework) {
+  --framework-ink: #263a49;
+  --framework-muted: #46545e;
+  --framework-label: #505d67;
+  --framework-card-bg: #f5f6f7;
+  --framework-rule: #dce1e5;
+  --framework-connector: #7d858a;
+  --framework-link: #405f73;
+  --framework-hazard: #597487;
+  --framework-exposure: #986e5e;
+  --framework-vulnerability: #6d6079;
+  --framework-priority: #344959;
+
+  & main { color: var(--framework-muted); }
+  & main :is(h1, h2, th) { color: var(--framework-ink); }
+  & main h3 { color: var(--framework-muted); }
+  & main .framework-card h3 { color: var(--framework-ink); }
+  & main table {
+    --bs-table-color: var(--framework-muted);
+    --bs-table-border-color: var(--framework-rule);
+  }
+  & main a[href]:not(.btn) { color: var(--framework-link); }
+  & main a[href]:not(.btn):hover { color: var(--framework-ink); }
+  & main .btn-outline-primary {
+    --bs-btn-color: var(--framework-link);
+    --bs-btn-border-color: var(--framework-link);
+    --bs-btn-hover-color: var(--framework-ink);
+    --bs-btn-hover-bg: var(--framework-card-bg);
+    --bs-btn-hover-border-color: var(--framework-link);
+    --bs-btn-active-color: var(--framework-ink);
+    --bs-btn-active-bg: var(--framework-rule);
+    --bs-btn-active-border-color: var(--framework-link);
+  }
+  & #TOC a { color: var(--framework-muted); }
+  & #TOC a.active {
+    color: var(--framework-link) !important;
+    border-left-color: var(--framework-link) !important;
+  }
+}
+
+.research-framework .framework-objectives {
+  padding: .9rem 1.25rem;
+  border-left: 2px solid var(--framework-hazard);
+  background: var(--framework-card-bg);
+}
+
+.research-framework .framework-objectives > p {
+  margin: 0 0 .65rem;
+  color: var(--framework-ink);
+  font-size: clamp(1.25rem, 2.5vw, 1.65rem);
+  line-height: 1.25;
+}
+
+.research-framework .framework-objectives ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .45rem 1.25rem;
+  margin: 0;
+  padding-left: 1.1rem;
+}
+
+.research-framework .framework-objectives li::marker {
+  color: var(--framework-label);
+}
+
+.research-framework .framework-grid {
+  display: grid;
+  gap: .9rem;
+  margin: .85rem 0 1.1rem;
+}
+
+.research-framework .framework-grid-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.research-framework .framework-grid-three,
+.research-framework .framework-study-details {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.research-framework .data-hazard { --card-accent: var(--framework-hazard); }
+.research-framework .data-exposure { --card-accent: var(--framework-exposure); }
+.research-framework .data-vulnerability { --card-accent: var(--framework-vulnerability); }
+.research-framework .data-priority { --card-accent: var(--framework-priority); }
+
+.research-framework .framework-card {
+  --marker-ink: color-mix(in srgb, var(--card-accent) 45%, var(--framework-muted));
+  min-width: 0;
+  padding: clamp(.9rem, 2vw, 1.25rem);
+  background: var(--framework-card-bg);
+  border-top: 2px solid var(--card-accent);
+}
+
+.research-framework .framework-card h3 {
+  margin: 0 0 .4rem;
+  font-size: 1.13rem;
+}
+
+.research-framework .framework-card :is(p, ul) {
+  margin-bottom: .6rem;
+}
+
+.research-framework .framework-card > :last-child {
+  margin-bottom: 0;
+}
+
+.research-framework .framework-card ul {
+  padding-left: 1.05rem;
+}
+
+.research-framework .framework-card li + li {
+  margin-top: .35rem;
+}
+
+.research-framework .framework-marker {
+  display: block;
+  color: var(--marker-ink);
+  font-size: clamp(2rem, 3.75vw, 2.8rem);
+  font-weight: 450;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+
+.research-framework .framework-source .framework-marker {
+  font-size: clamp(1.5rem, 2.6vw, 1.95rem);
+  font-weight: 400;
+}
+
+.research-framework .framework-source-name {
+  color: var(--framework-label);
+  font-size: .875rem;
+}
+
+.research-framework .framework-data-type {
+  display: block;
+  padding-top: .45rem;
+  border-top: 1px solid var(--framework-rule);
+  color: var(--framework-label);
+  font-size: .76rem;
+  font-weight: 600;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
+
+.research-framework .framework-source p:last-child {
+  font-size: .9rem;
+}
+
+.research-framework .framework-study-details {
+  display: grid;
+  gap: .9rem;
+  margin: 0 0 1rem;
+}
+
+.research-framework .framework-study-details > div {
+  padding: .55rem .7rem .1rem;
+  border-top: 1px solid var(--framework-rule);
+}
+
+.research-framework .framework-study-details dt {
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  color: var(--framework-ink);
+}
+
+.research-framework .framework-study-details dt code {
+  color: inherit;
+}
+
+.research-framework .framework-study-details dd {
+  margin: .2rem 0 .25rem;
+  color: var(--framework-muted);
+  font-size: .8rem;
+}
+
+.research-framework .framework-classification th:first-child {
+  width: 32%;
+}
+
+@media (max-width: 991px) {
+  .research-framework .framework-grid-three {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .research-framework :is(.framework-grid-two, .framework-study-details, .framework-objectives ul) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.research-framework .framework-diagram {
+  display: block;
+  width: 100%;
+  max-width: 930px;
+  height: auto;
+  margin: .85rem auto .4rem;
+  font-family: inherit;
+  --diagram-connector: #94A3B8;
+}
+
+.framework-diagram .framework-node {
+  --node-fill: #F1F5F9;
+  --node-border: #CBD5E1;
+  --node-ink: #334155;
+}
+
+.framework-diagram .framework-hazard {
+  --node-fill: #E8F0FC;
+  --node-border: #9CB7E5;
+  --node-ink: #315D9C;
+}
+
+.framework-diagram .framework-exposure {
+  --node-fill: #FCF0E5;
+  --node-border: #E4B28C;
+  --node-ink: #A65D36;
+}
+
+.framework-diagram .framework-vulnerability {
+  --node-fill: #F0EAF9;
+  --node-border: #BDA8DB;
+  --node-ink: #7251A3;
+}
+
+.framework-diagram .framework-priority {
+  --node-fill: #E4EDF5;
+  --node-border: #9AAFC5;
+  --node-ink: #294463;
+}
+
+.framework-diagram .framework-strategies {
+  --node-fill: #294463;
+  --node-border: #294463;
+  --node-ink: #FFFFFF;
+}
+
+.framework-diagram .framework-node rect {
+  fill: var(--node-fill);
+  stroke: var(--node-border);
+  stroke-width: 1px;
+  rx: 7px;
+  vector-effect: non-scaling-stroke;
+}
+
+.framework-diagram .framework-node text {
+  fill: var(--node-ink);
+  text-anchor: middle;
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.framework-diagram :is(.framework-section-node, .framework-assessment, .framework-strategies) text {
+  font-size: 23px;
+  font-weight: 600;
+}
+
+.framework-diagram .framework-node .framework-chapter {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.framework-diagram marker path {
+  fill: var(--diagram-connector);
+}
+
+.framework-diagram .framework-connections path {
+  fill: none;
+  stroke: var(--diagram-connector);
+  stroke-width: 1px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  marker-end: url(#framework-arrow);
+}
+
+/* Standalone interactive maps follow the chapter's opening figure width. */
+.chapter-map-frame {
+  display: block;
+  width: 100%;
+  border: 0;
+}
+
+.chapter-map-frame + .figure-caption {
+  margin: .65rem 0 .45rem;
+}
+
+/* Chapter 01 indicator selection */
+.indicator-selection .chapter-map-frame {
+  margin-bottom: 0;
+}
+
+.indicator-selection .chapter-map-frame + .figure-caption {
+  margin: .25rem 0 0;
+}
+
+.indicator-selection .figure-caption p,
+.indicator-selection dl,
+.indicator-selection dd:last-child {
+  margin-bottom: 0;
+}
+
+.indicator-selection dd {
+  margin: .25rem 0 .9rem;
+}
+
+/* Chapter 01 sensitivity comparison */
+.sensitivity-comparison {
+  margin: 0 0 .5rem;
+}
+
+.sensitivity-panels {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.sensitivity-panels .chapter-map-frame {
+  margin: 0;
+}
+
+.sensitivity-comparison .figure-caption {
+  margin: .35rem 0 0;
+}
+
+@media (max-width: 991px) {
+  .sensitivity-panels {
+    grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+  }
+}
+
+/* Space below the Chapter 01 FHI weight cards. */
+.grid.fhi-weight-cards {
+  margin-bottom: 1.5rem;
+}
+
+/* Chapter 02 construction-period comparison */
+.exposure-age-figures .chapter-figure img {
+  width: 100%;
+  aspect-ratio: 520 / 330;
+  object-fit: contain;
+}
+
+/* Chapter 02 dashboard height is updated by outputs/shared/frame.js. */
+.chapter-explorer.exposure-dashboard { height: 500px; border-color: #f1cdc1; }
+@media (max-width: 767px) {
+  .chapter-explorer.exposure-dashboard { height: 810px; }
+}
+
+/* Keep the Chapter 03 explorer visible while its contents measure the frame. */
+.chapter-explorer.svi-dashboard { height: 500px; border-color: #ddd4e7; }
+#interactive-neighborhood-exploration > p:has(+ .svi-dashboard) { margin-bottom: 24px; }
+.svi-dashboard + .figure-caption { margin-top: 22px; }
+@media (max-width: 767px) {
+  .chapter-explorer.svi-dashboard { height: 810px; }
+}
+
+.chapter-explorer:is(.hazard-exposure-dashboard, .physical-priority-dashboard, .equity-priority-dashboard) { height: 500px; }
+.chapter-explorer.integrated-priority-dashboard { height: 720px; }
+:is(.hazard-exposure-dashboard, .physical-priority-dashboard, .equity-priority-dashboard, .integrated-priority-dashboard) + .figure-caption { margin-top: .65rem; }
+@media (max-width: 767px) {
+  .chapter-explorer:is(.hazard-exposure-dashboard, .physical-priority-dashboard, .equity-priority-dashboard) { height: 810px; }
+}

@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Research Framework – Amsterdam Flood Adaptation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7dfe7b141856ef1d49f4034abd59a6fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="outputs/shared/chapter-theme.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Amsterdam Flood Adaptation</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./methodology.html" aria-current="page"> 
+<span class="menu-text">Research Framework</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-spatial-analysis" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Spatial Analysis</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-spatial-analysis">    
+        <li>
+    <a class="dropdown-item" href="./hazard.html">
+ <span class="dropdown-text">Pluvial Flood Hazard</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./exposure.html">
+ <span class="dropdown-text">Building Exposure</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./vulnerability.html">
+ <span class="dropdown-text">Social Vulnerability</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./priority.html">
+ <span class="dropdown-text">Integrated Adaptation Priority</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#research-objectives" id="toc-research-objectives" class="nav-link active" data-scroll-target="#research-objectives">Research Objectives</a></li>
+  <li><a href="#analytical-framework" id="toc-analytical-framework" class="nav-link" data-scroll-target="#analytical-framework">Analytical Framework</a></li>
+  <li><a href="#data-sources" id="toc-data-sources" class="nav-link" data-scroll-target="#data-sources">Data Sources</a></li>
+  <li><a href="#spatial-data-processing" id="toc-spatial-data-processing" class="nav-link" data-scroll-target="#spatial-data-processing">Spatial Data Processing</a></li>
+  <li><a href="#indicators-and-methods" id="toc-indicators-and-methods" class="nav-link" data-scroll-target="#indicators-and-methods">Indicator Construction</a></li>
+  <li><a href="#adaptation-priority-assessment" id="toc-adaptation-priority-assessment" class="nav-link" data-scroll-target="#adaptation-priority-assessment">Integrated Assessment</a></li>
+  <li><a href="#sensitivity-analysis" id="toc-sensitivity-analysis" class="nav-link" data-scroll-target="#sensitivity-analysis">Sensitivity Analysis</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Research Framework</h1>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="research-objectives" class="level2 research-framework">
+<h2 class="research-framework anchored" data-anchor-id="research-objectives">Research Objectives</h2>
+<div class="framework-objectives">
+<p><strong>Where and how should Amsterdam prioritize adaptation to pluvial flooding?</strong></p>
+<ul>
+<li>Map the depth and extent of modeled surface flooding.</li>
+<li>Assess confirmed building exposure and relative social vulnerability by neighborhood.</li>
+<li>Identify where drainage, building protection and community support may be needed.</li>
+</ul>
+</div>
+</section>
+<section id="analytical-framework" class="level2 research-framework">
+<h2 class="research-framework anchored" data-anchor-id="analytical-framework">Analytical Framework</h2>
+<p>Chapter 02 combines its High Exposure Rate with Chapter 01’s Flood Hazard Index to define four physical flood-impact groups. Chapter 04 crosses those groups with Chapter 03’s five SVI levels to identify adaptation priorities.</p>
+<svg class="framework-diagram" viewbox="0 0 900 550" role="img" aria-labelledby="framework-diagram-title framework-diagram-desc">
+  <title id="framework-diagram-title">Amsterdam pluvial flood adaptation research framework</title>
+  <desc id="framework-diagram-desc">Chapter 01 produces the Flood Hazard Index. Chapter 02 produces the High Exposure Rate. Together they define the Physical Flood Impact Classification. Chapter 03 produces the Social Vulnerability Index. Chapter 04 combines the physical classification and SVI to identify hazard-based, exposure-based and integrated priorities and guide differentiated adaptation strategies.</desc>
+  <defs>
+    <marker id="framework-arrow" viewbox="0 0 10 10" refx="9.5" refy="5" markerwidth="7" markerheight="7" markerunits="userSpaceOnUse" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 Z"></path>
+    </marker>
+  </defs>
+
+  <g class="framework-connections" aria-hidden="true">
+    <path d="M 145 68 V 95"></path>
+    <path d="M 450 68 V 95"></path>
+    <path d="M 755 68 V 95"></path>
+    <path d="M 145 147 V 156 H 230 V 174"></path>
+    <path d="M 450 147 V 156 H 365 V 174"></path>
+    <path d="M 297 230 V 247 H 370 V 270"></path>
+    <path d="M 755 147 V 247 H 530 V 270"></path>
+    <path d="M 450 344 V 353 H 145 V 374"></path>
+    <path d="M 450 344 V 374"></path>
+    <path d="M 450 344 V 353 H 755 V 374"></path>
+    <path d="M 145 428 V 456 H 365 V 482"></path>
+    <path d="M 450 428 V 482"></path>
+    <path d="M 755 428 V 456 H 535 V 482"></path>
+  </g>
+
+  <g class="framework-node framework-hazard framework-section-node" transform="translate(12 10)">
+    <rect width="266" height="58" rx="8"></rect>
+    <text class="framework-chapter" x="133" y="17">01</text>
+    <text x="133" y="48">Pluvial Flood Hazard</text>
+  </g>
+  <g class="framework-node framework-exposure framework-section-node" transform="translate(317 10)">
+    <rect width="266" height="58" rx="8"></rect>
+    <text class="framework-chapter" x="133" y="17">02</text>
+    <text x="133" y="48">Building Exposure</text>
+  </g>
+  <g class="framework-node framework-vulnerability framework-section-node" transform="translate(622 10)">
+    <rect width="266" height="58" rx="8"></rect>
+    <text class="framework-chapter" x="133" y="17">03</text>
+    <text x="133" y="48">Social Vulnerability</text>
+  </g>
+
+  <g class="framework-node framework-screen framework-hazard" transform="translate(12 95)">
+    <rect width="266" height="52" rx="8"></rect>
+    <text x="133" y="33">Flood Hazard Index</text>
+  </g>
+  <g class="framework-node framework-screen framework-exposure" transform="translate(317 95)">
+    <rect width="266" height="52" rx="8"></rect>
+    <text x="133" y="33">High Exposure Rate</text>
+  </g>
+  <g class="framework-node framework-screen framework-vulnerability" transform="translate(622 95)">
+    <rect width="266" height="52" rx="8"></rect>
+    <text x="133" y="23">Social Vulnerability<tspan x="133" y="43">Index</tspan></text>
+  </g>
+
+  <g class="framework-node framework-impact" transform="translate(132 174)">
+    <rect width="330" height="56" rx="8"></rect>
+    <text x="165" y="24">Physical Flood Impact<tspan x="165" y="46">Classification</tspan></text>
+  </g>
+
+  <g class="framework-node framework-priority framework-assessment" transform="translate(275 270)">
+    <rect width="350" height="74" rx="8"></rect>
+    <text class="framework-chapter" x="175" y="17">04</text>
+    <text x="175" y="47">Integrated Adaptation<tspan x="175" y="67">Assessment</tspan></text>
+  </g>
+
+  <g class="framework-node framework-hazard" transform="translate(12 374)">
+    <rect width="266" height="54" rx="8"></rect>
+    <text x="133" y="23">Hazard-based<tspan x="133" y="44">Priority Only</tspan></text>
+  </g>
+  <g class="framework-node framework-exposure" transform="translate(317 374)">
+    <rect width="266" height="54" rx="8"></rect>
+    <text x="133" y="23">Exposure-based<tspan x="133" y="44">Priority Only</tspan></text>
+  </g>
+  <g class="framework-node framework-priority" transform="translate(622 374)">
+    <rect width="266" height="54" rx="8"></rect>
+    <text x="133" y="34">Integrated Priority</text>
+  </g>
+
+  <g class="framework-node framework-strategies" transform="translate(270 482)">
+    <rect width="360" height="56" rx="8"></rect>
+    <text x="180" y="27">Differentiated Adaptation<tspan x="180" y="48">Strategies</tspan></text>
+  </g>
+</svg>
+</section>
+<section id="data-sources" class="level2 research-framework">
+<h2 class="research-framework anchored" data-anchor-id="data-sources">Data Sources</h2>
+<div class="framework-grid framework-grid-two">
+<div class="framework-card framework-source data-hazard">
+<p><span class="framework-marker">01</span></p>
+<section id="pluvial-flood-depth-raster" class="level3">
+<h3 class="anchored" data-anchor-id="pluvial-flood-depth-raster">Pluvial Flood Depth Raster</h3>
+<p><span class="framework-source-name">Nelen &amp; Schuurmans · Climate Impact Atlas, 2026</span></p>
+<p><span class="framework-data-type">Raster · 0.5 m × 0.5 m</span></p>
+<p>Rana model estimates of maximum surface-water depth for 70 mm of rainfall in one hour. Tiles were mosaicked and clipped to Amsterdam for display and neighborhood analysis. <a href="https://www.klimaateffectatlas.nl/nl/waterdiepte-bij-korte-extreme-regen">Map documentation</a> · <a href="https://www.klimaateffectatlas.nl/nl/download-data-waterdiepte-bij-hevige-neerslag">Data download</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</section>
+</div>
+<div class="framework-card framework-source data-exposure">
+<p><span class="framework-marker">02</span></p>
+<section id="basisregistratie-adressen-en-gebouwen-bag" class="level3">
+<h3 class="anchored" data-anchor-id="basisregistratie-adressen-en-gebouwen-bag">Basisregistratie Adressen en Gebouwen (BAG)</h3>
+<p><span class="framework-source-name">Kadaster via PDOK · November 2026 snapshot</span></p>
+<p><span class="framework-data-type">Building footprints and attributes</span></p>
+<p>The Dutch Address and Building Register provides footprints and attributes for selecting eligible buildings, matching exposure scores and aggregating results. <a href="https://api.pdok.nl/kadaster/bag/ogc/v2?f=html&amp;lang=nl">PDOK BAG data service</a> · <a href="https://creativecommons.org/publicdomain/mark/1.0/">Public Domain Mark 1.0</a></p>
+</section>
+</div>
+<div class="framework-card framework-source data-exposure">
+<p><span class="framework-marker">03</span></p>
+<section id="fcab-pluvial-flood-exposure-score" class="level3">
+<h3 class="anchored" data-anchor-id="fcab-pluvial-flood-exposure-score">FCAB Pluvial Flood Exposure Score</h3>
+<p><span class="framework-source-name">Climate Adaptation Services · Climate Impact Atlas, 2026</span></p>
+<p><span class="framework-data-type">Building-level exposure classes · v20260806</span></p>
+<p>The Framework for Climate Adaptive Buildings (FCAB) uses the pluvial flood exposure layer, <em>FCAB omgevingsscore wateroverlast</em>, for the same rainfall scenario. We link the official scores to BAG and aggregate them by neighborhood. <a href="https://www.dgbc.nl/publicaties/framework-climate-adaptive-buildings/">FCAB methodology</a> · <a href="https://www.klimaateffectatlas.nl/nl/download-data-waterdiepte-bij-hevige-neerslag">Data download</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</section>
+</div>
+<div class="framework-card framework-source data-vulnerability">
+<p><span class="framework-marker">04</span></p>
+<section id="cbs-neighborhoods-and-statistics" class="level3">
+<h3 class="anchored" data-anchor-id="cbs-neighborhoods-and-statistics">CBS Neighborhoods and Statistics</h3>
+<p><span class="framework-source-name">Statistics Netherlands (CBS) and the Kadaster · 2024–2025</span></p>
+<p><span class="framework-data-type">Neighborhood boundaries and population statistics</span></p>
+<p>CBS and the Kadaster provide the 2025 neighborhood boundaries. CBS January 2025 age shares and preliminary 2024 poverty rates are joined on the same boundaries. <a href="https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/geografische-data/wijk-en-buurtkaart-2025">CBS/Kadaster map credit</a> · <a href="https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1">2025 boundaries and age shares</a> · <a href="https://www.cbs.nl/nl-nl/dossier/nederland-regionaal/wijk-en-buurtstatistieken/tijdreeks-wijk-en-buurtcijfers">CBS poverty series, table 5</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+</section>
+</div>
+</div>
+<section id="social-vulnerability-indicator-definitions" class="level3">
+<h3 class="anchored" data-anchor-id="social-vulnerability-indicator-definitions">Social Vulnerability Indicator Definitions</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Indicator</th>
+<th>Reference period</th>
+<th>Population base</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Share aged 65 and over</td>
+<td>January 2025</td>
+<td>Neighborhood residents</td>
+</tr>
+<tr class="even">
+<td>Share under age 15</td>
+<td>January 2025</td>
+<td>Neighborhood residents</td>
+</tr>
+<tr class="odd">
+<td>People living in poverty</td>
+<td>Preliminary 2024 figures</td>
+<td>People in private households</td>
+</tr>
+</tbody>
+</table>
+<p><a href="licenses/THIRD-PARTY-NOTICES.txt">Third-party software and font notices</a></p>
+</section>
+</section>
+<section id="spatial-data-processing" class="level2 research-framework">
+<h2 class="research-framework anchored" data-anchor-id="spatial-data-processing">Spatial Data Processing</h2>
+<div class="framework-grid framework-grid-two">
+<div class="framework-card framework-step data-hazard">
+<p><span class="framework-marker">01</span></p>
+<section id="study-area-and-coordinate-system" class="level3">
+<h3 class="anchored" data-anchor-id="study-area-and-coordinate-system">Study Area and Coordinate System</h3>
+<p>Use the Dutch national grid, Amersfoort / RD New (EPSG:28992), for spatial analysis. The study covers 517 CBS 2025 non-water neighborhoods in Amsterdam, including Weesp.</p>
+</section>
+</div>
+<div class="framework-card framework-step data-hazard">
+<p><span class="framework-marker">02</span></p>
+<section id="raster-zonal-statistics" class="level3">
+<h3 class="anchored" data-anchor-id="raster-zonal-statistics">Raster Zonal Statistics</h3>
+<p>Mosaic the 0.5 m raster tiles and clip to Amsterdam. Use neighborhood zonal statistics to summarize valid depth cells and count cells meeting each depth threshold. Record valid raster coverage separately.</p>
+</section>
+</div>
+<div class="framework-card framework-step data-exposure">
+<p><span class="framework-marker">03</span></p>
+<section id="building-scores-and-spatial-assignment" class="level3">
+<h3 class="anchored" data-anchor-id="building-scores-and-spatial-assignment">Building Scores and Spatial Assignment</h3>
+<p>Match FCAB records to BAG footprints by building ID. Assign each eligible building to the neighborhood with the largest positive footprint overlap so it contributes to only one neighborhood.</p>
+</section>
+</div>
+<div class="framework-card framework-step data-priority">
+<p><span class="framework-marker">04</span></p>
+<section id="neighborhood-data-linkage" class="level3">
+<h3 class="anchored" data-anchor-id="neighborhood-data-linkage">Neighborhood Data Linkage</h3>
+<p>Join flood, building exposure and social statistics by the CBS neighborhood code (buurtcode). Keep all study neighborhoods and carry forward indicator availability.</p>
+</section>
+</div>
+</div>
+<dl class="framework-study-details">
+  <div><dt>EPSG:28992</dt><dd>Spatial analysis CRS</dd></div>
+  <div><dt>517 Neighborhoods</dt><dd>CBS study units</dd></div>
+  <div><dt><code>buurtcode</code></dt><dd>Neighborhood join key</dd></div>
+</dl>
+</section>
+<section id="indicators-and-methods" class="level2 research-framework">
+<h2 class="research-framework anchored" data-anchor-id="indicators-and-methods">Indicator Construction</h2>
+<div class="framework-grid framework-grid-three">
+<div class="framework-card framework-indicator data-hazard">
+<p><span class="framework-marker">H</span></p>
+<section id="flood-hazard" class="level3">
+<h3 class="anchored" data-anchor-id="flood-hazard">Flood Hazard Index</h3>
+<p>Use the median depth of valid raster cells and the neighborhood area shares flooded to at least 10 cm and 30 cm. Divide flooded area by the full neighborhood polygon area.</p>
+<p>Min–max normalize the three indicators to 0–1, then average them with equal weights. <a href="./hazard.html">Chapter 01</a></p>
+</section>
+</div>
+<div class="framework-card framework-indicator data-exposure">
+<p><span class="framework-marker">E</span></p>
+<section id="high-exposure-rate" class="level3">
+<h3 class="anchored" data-anchor-id="high-exposure-rate">High Exposure Rate</h3>
+<p>Divide the confirmed count in the two highest FCAB classes (20–30 cm and above 30 cm) by all eligible buildings, then multiply by 100. Eligible buildings are existing BAG buildings with at least one registered occupancy unit.</p>
+<p>Buildings with unknown, unmatched or other unscored values remain in the denominator. The physical classification uses the confirmed rate for neighborhoods with at least one valid score. Counts, building use and construction period support the analysis of intervention scale and building types. <a href="./exposure.html">Chapter 02</a></p>
+</section>
+</div>
+<div class="framework-card framework-indicator data-vulnerability">
+<p><span class="framework-marker">V</span></p>
+<section id="social-vulnerability-index" class="level3">
+<h3 class="anchored" data-anchor-id="social-vulnerability-index">Social Vulnerability Index</h3>
+<p>Min–max normalize the 65-and-over share, under-15 share and poverty rate using the 428 neighborhoods with all three values. Weight the age shares at 25% each and poverty at 50%.</p>
+<p>Use quintiles of the resulting SVI to define five relative classes. Neighborhoods with missing inputs remain unscored. <a href="./vulnerability.html">Chapter 03</a></p>
+</section>
+</div>
+</div>
+<section id="svi-normalization-ranges" class="level3">
+<h3 class="anchored" data-anchor-id="svi-normalization-ranges">SVI Normalization Ranges</h3>
+<p>Min–max normalization subtracts the observed minimum and divides by the observed range. Among the 428 complete neighborhoods, the ranges were 0–52% for residents aged 65 and over, 0–40% for residents under 15 and 0–26.2% for people living in poverty.</p>
+</section>
+</section>
+<section id="adaptation-priority-assessment" class="level2 research-framework">
+<h2 class="research-framework anchored" data-anchor-id="adaptation-priority-assessment">Integrated Assessment</h2>
+<p>For the 512 neighborhoods with usable values for both physical indicators, Chapter 02 identifies high values at or above each P80 cutoff. The displayed cutoffs are <strong>0.30306</strong> for FHI and <strong>30.78%</strong> for High Exposure Rate. The classification uses full precision.</p>
+<p>The four physical groups are High Hazard and Exposure, High Exposure Only, High Hazard Only and Neither High. Chapter 04 combines them with the saved SVI classes.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Final classification</th>
+<th>Assignment rule</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Integrated Priority</td>
+<td>Both physical indicators are high and SVI is High or Very High.</td>
+</tr>
+<tr class="even">
+<td>Exposure-based Priority Only</td>
+<td>Exposure alone is high and SVI is High or Very High.</td>
+</tr>
+<tr class="odd">
+<td>Hazard-based Priority Only</td>
+<td>Hazard alone is high and SVI is High or Very High.</td>
+</tr>
+<tr class="even">
+<td>Other Assessed</td>
+<td>All three indicators are available and no priority rule is met.</td>
+</tr>
+<tr class="odd">
+<td>Incomplete Assessment</td>
+<td>At least one indicator is unavailable. Known values are retained.</td>
+</tr>
+</tbody>
+</table>
+<p>The assessment identifies 43 priority neighborhoods among the 428 with complete data. The building counts shown in Chapter 04 describe the scale of potential work.</p>
+<p><a href="./priority.html" class="btn btn-outline-primary">Explore the assessment in Chapter 04</a></p>
+</section>
+<section id="sensitivity-analysis" class="level2 research-framework">
+<h2 class="research-framework anchored" data-anchor-id="sensitivity-analysis">Sensitivity Analysis</h2>
+<div class="framework-grid framework-grid-two">
+<div class="framework-card framework-step data-hazard">
+<p><span class="framework-marker">01</span></p>
+<section id="flood-hazard-index" class="level3">
+<h3 class="anchored" data-anchor-id="flood-hazard-index">Flood Hazard Index</h3>
+<p>Chapter 01 compares the equal-weight baseline with three scenarios that give 60% weight to median depth, area flooded to at least 10 cm or area flooded to at least 30 cm, respectively. Twelve neighborhoods appear in the top 15 under all four scenarios. <a href="./hazard.html#sensitivity-analysis">FHI sensitivity analysis</a></p>
+</section>
+</div>
+<div class="framework-card framework-step data-vulnerability">
+<p><span class="framework-marker">03</span></p>
+<section id="social-vulnerability-index-1" class="level3">
+<h3 class="anchored" data-anchor-id="social-vulnerability-index-1">Social Vulnerability Index</h3>
+<p>Chapter 03 compares the baseline, equal-weight, demographic-focused and economic-focused scenarios across the same 428 neighborhoods. Spearman rank correlations with the baseline range from 0.778 to 0.844 for the alternatives. Three neighborhoods appear in the top 15 under all four schemes. <a href="./vulnerability.html#sensitivity-analysis">SVI sensitivity analysis</a></p>
+</section>
+</div>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Victoria Zeng &amp; Johnny Chen | University of Pennsylvania | 2026</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+<script defer="" src="outputs/shared/frame.js"></script>
+
+
+
+
+</body></html>

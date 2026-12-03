@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Integrated Adaptation Priorities</title>
+  <link rel="stylesheet" href="../shared/chapter-theme.css">
+  <link rel="stylesheet" href="integrated-priority.css">
+  <script defer src="integrated-priority-data.js"></script>
+  <script defer src="integrated-priority.js"></script>
+</head>
+<body class="chapter-dashboard chapter-theme-priority integrated-dashboard">
+  <main>
+    <dl id="priority-counts" class="integrated-counts" aria-label="Priority counts"></dl>
+    <div class="integrated-controls">
+      <div><label for="priority-filter">Priority type</label> <select id="priority-filter"></select></div>
+      <button id="clear-neighborhood" type="button" disabled>Clear selection</button>
+    </div>
+    <p id="neighborhood-selection" class="integrated-status" role="status">All neighborhoods</p>
+    <div class="integrated-panels">
+      <section aria-labelledby="priority-map-title">
+        <h2 id="priority-map-title">Neighborhood priorities</h2>
+        <svg id="priority-map" role="group" aria-labelledby="priority-map-title"></svg>
+        <ul id="priority-map-key" class="integrated-legend" aria-label="Map legend"></ul>
+      </section>
+      <section aria-labelledby="priority-table-title">
+        <h2 id="priority-table-title">Neighborhood indicators</h2>
+        <p id="pinned-note" class="integrated-status" hidden>Selected neighborhood shown above this filter’s results.</p>
+        <table id="priority-table" role="table" aria-labelledby="priority-table-title">
+          <thead role="rowgroup">
+            <tr role="row">
+              <th scope="col">Neighborhood</th>
+              <th scope="col"><abbr title="Flood Hazard Index">FHI</abbr></th>
+              <th scope="col" title="Confirmed high-exposure rate">Exposure Rate</th>
+              <th scope="col" title="Confirmed highly exposed building count">Building Count</th>
+              <th scope="col" title="Social Vulnerability Index score">SVI</th>
+              <th scope="col" title="Social Vulnerability Index classification">SVI Level</th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup"></tbody>
+        </table>
+        <div class="integrated-pagination">
+          <span id="table-range" role="status"></span>
+          <div>
+            <button id="previous-neighborhoods" type="button" aria-label="Previous neighborhoods">Previous</button>
+            <button id="next-neighborhoods" type="button" aria-label="Next neighborhoods">Next</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <noscript>The map and table require JavaScript.</noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.27">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Building Exposure – Amsterdam Flood Adaptation</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7dfe7b141856ef1d49f4034abd59a6fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="outputs/shared/chapter-theme.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Amsterdam Flood Adaptation</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./methodology.html"> 
+<span class="menu-text">Research Framework</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-spatial-analysis" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Spatial Analysis</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-spatial-analysis">    
+        <li>
+    <a class="dropdown-item" href="./hazard.html">
+ <span class="dropdown-text">Pluvial Flood Hazard</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./exposure.html">
+ <span class="dropdown-text">Building Exposure</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./vulnerability.html">
+ <span class="dropdown-text">Social Vulnerability</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./priority.html">
+ <span class="dropdown-text">Integrated Adaptation Priority</span></a>
+  </li>  
+    </ul>
+  </li>
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#exposure-by-building-use" id="toc-exposure-by-building-use" class="nav-link active" data-scroll-target="#exposure-by-building-use">02.1 Exposure by Building Use</a></li>
+  <li><a href="#exposure-by-construction-period" id="toc-exposure-by-construction-period" class="nav-link" data-scroll-target="#exposure-by-construction-period">02.2 Exposure by Construction Period</a></li>
+  <li><a href="#building-exposure-and-protection-priority" id="toc-building-exposure-and-protection-priority" class="nav-link" data-scroll-target="#building-exposure-and-protection-priority">02.3 Building Exposure and Protection Priority</a></li>
+  <li><a href="#flood-hazard-and-building-exposure" id="toc-flood-hazard-and-building-exposure" class="nav-link" data-scroll-target="#flood-hazard-and-building-exposure">02.4 Flood Hazard and Building Exposure</a></li>
+  <li><a href="#limitations" id="toc-limitations" class="nav-link" data-scroll-target="#limitations">02.5 Limitations</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Building Exposure</h1>
+<p class="subtitle lead">Where intense rainfall affects the built environment</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<div class="chapter-label chapter-theme-exposure">
+<p>SPATIAL ANALYSIS / CHAPTER 02</p>
+</div>
+<div class="chapter-introduction">
+<div class="chapter-number">
+<p>02</p>
+</div>
+<section id="which-neighborhoods-have-the-greatest-building-exposure-to-flooding" class="level3 unlisted unnumbered">
+<h3 class="unlisted unnumbered anchored" data-anchor-id="which-neighborhoods-have-the-greatest-building-exposure-to-flooding">Which neighborhoods have the greatest building exposure to flooding?</h3>
+<p>Flood hazard describes where surface flooding may be severe. The building exposure rate measures the share of eligible buildings with confirmed high exposure.</p>
+<p>This chapter compares exposure rates and counts across neighborhoods, building uses and construction periods. It identifies priorities for building protection and concludes by examining where high flood hazard and high building exposure coincide.</p>
+</section>
+</div>
+<div class="grid">
+<section id="section" class="level3 unlisted unnumbered g-col-12 g-col-md-4 stat-card">
+<h3 class="unlisted unnumbered anchored" data-anchor-id="section">137,685</h3>
+<p>Eligible Buildings</p>
+</section>
+<section id="section-1" class="level3 unlisted unnumbered g-col-12 g-col-md-4 stat-card">
+<h3 class="unlisted unnumbered anchored" data-anchor-id="section-1">16,869</h3>
+<p>Confirmed High-Exposure Buildings</p>
+</section>
+<section id="section-2" class="level3 unlisted unnumbered g-col-12 g-col-md-4 stat-card">
+<h3 class="unlisted unnumbered anchored" data-anchor-id="section-2">12.25%–13.69%</h3>
+<p>Estimated High-Exposure Rate Range</p>
+</section>
+</div>
+<p>Buildings are classified as highly exposed when modeled water depths around them reach or exceed 20 cm under the 70 mm/h rainfall scenario. Exposure is assessed using both the number and proportion of highly exposed buildings.</p>
+<div class="single-map-display">
+  <figure class="single-map-figure figure">
+    <div class="single-map-viewport">
+      <img src="outputs/exposure/exposure-rate.svg" width="3020" height="1590" alt="Confirmed high building exposure rates across Amsterdam. Five unevaluated neighborhoods are gray." decoding="async" class="figure-img">
+    </div>
+    <figcaption class="figure-caption">FIG. 02.01 — HIGH BUILDING EXPOSURE RATE</figcaption>
+  </figure>
+  <p class="single-map-reading">Higher building exposure rates are visible in parts of central Amsterdam, contrasting with the large, continuous flood patches observed along the urban periphery in Chapter 01.</p>
+  <a class="single-map-fullsize" href="outputs/exposure/exposure-rate.svg">View the full-size map and legend</a>
+</div>
+<section id="exposure-by-building-use" class="level2">
+<h2 class="anchored" data-anchor-id="exposure-by-building-use">02.1 Exposure by Building Use</h2>
+<p>To understand how flooding may affect different urban functions, we compare high-exposure rates and building counts across different building uses.</p>
+<div class="grid">
+<div class="g-col-12 g-col-md-6">
+<div class="chapter-figure">
+<p><img src="outputs/exposure/use-rates.svg" alt="Ranked bar chart with accommodation and offices showing the highest confirmed exposure shares" loading="lazy"></p>
+<div class="figure-caption">
+<p>FIG. 02.02 — EXPOSURE RATE BY BUILDING USE</p>
+</div>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="chapter-figure">
+<p><img src="outputs/exposure/use-counts.svg" alt="Ranked bar chart with residential buildings showing the largest confirmed exposure count" loading="lazy"></p>
+<div class="figure-caption">
+<p>FIG. 02.03 — EXPOSURE COUNT BY BUILDING USE</p>
+</div>
+</div>
+</div>
+</div>
+<p>Accommodation and office buildings have the highest confirmed exposure rates (38.58% and 30.88%). Residential buildings have the lowest exposure rate but the largest number of highly exposed buildings (14,774), reflecting their dominant share of the building stock.</p>
+</section>
+<section id="exposure-by-construction-period" class="level2">
+<h2 class="anchored" data-anchor-id="exposure-by-construction-period">02.2 Exposure by Construction Period</h2>
+<p>We further examine building exposure by construction period to understand how flooding may affect Amsterdam’s historic built environment.</p>
+<div class="grid exposure-age-figures">
+<div class="g-col-12 g-col-md-6">
+<div class="chapter-figure">
+<p><img src="outputs/exposure/construction-period.svg" alt="Bar chart showing the highest confirmed exposure share among buildings constructed before 1900" loading="lazy"></p>
+<div class="figure-caption">
+<p>FIG. 02.04 — EXPOSURE RATE BY CONSTRUCTION PERIOD</p>
+</div>
+<p><span class="small text-body-secondary">The Unknown category contains 169 buildings.</span></p>
+</div>
+</div>
+<div class="g-col-12 g-col-md-6">
+<div class="chapter-figure">
+<p><img src="outputs/exposure/historic-buildings.svg" alt="Map showing the concentration of highly exposed pre-1900 buildings in central Amsterdam" loading="lazy"></p>
+<div class="figure-caption">
+<p>FIG. 02.05 — HIGHLY EXPOSED PRE-1900 BUILDINGS</p>
+</div>
+</div>
+</div>
+</div>
+<p>Buildings constructed before 1900 have the highest confirmed exposure rate (40.50%), with 6,657 highly exposed buildings concentrated primarily in central Amsterdam. This highlights the importance of considering historic building preservation in flood adaptation planning.</p>
+</section>
+<section id="building-exposure-and-protection-priority" class="level2">
+<h2 class="anchored" data-anchor-id="building-exposure-and-protection-priority">02.3 Building Exposure and Protection Priority</h2>
+<p>Select a construction period to compare exposure rates and counts across neighborhoods. <strong>Highlight Protection Priority</strong> switches to <strong>All Buildings</strong> and shows neighborhoods that meet or exceed both 80th-percentile cutoffs, <strong>30.78% confirmed high exposure</strong> and <strong>53 confirmed highly exposed buildings</strong>. These cutoffs are based on the 512 neighborhoods with valid FCAB scores. In this mode, <strong>Show Historic Building Focus</strong> highlights neighborhoods identified by the pre-1900 building screen.</p>
+<iframe class="chapter-explorer exposure-dashboard" title="Interactive building exposure and protection priority map and scatterplot" loading="lazy" scrolling="no" src="outputs/exposure/neighborhood-explorer.html">
+</iframe>
+<div class="figure-caption">
+<p>FIG. 02.06 — BUILDING EXPOSURE AND PROTECTION PRIORITY</p>
+</div>
+<p>Neighborhoods with similar exposure rates can have very different numbers of highly exposed buildings. The highest confirmed counts are in Bloemgrachtbuurt (321), Felix Meritisbuurt (297) and Weteringbuurt (286).</p>
+<p>The 61 neighborhoods meeting both cutoffs cluster around Burgwallen, Jordaan and the canal belt, with further concentrations in Museumkwartier and De Pijp. Together they contain 8,327 confirmed highly exposed buildings, or 49.4% of the citywide total in the study.</p>
+<p>Historic building exposure shows where flood protection may need to be coordinated with building preservation.</p>
+<p><a href="outputs/exposure/neighborhood-explorer.html" target="_blank" rel="noopener">Open the interactive figure in a separate tab</a></p>
+</section>
+<section id="flood-hazard-and-building-exposure" class="level2">
+<h2 class="anchored" data-anchor-id="flood-hazard-and-building-exposure">02.4 Flood Hazard and Building Exposure</h2>
+<p>This comparison identifies where relatively severe surface flooding and high building exposure occur together under the study rainfall scenario. A neighborhood is high on an indicator if it meets or exceeds that indicator’s 80th percentile, calculated among the 512 neighborhoods with both measures available. Select a neighborhood on the map or scatterplot to highlight it in both.</p>
+<iframe class="chapter-explorer hazard-exposure-dashboard" title="Interactive map and scatterplot comparing flood hazard and building exposure" loading="lazy" scrolling="no" src="outputs/exposure/hazard-exposure.html">
+</iframe>
+<div class="figure-caption">
+<p>FIG. 02.07 — FLOOD HAZARD AND BUILDING EXPOSURE</p>
+</div>
+<p>The <strong>33 neighborhoods with both high hazard and high exposure</strong> show where relatively severe surface flooding and high building exposure coincide. They cluster around Burgwallen-Nieuwe Zijde, Jordaan, the southern canal belt and Museumkwartier. Another 70 neighborhoods have high hazard only, and 70 have high exposure only. The weak correlations and the differences between these groups show why both measures are useful when identifying where surface flooding and exposure of buildings warrant attention.</p>
+</section>
+<section id="limitations" class="level2">
+<h2 class="anchored" data-anchor-id="limitations">02.5 Limitations</h2>
+<p>This assessment measures potential building exposure under a single rainfall scenario. It does not estimate indoor flooding, structural damage, or repair costs. Exposure rates may also be sensitive to small building counts.</p>
+<p>Unknown FCAB scores introduce additional uncertainty. The lower exposure bound includes only confirmed high-exposure buildings, while the upper bound assumes all buildings with unknown scores are highly exposed. Both use all eligible buildings as the denominator.</p>
+<p>This uncertainty is particularly relevant in Weesp, where lower score coverage (87.58%) results in a wider exposure range of 3.00%–15.41%.</p>
+<hr>
+<p>Flood hazard and building exposure show where surface flooding and building protection may warrant attention. Chapter 03 turns to social vulnerability to examine which communities may need more support preparing for, responding to and recovering from flooding.</p>
+<div class="chapter-nav">
+<p><a href="./hazard.html" class="btn btn-outline-primary">Previous Chapter — Pluvial Flood Hazard</a></p>
+<p><a href="./vulnerability.html" class="btn btn-outline-primary">Next Chapter — Social Vulnerability</a></p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Victoria Zeng &amp; Johnny Chen | University of Pennsylvania | 2026</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+<script defer="" src="outputs/shared/frame.js"></script>
+
+
+
+
+</body></html>

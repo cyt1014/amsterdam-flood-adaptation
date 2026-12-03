@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flood Hazard and Building Exposure</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="../shared/chapter-theme.css">
+  <style>
+    .comparison-stats { display: flex; flex-wrap: wrap; gap: .55rem 1.5rem; margin: 0 0 1rem; }
+    .comparison-stats div { display: flex; gap: .45rem; align-items: baseline; }
+    .comparison-stats dt { font-size: .85rem; color: #4d5159; }
+    .comparison-stats dd { margin: 0; font-size: 1.15rem; font-weight: 650; color: var(--chapter-accent); }
+    .comparison_threshold_marks text, .comparison_exposure_threshold_marks text, .comparison_quadrant_marks text {
+      paint-order: stroke;
+      stroke: white;
+      stroke-width: 2.75px;
+      stroke-linejoin: round;
+      pointer-events: none;
+    }
+  </style>
+  <script defer src="../shared/vega.js"></script>
+  <script defer src="../shared/vega-lite.js"></script>
+  <script defer src="../shared/vega-embed.js"></script>
+  <script defer src="../shared/linked-neighborhood-charts.js"></script>
+  <script defer src="hazard-exposure-data.js"></script>
+  <script defer src="hazard-exposure.js"></script>
+</head>
+<body class="chapter-dashboard chapter-theme-exposure">
+  <main aria-label="Flood Hazard and Building Exposure">
+    <dl class="comparison-stats" aria-label="Comparison statistics">
+      <div><dt>Meet both P80 cutoffs</dt><dd id="both-p80"></dd></div>
+      <div><dt>Pearson r</dt><dd id="pearson"></dd></div>
+      <div><dt>Spearman ρ</dt><dd id="spearman"></dd></div>
+      <div><dt>Neighborhoods assessed</dt><dd id="sample-size"></dd></div>
+    </dl>
+    <div class="dashboard-toolbar">
+      <p id="selection-summary" role="status">All neighborhoods</p>
+      <button type="button" id="reset">Clear Selection</button>
+    </div>
+    <p id="status" role="alert" hidden></p>
+    <div id="chart"></div>
+  </main>
+</body>
+</html>
