@@ -1,0 +1,142 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/wijken/schema",
+  "title": "Wijken",
+  "description": "Het Bestand Wijk- en Buurtkaart 2025 bevat de geometrie van alle gemeenten, wijken en buurten in Nederland met als attribuut een aantal statistische kerncijfers. De begrenzingen van wijken en buurten zijn voor een groot deel gebaseerd op wat de gemeenten aan het CBS doorgeven. De gemeentegrens is afkomstig uit de BRK van het Kadaster. De land-watergrens uit het Bestand Bodemgebruik 2017.",
+  "type": "object",
+  "required": [
+    "id"
+  ],
+  "properties": {
+    "id": {
+      "readOnly": true,
+      "x-ogc-role": "id",
+      "description": "De unieke identificatie van dit feature. Dit ID zou stabiel moeten zijn door de tijd heen en altijd naar hetzelfde feature moeten verwijzen.",
+      "type": "string",
+      "format": "uuid"
+    },
+    "aantal_huishoudens": {
+      "type": "integer"
+    },
+    "aantal_inwoners": {
+      "type": "integer"
+    },
+    "bevolkingsdichtheid_inwoners_per_km2": {
+      "type": "integer"
+    },
+    "gemeentecode": {
+      "type": "string"
+    },
+    "gemeentenaam": {
+      "type": "string"
+    },
+    "gemiddelde_huishoudsgrootte": {
+      "type": "number",
+      "format": "double"
+    },
+    "geometry": {
+      "x-ogc-role": "primary-geometry",
+      "format": "geometry-multipolygon"
+    },
+    "indelingswijziging_wijken_en_buurten": {
+      "type": "integer"
+    },
+    "jaar": {
+      "type": "integer"
+    },
+    "jrstatcode": {
+      "type": "string"
+    },
+    "mannen": {
+      "type": "integer"
+    },
+    "omgevingsadressendichtheid": {
+      "type": "integer"
+    },
+    "oppervlakte_land_in_ha": {
+      "type": "integer"
+    },
+    "oppervlakte_totaal_in_ha": {
+      "type": "integer"
+    },
+    "oppervlakte_water_in_ha": {
+      "type": "integer"
+    },
+    "perc_geb_buiten_nl_met_herkomstlnd_buiten_europa": {
+      "type": "integer"
+    },
+    "perc_geb_buiten_nl_met_herkomstlnd_in_europa_ex_nl": {
+      "type": "integer"
+    },
+    "perc_geb_in_nl_met_herkomstland_buiten_europa": {
+      "type": "integer"
+    },
+    "perc_geb_in_nl_met_herkomstland_in_europa_ex_nl": {
+      "type": "integer"
+    },
+    "percentage_eenpersoonshuishoudens": {
+      "type": "integer"
+    },
+    "percentage_geb_in_nl_met_herkomstland_nederland": {
+      "type": "integer"
+    },
+    "percentage_gehuwd": {
+      "type": "integer"
+    },
+    "percentage_gescheid": {
+      "type": "integer"
+    },
+    "percentage_huishoudens_met_kinderen": {
+      "type": "integer"
+    },
+    "percentage_huishoudens_zonder_kinderen": {
+      "type": "integer"
+    },
+    "percentage_met_herkomstland_buiten_europa": {
+      "type": "integer"
+    },
+    "percentage_met_herkomstland_nederland": {
+      "type": "integer"
+    },
+    "percentage_met_herkomstland_uit_europa_excl_nl": {
+      "type": "integer"
+    },
+    "percentage_ongehuwd": {
+      "type": "integer"
+    },
+    "percentage_personen_0_tot_15_jaar": {
+      "type": "integer"
+    },
+    "percentage_personen_15_tot_25_jaar": {
+      "type": "integer"
+    },
+    "percentage_personen_25_tot_45_jaar": {
+      "type": "integer"
+    },
+    "percentage_personen_45_tot_65_jaar": {
+      "type": "integer"
+    },
+    "percentage_personen_65_jaar_en_ouder": {
+      "type": "integer"
+    },
+    "percentage_verweduwd": {
+      "type": "integer"
+    },
+    "stedelijkheid_adressen_per_km2": {
+      "type": "integer"
+    },
+    "vrouwen": {
+      "type": "integer"
+    },
+    "water": {
+      "type": "string"
+    },
+    "wijkcode": {
+      "type": "string"
+    },
+    "wijknaam": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

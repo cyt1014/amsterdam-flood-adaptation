@@ -1,0 +1,77 @@
+Amsterdam BAG Pand 数据获取与质量验证报告
+
+一、范围与方法
+下载完成（纽约）：2026-11-30T21:35:04.144328-05:00
+API：https://api.pdok.nl/kadaster/bag/ogc/v2
+Pand collection updated：2026-11-30T00:00:00Z；前后未改变。
+CBS 市界：GM0363，两条水陆记录求并集；20 个 5 km 分块空间查询，市界未覆盖面积 0 m²。
+保留与市界相交的完整轮廓，包括跨界和仅相接对象；没有裁切或设置缓冲。没有按状态、用途或年份删除。
+二、分页完整性
+共 248 个下载页；每个查询均读至 next 链接消失。
+跨分块重复 1164 条（完全一致后按 PDOK UUID 合并）；单查询分页重复 0；冲突 0。
+接口没有独立 total/numberMatched；不能宣称与服务器独立总数一致。四个区域另行重新分页查询核对 ID 集合。
+三、规模与几何
+总记录 211539；唯一 BAG ID 211539；唯一 PDOK UUID 211539。
+CRS EPSG:28992；范围 [110371.89, 476804.095, 135519.143, 493756.595]；类型 {'Polygon': 211539}。
+空几何 0；空对象 0；无效几何 0。
+面积分位数（m²）：{'0.0': 0.379021000009722, '0.01': 3.441695490000932, '0.05': 4.83824780001451, '0.5': 54.52905349983418, '0.95': 390.49024109983236, '0.99': 2026.3420241803915, '1.0': 293415.4335699902}
+面积 <1 m²：9；>100000 m²：1。仅人工核查标记，未删除。
+四、状态分布与建议
+Pand in gebruik: 195976；建议作为现有建筑主要分析对象
+Pand gesloopt: 8922；保留原始记录，建议不纳入现有在用建筑基准
+Niet gerealiseerd pand: 3037；保留原始记录，建议不纳入现有在用建筑基准
+Bouwvergunning verleend: 1549；保留原始记录，建议不纳入现有在用建筑基准
+Bouw gestart: 839；在建建筑单列，后续可设扩展情景
+Verbouwing pand: 712；建议纳入现有建筑，标记改建状态
+Sloopvergunning verleend: 184；建议作为可能仍存在的建筑保留，另作敏感性检查；获拆除许可不等于已拆除
+Pand in gebruik (niet ingemeten): 173；建议纳入现有建筑，单独标记尚未最终测绘
+Pand ten onrechte opgevoerd: 147；保留原始记录，建议不纳入现有在用建筑基准
+五、建造年份
+最小 8；最大 9999；分布 {'null': 0, 'zero': 0, 'before_1600_positive': 1299, '1600_1799': 5295, '1800_1899': 12295, '1900_1944': 65761, '1945_1969': 32148, '1970_1989': 29862, '1990_2009': 39929, '2010_2019': 15632, '2020_2026': 9226, 'future': 92, 'negative': 0}
+小于1000年 1；未来年 92；并非全部可判定为错误，需结合规划/在建状态。
+六、用途与关系
+用途成员统计（多用途重复计入各用途）：{'woonfunctie': 126896, 'overige gebruiksfunctie': 10301, 'winkelfunctie': 8731, 'industriefunctie': 7749, 'kantoorfunctie': 6308, 'bijeenkomstfunctie': 6061, 'onderwijsfunctie': 986, 'logiesfunctie': 772, 'sportfunctie': 703, 'gezondheidszorgfunctie': 656, 'celfunctie': 7}
+多用途建筑：20483。
+缺用途且0使用单元：67969；缺用途且有使用单元：0。
+关系数组长度与 aantal_verblijfsobjecten 不同：0。
+保留原始逗号分隔用途、关系JSON、全部原始properties JSON；不把无用途建筑归为住宅/工业。Pand用途已由VBO汇总，本阶段不额外下载VBO。
+七、关键字段缺失
+aantal_verblijfsobjecten: null 0 (0.0000%)；空字符串 0；空数组 0
+bouwjaar: null 0 (0.0000%)；空字符串 0；空数组 0
+documentdatum: null 0 (0.0000%)；空字符串 0；空数组 0
+documentnummer: null 0 (0.0000%)；空字符串 0；空数组 0
+gebruiksdoel: null 67969 (32.1307%)；空字符串 0；空数组 0
+geconstateerd: null 0 (0.0000%)；空字符串 0；空数组 0
+identificatie: null 0 (0.0000%)；空字符串 0；空数组 0
+rdf_seealso: null 0 (0.0000%)；空字符串 0；空数组 0
+status: null 0 (0.0000%)；空字符串 0；空数组 0
+verblijfsobject: null 67969 (32.1307%)；空字符串 0；空数组 0
+八、空间覆盖
+完整位于市界 211516；跨界或接边 23；仅接边 0。
+Buurt 无匹配 0；跨多个Buurt 151；不强制唯一归属。
+非水体Buurt零建筑：[{'buurtcode': 'BU0363MK01', 'buurtnaam': 'Buiteneiland'}, {'buurtcode': 'BU0363MK03', 'buurtnaam': 'Pampusbuurt-Oost'}]
+Weesp 相交建筑 15227；采用的Wijk代码 ['WK0363SB', 'WK0363SC', 'WK0363SD', 'WK0363SE']。
+Historic center: 独立API 3232，下载集合 3232，ID集合一致=True。
+Port / industrial: 独立API 743，下载集合 743，ID集合一致=True。
+Zuidas混合用途参考区（额外检查）: 独立API 693，下载集合 693，ID集合一致=True。
+Weesp: 独立API 3167，下载集合 3167，ID集合一致=True。
+九、栅格与时间兼容
+{'path': 'Amsterdam_python-selected\\data\\processed\\pluvial_70mm_1h_amsterdam.tif', 'crs': 'EPSG:28992', 'bounds': [110000.0, 475000.0, 140000.0, 495000.0], 'resolution': [0.5, 0.5], 'transform': [0.5, 0.0, 110000.0, 0.0, -0.5, 495000.0, 0.0, 0.0, 1.0], 'size': [60000, 40000], 'nodata': -9999.0, 'same_crs': True, 'footprints_outside_raster_rectangle': 0, 'pixel_values_read': False, 'valid_water_depth_coverage_not_tested': True}
+矢量顶点不需要落在0.5m格网上；本阶段只核对坐标系和外包范围，没有读取水深像元、重采样或计算暴露。
+BAG是2026动态快照，CBS是2025区划/人口；洪水数据目录/SLD指向2026，但地形及模型精确时点未核实。BAG文书日期不是统一观测时点。
+十、适用性与限制
+可作为后续Building Exposure Analysis的完整轮廓输入；正式分析前需确定状态基准、处理少量质量标记，并明确洪水NoData/时间差异。
+Pand不等于单套住房、户数、人口或层数；不含建筑入口高程、首层高度、损失函数、单位用途面积。若需要这些信息再补充VBO或其他数据。
+空间查询无法找出没有任何几何的全市建筑，因此空几何统计仅针对空间接口实际返回/所选数据，不证明全国源库无缺失。
+接口为每日更新服务，没有事务快照或历史datetime查询保证；本次前后collection更新时间相同。
+四区复查证明这些查询结果集一致，不能代替独立权威建筑总数核验。
+所有受保护既有文件SHA-256前后相同；没有修改notebook、CBS、洪水文件或原分析框架。
+详细字段见field_dictionary.csv；完整统计见validation_details.json；请求与来源见provenance.json/request_log.json；图见building_coverage_check.png。
+
+十一、最终人工检查与补充核验
+外围住宅区采用 CBS Holendrecht-West/Oost 附近范围：(125500, 478500, 127500, 480000)；独立API 2936，下载集合 2936，ID集合完全一致。检查图已更新。
+原Zuidas范围保留为额外混合用途参考区，其693个ID核对仍有效。
+BU0363MK01 Buiteneiland 独立API精确相交建筑数：0。因此没有发现下载遗漏证据；零记录的现实原因未进一步核实。
+BU0363MK03 Pampusbuurt-Oost 独立API精确相交建筑数：0。因此没有发现下载遗漏证据；零记录的现实原因未进一步核实。
+Pand buiten gebruik：0。建造年份异常清单 construction_year_review.csv 共93条：8年1条（未实现），9999年92条（90条已拆除、2条未实现），原值和记录均保留。
+人工检查图未见明显分块断带；此为视觉检查和API一致性结果，不是独立权威建筑总数验证。

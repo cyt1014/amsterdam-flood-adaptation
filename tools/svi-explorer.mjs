@@ -13,7 +13,7 @@ const tooltipFields = [
 ];
 
 function sviRanges() {
-  const csv = new URL('../../data/social_vulnerability/processed_v2/normalization_parameters.csv', import.meta.url);
+  const csv = new URL('../analysis/data/social_vulnerability/processed_v2/normalization_parameters.csv', import.meta.url);
   const [, ...lines] = readFileSync(csv, 'utf8').trim().split(/\r?\n/);
   return Object.fromEntries(lines.map(line => {
     const [field, minimum, maximum] = line.split(',');

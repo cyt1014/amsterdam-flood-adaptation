@@ -1,0 +1,52 @@
+{
+  "api": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1",
+  "municipality": "GM0363",
+  "dataset_year": 2025,
+  "crs": "EPSG:28992",
+  "retrieved_utc": "2026-11-25T08:20:23.668861+00:00",
+  "collection_updated": {
+    "gemeenten": "2026-06-03T12:22:51Z",
+    "wijken": "2026-06-03T12:22:51Z",
+    "buurten": "2026-06-03T12:22:51Z"
+  },
+  "provider": "CBS",
+  "geometry_attribution": "CBS and Kadaster",
+  "license": "CC BY 4.0",
+  "all_original_properties_retained": true,
+  "water_records_retained": true,
+  "special_values_retained": true,
+  "geometry_repaired_or_simplified": false,
+  "other_city_feature_requests": 0,
+  "documentation": {
+    "cbs_field_definitions": {
+      "url": "https://www.cbs.nl/nl-nl/longread/diversen/2025/toelichting-wijk-en-buurtkaart-2023-2024-en-2025/5-beschrijving-kerncijfers",
+      "archived": true
+    },
+    "cbs_special_values": {
+      "url": "https://www.cbs.nl/nl-nl/longread/diversen/2025/toelichting-wijk-en-buurtkaart-2023-2024-en-2025/3-definities-en-verklaring-van-bijzondere-waarden",
+      "archived": true
+    },
+    "cbs_variable_availability": {
+      "url": "https://www.cbs.nl/nl-nl/longread/diversen/2025/toelichting-wijk-en-buurtkaart-2023-2024-en-2025/bijlage",
+      "archived": true
+    }
+  },
+  "existing_file_hashes": {
+    "grote kans（高概率）\\log.txt": "d44ce2d4dfe11354b6a4da46399205cc120904d667ca716f4b60ba5cf9b34c82",
+    "grote kans（高概率）\\MaximaleWaterdiepteNederland_Kaart1.tif": "7b909f14a3f8ef3c7567a3e2ceec89af9db7ee905de21f38e25adcabc3e94afb",
+    "kleine kans（低概率）\\log.txt": "cd118ba4071f7768df9a860ca76273789a73f5615e1d1c7e5252826621a86338",
+    "kleine kans（低概率）\\MaximaleWaterdiepteNederland_Kaart3.tif": "3db209126a301e10b2501f6732ad67103f7f661b8716f15fe7c6c1e891187c07",
+    "middelgrote kans\\log.txt": "82815e0ab0edc14a26ef959c991106b17a95ed41f80dbf3fddd16bae175a2f07",
+    "middelgrote kans\\MaximaleWaterdiepteNederland_Kaart2.tif": "0b8c8fd9e691f9aa9018a256da5a94d5d3825fb5e8e1664b05c0716624f9f985"
+  },
+  "existing_files_unchanged": true,
+  "package_versions": {
+    "python": "3.14.3",
+    "requests": "2.34.2",
+    "geopandas": "1.2.0",
+    "pandas": "3.1.1",
+    "pyogrio": "0.13.0",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "retrieved_utc": "2026-12-01T03:59:29.889234+00:00",
+  "service": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wfs",
+  "type_name": "kea_public:nl_fcab_omgevingsscore_wateroverlast_v20260806",
+  "version_in_layer_name": "20260806",
+  "bbox_epsg28992": [
+    110188.38400000334,
+    476708.62000000477,
+    135932.86300000548,
+    493893.6360000111
+  ],
+  "selection": "positive area overlap with union of both CBS GM0363 land/water records; whole footprints, no clipping",
+  "pagination": {
+    "count_requested": 5000,
+    "total_before": 198414,
+    "total_after": 198414,
+    "downloaded": 198414,
+    "unique_ids": 198414,
+    "unique_feature_ids": 198414,
+    "bag_ids_monotonic": true,
+    "pages": 40
+  },
+  "city_count": 139068,
+  "license": {
+    "name": "CC BY 4.0",
+    "attribution": "Klimaateffectatlas, 2026",
+    "evidence": "official download portal, archived sources/portal_app.js"
+  },
+  "source_urls": {
+    "official_data_access.html": "https://dutchclimaterisk.nl/hazards-data/water-related/acute/flood-pluvial-0/data-access/",
+    "official_assumptions.html": "https://dutchclimaterisk.nl/hazards-data/water-related/acute/flood-pluvial-0/assumptions-limitations/",
+    "portal.html": "https://www.klimaateffectatlas.nl/nl/download-data-waterdiepte-bij-hevige-neerslag",
+    "portal_app.js": "https://kea-downloadportal.cas-platform.nl/_app/immutable/nodes/2.DXMxnk18.js",
+    "wfs_capabilities.xml": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wfs?service=WFS&version=2.0.0&request=GetCapabilities",
+    "fcab_schema.xsd": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wfs?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=kea_public:nl_fcab_omgevingsscore_wateroverlast_v20260806",
+    "fcab_styles.xml": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wms?service=WMS&version=1.1.1&request=GetStyles&layers=kea_public:nl_fcab_omgevingsscore_wateroverlast_v20260806",
+    "official_story.json": "https://www.arcgis.com/sharing/rest/content/items/b4441896915d4c109dba95cb979efff0/data?f=json",
+    "model_metadata.zip": "https://www.klimaateffectatlas.nl/l/nl/library/download/urn:uuid:d01498d1-0c17-4996-b49d-93ffe622df30/metadata_waterdiepte_bij_korte_extreme_regen+%281%29.zip?format=save_to_disk"
+  },
+  "notes": [
+    "WFS is live, not a transactional snapshot: matching before/after counts and monotonic unique IDs reduce, but cannot eliminate, concurrent-edit risk.",
+    "Raw bbox candidate responses retained unchanged; final GeoPackage contains only exact city selection.",
+    "Score is building environment exposure, not damage, vulnerability, risk, or adaptation priority."
+  ],
+  "documentation_urls": {
+    "official_data_access.html": "https://dutchclimaterisk.nl/hazards-data/water-related/acute/flood-pluvial-0/data-access/",
+    "official_assumptions.html": "https://dutchclimaterisk.nl/hazards-data/water-related/acute/flood-pluvial-0/assumptions-limitations/",
+    "portal.html": "https://www.klimaateffectatlas.nl/nl/download-data-waterdiepte-bij-hevige-neerslag",
+    "portal_app.js": "https://kea-downloadportal.cas-platform.nl/_app/immutable/nodes/2.DXMxnk18.js",
+    "wfs_capabilities.xml": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wfs?service=WFS&version=2.0.0&request=GetCapabilities",
+    "fcab_schema.xsd": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wfs?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=kea_public:nl_fcab_omgevingsscore_wateroverlast_v20260806",
+    "fcab_styles.xml": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wms?service=WMS&version=1.1.1&request=GetStyles&layers=kea_public:nl_fcab_omgevingsscore_wateroverlast_v20260806",
+    "official_story.json": "https://www.arcgis.com/sharing/rest/content/items/b4441896915d4c109dba95cb979efff0/data?f=json",
+    "model_metadata.zip": "https://www.klimaateffectatlas.nl/l/nl/library/download/urn:uuid:d01498d1-0c17-4996-b49d-93ffe622df30/metadata_waterdiepte_bij_korte_extreme_regen+%281%29.zip?format=save_to_disk",
+    "water_depth_technical_documentation.pdf": "https://www.klimaateffectatlas.nl/l/nl/library/download/urn:uuid:da935ee3-0fdc-46cb-82b0-da012faec5d8/waterdiepte+bij+extreme+regen+-+technische+documentatie.pdf?format=save_to_disk",
+    "0c740e84-a48f-4684-aaf1-0b4a6c4eef76.jpeg": "https://www.arcgis.com/sharing/rest/content/items/b4441896915d4c109dba95cb979efff0/resources/0c740e84-a48f-4684-aaf1-0b4a6c4eef76.jpeg",
+    "original_download_styling.sld": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/fcab_omgevingsscore_wateroverlast/nl_fcab_omgevingsscore_wateroverlast_v20260806_styling.sld"
+  },
+  "metadata_api_urls": {
+    "download_api_datasets.json": "https://api.cas-platform.com/download-api/datasets",
+    "download_api_openapi_json.json": "https://api.cas-platform.com/download-api/openapi.json",
+    "fcab_dataset_details.json": "https://api.cas-platform.com/download-api/datasets/wateroverlast/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/fcab_omgevingsscore_wateroverlast",
+    "waterdepth_dataset_details.json": "https://api.cas-platform.com/download-api/datasets/wateroverlast/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte",
+    "portal_municipality_tiles.csv": "https://kea-downloadportal.cas-platform.nl/nederland_tegels_waterdieptekaarten_bestuurlijke_gebieden.csv"
+  },
+  "official_national_download": "https://api.cas-platform.com/download-api/download?datasets=wateroverlast/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/fcab_omgevingsscore_wateroverlast",
+  "national_archive_not_downloaded": true,
+  "raw_data_preserved": "raw/wfs_pages/*.geojson: exact original bbox response bodies, not screenshot-derived data",
+  "official_archive_object_last_modified": "2026-09-03T10:02:19.413000+00:00",
+  "updated_method_figure": "sources/0c740e84-a48f-4684-aaf1-0b4a6c4eef76.jpeg",
+  "technical_document": {
+    "document_date": "2026-09-04",
+    "pdf_creation": "2026-10-02",
+    "physical_pages": 27
+  },
+  "nodata_semantics_status": "Partially documented, not fully resolved: -9999 encoding verified; BGT water masks explicit; building DEM treatment explicit; dry/negative-depth/FCAB percentile NoData rules not fully documented.",
+  "source_access_limitations": [
+    "DutchClimateRisk HTML read via web research, but Python requests archive attempts encountered redirect loops; errors saved separately.",
+    "DGBC lists an 8 September 2026 explanatory attachment behind login/guest contact form; no personal information submitted, attachment not acquired.",
+    "Native FCAB source does not expose input pixel count, missing pixel count, full raw depth series, BAG snapshot date, or percentile implementation."
+  ],
+  "unknown_policy": "Official Onbekend overrides any numeric waterdiepte_p99. Missing matches and zero-VBO non-coverage stay separate; no missing value is imputed as zero.",
+  "buurt_assignment": "Maximum positive footprint overlap with 517 non-water buurten; lexicographic code breaks exact ties. Native source geometry ownership is a QA table. Existing-building comparisons reuse verified current BAG unique ownership, as in the previous test.",
+  "validation_results": "validation_summary.json",
+  "field_dictionary": "field_dictionary.csv",
+  "report": "validation_report.txt",
+  "raw_raster_source_identity": "metadata/raw_raster_source_identity.json: all 20 current object ETags matched local single-part or 5MiB-part multipart MD5 ETags, and byte counts matched.",
+  "software": {
+    "python": "3.14.6",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "rasterio": "1.5.2",
+    "pandas": "3.0.3"
+  },
+  "additional_official_references": {
+    "map_story": "https://www.klimaateffectatlas.nl/nl/waterdiepte-bij-korte-extreme-regen",
+    "DGBC_method_package": "https://www.dgbc.nl/publicaties/framework-climate-adaptive-buildings/"
+  }
+}

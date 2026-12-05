@@ -1,0 +1,16 @@
+{
+  "target": "data/bag/amsterdam_panden.gpkg",
+  "sha256": "1d4ed3df3d2d168dc5b2b6724c128b67ffc0b4b83b5fae155a2cf4206d538c12",
+  "parts": [
+    {
+      "name": "amsterdam_panden.gpkg.gz.part01",
+      "bytes": 41943040,
+      "sha256": "a9a14dbca63aa28f60d39b3d4c533f2ff37f1f5b54971b16938e912d2509087f"
+    },
+    {
+      "name": "amsterdam_panden.gpkg.gz.part02",
+      "bytes": 24231786,
+      "sha256": "5548b06be3d78b86e7105d9b20ed66d60419a6c614aae874b206a488f51656ee"
+    }
+  ]
+}

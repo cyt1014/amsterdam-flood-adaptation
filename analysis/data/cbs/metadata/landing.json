@@ -1,0 +1,105 @@
+{
+  "title": "CBS Wijken en Buurten 2025",
+  "description": "Het Bestand Wijk- en Buurtkaart 2025 bevat de geometrie van alle gemeenten, wijken en buurten in Nederland met als attribuut een aantal statistische kerncijfers. De begrenzingen van wijken en buurten zijn voor een groot deel gebaseerd op wat de gemeenten aan het CBS doorgeven. De gemeentegrens is afkomstig uit de BRK van het Kadaster. De land-watergrens uit het Bestand Bodemgebruik 2017.",
+  "keywords": [
+    {
+      "keyword": "CBS"
+    },
+    {
+      "keyword": "Wijken"
+    },
+    {
+      "keyword": "Buurten"
+    },
+    {
+      "keyword": "Gemeenten"
+    },
+    {
+      "keyword": "Statistiek"
+    },
+    {
+      "keyword": "Bevolkingdichtheid"
+    },
+    {
+      "keyword": "Inwoners"
+    },
+    {
+      "keyword": "Herkomst"
+    },
+    {
+      "keyword": "Autos"
+    },
+    {
+      "keyword": "Huishoudens"
+    },
+    {
+      "keyword": "Nabijheid"
+    }
+  ],
+  "links": [
+    {
+      "rel": "self",
+      "type": "application/json",
+      "title": "Landing page as JSON",
+      "href": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1?f=json"
+    },
+    {
+      "rel": "alternate",
+      "type": "text/html",
+      "title": "Landing page as HTML",
+      "href": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1?f=html"
+    },
+    {
+      "rel": "service-desc",
+      "type": "application/vnd.oai.openapi+json;version=3.0",
+      "title": "The JSON OpenAPI 3.0 document that describes the API offered at this endpoint",
+      "href": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/api?f=json"
+    },
+    {
+      "rel": "conformance",
+      "type": "application/json",
+      "title": "OGC API conformance classes implemented by the API offered at this endpoint",
+      "href": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/conformance?f=json"
+    },
+    {
+      "rel": "http://www.opengis.net/def/rel/ogc/1.0/conformance",
+      "type": "application/json",
+      "title": "OGC API conformance classes implemented by the API offered at this endpoint",
+      "href": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/conformance?f=json"
+    },
+    {
+      "rel": "license",
+      "type": "text/html",
+      "title": "CC BY 4.0",
+      "href": "https://creativecommons.org/licenses/by/4.0/deed.nl"
+    },
+    {
+      "rel": "preview",
+      "type": "image/png",
+      "title": "Thumbnail for the dataset shared via this API",
+      "href": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/resources/gemeenten.png"
+    },
+    {
+      "rel": "data",
+      "type": "application/json",
+      "title": "The JSON representation of the list of all data layers (collections) served from this endpoint",
+      "href": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections"
+    },
+    {
+      "rel": "http://www.opengis.net/def/rel/ogc/1.0/data",
+      "type": "application/json",
+      "title": "The JSON representation of the list of all data layers (collections) served from this endpoint",
+      "href": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections"
+    },
+    {
+      "rel": "http://www.opengis.net/def/rel/ogc/1.0/data-meta",
+      "title": "Metadata for OGC API Features at Nationaal Georegister",
+      "href": "https://nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/metadata/2d9bc8cd-96ef-43e5-863e-cfc157a4bb36"
+    },
+    {
+      "rel": "http://www.opengis.net/def/rel/ogc/1.0/data-meta",
+      "title": "Metadata for dataset at Nationaal Georegister",
+      "href": "https://nationaalgeoregister.nl/geonetwork/srv/dut/catalog.search#/metadata/4215aca9-0e91-4d64-8e28-4a20061901f2"
+    }
+  ]
+}

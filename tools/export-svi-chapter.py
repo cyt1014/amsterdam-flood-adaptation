@@ -16,7 +16,7 @@ from svi_map_style import NO_DATA, draw_map, indicator_tick_formatter, map_scale
 
 
 WEB = Path(__file__).resolve().parents[1]
-DATA = WEB.parent / "data/social_vulnerability/processed_v2/buurt_social_vulnerability.gpkg"
+DATA = WEB / "analysis/data/social_vulnerability/processed_v2/buurt_social_vulnerability.gpkg"
 OUTPUT = WEB / "outputs/vulnerability"
 PURPLE = "#7561A6"
 DARK_PURPLE = "#54278F"

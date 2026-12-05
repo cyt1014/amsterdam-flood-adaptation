@@ -43,36 +43,56 @@ FIG. 04.02 — INTEGRATED ADAPTATION PRIORITIES
 
 The nine integrated priorities include four neighborhoods in Burgwallen-Nieuwe Zijde and two in Museumkwartier. Exposure-based priorities include parts of Jordaan and Nieuwmarkt/Lastage. Hazard-based priorities are more dispersed, reaching Slotermeer-Noordoost, IJplein/Vogelbuurt, southeastern Amsterdam and Weesp. The patterns point to different locations for building protection, surface-water interventions and community support.
 
-## 04.3 Planning Recommendations
+## 04.3 Conclusion
+
+Amsterdam can identify where to investigate pluvial flood adaptation by considering flood hazard, building exposure and social vulnerability together. A hazard-only screen would overlook some neighborhoods with high building exposure. Including building exposure brings these neighborhoods into consideration, while social vulnerability identifies where physical measures may need to be paired with additional support for flood preparedness, response and recovery.
+
+The assessment identifies **43 priority neighborhoods** where high or very high social vulnerability coincides with high flood hazard, high building exposure or both. The physical indicators guide where to investigate surface-water management, building protection or a coordinated response.
+
+## 04.4 Planning Implications
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-4 .indicator-card .integrated-strategy-integrated}
 ### Integrated Priority {.unlisted .unnumbered}
 
-Coordinate drainage and surface-water storage with building-level protection. Pair physical improvements with accessible warnings, emergency assistance and targeted recovery support.
+Assess surface-water flow paths, drainage and storage alongside building entry points. Coordinate public-space and building-level measures where site findings support both, and plan resident support alongside the physical work.
 
 :::
 
 ::: {.g-col-12 .g-col-md-4 .indicator-card .integrated-strategy-exposure}
 ### Exposure-based Priority Only {.unlisted .unnumbered}
 
-Assess building entrances, ground floors and critical services for flood protection. Provide practical advice, retrofit assistance and recovery support to residents and building owners.
+Start with entrances, ground floors and building uses that may need protection. Use confirmed exposure counts to gauge the scale of the assessment, and check heritage constraints where older buildings are involved.
 
 :::
 
 ::: {.g-col-12 .g-col-md-4 .indicator-card .integrated-strategy-hazard}
 ### Hazard-based Priority Only {.unlisted .unnumbered}
 
-Investigate drainage bottlenecks, surface-water storage and safe routes through public space. Work with residents to identify access and mobility needs and plan emergency assistance.
+Check where water collects or flows through streets and public spaces. Investigate drainage and temporary storage options, and assess whether ponding could disrupt access to homes or essential services.
 
 :::
 
 :::
 
-## 04.4 Limitations
+### Social Equity Across Priority Areas
 
-Priorities depend on a single rainfall scenario, two relative P80 cutoffs and the existing SVI classes. Missing FCAB scores and incomplete social data limit the assessment. Site investigations and community consultation are needed before choosing interventions.
+Use the underlying age and poverty indicators to guide conversations with residents. Ask who can receive and act on flood warnings, who may need help during or after a flood, and whether tenants and households with limited resources can access retrofit or recovery assistance. Consider who would benefit from each measure and who would bear its cost.
+
+## 04.5 Scope and Limitations
+
+### Data Limitations
+
+Raster gaps and missing FCAB scores limit interpretation of the physical indicators. Missing social data leave some neighborhoods without a complete classification. Use the available physical indicators to flag areas for follow-up where warranted.
+
+### Methodological Limitations
+
+The assessment uses relative neighborhood thresholds and one modeled rainfall event of 70 mm in one hour. The final combined classification has yet to undergo a full sensitivity analysis across alternative thresholds and indicator weights. Estimating annual flood probability, indoor damage or the number of residents directly exposed requires additional evidence.
+
+### Implementation Considerations
+
+Use site surveys and available records of past flooding to check drainage, building entry points and access to essential services. Consult residents and service providers, then compare feasible measures by expected benefit, cost and maintenance needs.
 
 ::: {.chapter-nav}
 

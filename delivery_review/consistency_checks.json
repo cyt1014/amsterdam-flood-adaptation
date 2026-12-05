@@ -1,0 +1,242 @@
+{
+  "hazard": {
+    "neighborhoods": 517,
+    "stable_top15": 12,
+    "website_embedded_values_checked": 9321
+  },
+  "exposure": {
+    "eligible_buildings": 137685,
+    "confirmed_high": 16869,
+    "unknown": 1976,
+    "physical_sample": 512,
+    "cutoffs": {
+      "flood_hazard_index": 0.3030649781634183,
+      "exposure_rate_lower": 30.78021377296333
+    },
+    "physical_counts": {
+      "Neither High": 339,
+      "High Exposure Only": 70,
+      "High Hazard Only": 70,
+      "High Hazard and Exposure": 33,
+      "Incomplete Assessment": 5
+    },
+    "pearson": 0.17417293101095915,
+    "spearman": 0.12360137032400083,
+    "building_protection_screen": {
+      "neighborhoods": 61,
+      "confirmed_high_buildings": 8327
+    },
+    "use_results": {
+      "Accommodation": {
+        "high_exposure_count": 289,
+        "exposure_rate": 38.584779706275036
+      },
+      "Office": {
+        "high_exposure_count": 1768,
+        "exposure_rate": 30.882096069868997
+      },
+      "Residential": {
+        "high_exposure_count": 14774,
+        "exposure_rate": 12.00016244974211
+      }
+    },
+    "construction_periods": {
+      "Pre-1900": {
+        "eligible_count": 16439,
+        "high_exposure_count": 6657,
+        "exposure_rate": 40.49516393941237
+      },
+      "1900-1945": {
+        "eligible_count": 44250,
+        "high_exposure_count": 5875,
+        "exposure_rate": 13.27683615819209
+      },
+      "1946-1970": {
+        "eligible_count": 22300,
+        "high_exposure_count": 913,
+        "exposure_rate": 4.0941704035874436
+      },
+      "1971-2000": {
+        "eligible_count": 34067,
+        "high_exposure_count": 1868,
+        "exposure_rate": 5.4833122963571785
+      },
+      "Post-2000": {
+        "eligible_count": 20460,
+        "high_exposure_count": 1499,
+        "exposure_rate": 7.3264907135874875
+      },
+      "Unknown": {
+        "eligible_count": 169,
+        "high_exposure_count": 57,
+        "exposure_rate": 33.72781065088758
+      }
+    }
+  },
+  "svi": {
+    "complete": 428,
+    "insufficient": 89,
+    "ranges": {
+      "min": {
+        "elderly_pct": 0.0,
+        "children_pct": 0.0,
+        "poverty_2024_pct": 0.0
+      },
+      "max": {
+        "elderly_pct": 52.0,
+        "children_pct": 40.0,
+        "poverty_2024_pct": 26.2
+      }
+    },
+    "class_counts": {
+      "Insufficient Data": 89,
+      "Medium": 86,
+      "Very Low": 86,
+      "Very High": 86,
+      "Low": 85,
+      "High": 85
+    },
+    "weight_sensitivity": [
+      {
+        "scenario": "Baseline",
+        "sample_size": 428,
+        "spearman": 1.0,
+        "mean_abs_rank_change": 0.0,
+        "median_abs_rank_change": 0.0,
+        "max_abs_rank_change": 0.0,
+        "top15_overlap": 15,
+        "top15_retention_pct": 100.0,
+        "top15_jaccard": 1.0,
+        "top20_n": 86,
+        "top20_overlap": 86,
+        "top20_retention_pct": 100.0,
+        "top20_jaccard": 1.0
+      },
+      {
+        "scenario": "Equal Weight",
+        "sample_size": 428,
+        "spearman": 0.8311323649077362,
+        "mean_abs_rank_change": 49.677570093457945,
+        "median_abs_rank_change": 33.0,
+        "max_abs_rank_change": 289.0,
+        "top15_overlap": 10,
+        "top15_retention_pct": 66.66666666666666,
+        "top15_jaccard": 0.5,
+        "top20_n": 86,
+        "top20_overlap": 65,
+        "top20_retention_pct": 75.5813953488372,
+        "top20_jaccard": 0.6074766355140186
+      },
+      {
+        "scenario": "Demographic-focused",
+        "sample_size": 428,
+        "spearman": 0.7781611168426601,
+        "mean_abs_rank_change": 57.26168224299065,
+        "median_abs_rank_change": 37.5,
+        "max_abs_rank_change": 298.0,
+        "top15_overlap": 8,
+        "top15_retention_pct": 53.333333333333336,
+        "top15_jaccard": 0.36363636363636365,
+        "top20_n": 86,
+        "top20_overlap": 60,
+        "top20_retention_pct": 69.76744186046511,
+        "top20_jaccard": 0.5357142857142857
+      },
+      {
+        "scenario": "Economic-focused",
+        "sample_size": 428,
+        "spearman": 0.8441700426515515,
+        "mean_abs_rank_change": 51.01401869158879,
+        "median_abs_rank_change": 42.0,
+        "max_abs_rank_change": 261.0,
+        "top15_overlap": 8,
+        "top15_retention_pct": 53.333333333333336,
+        "top15_jaccard": 0.36363636363636365,
+        "top20_n": 86,
+        "top20_overlap": 64,
+        "top20_retention_pct": 74.4186046511628,
+        "top20_jaccard": 0.5925925925925926
+      }
+    ]
+  },
+  "integrated": {
+    "all_517_rows_match_website": true,
+    "counts": {
+      "Other Assessed": 385,
+      "Incomplete Assessment": 89,
+      "Hazard-based Priority Only": 19,
+      "Exposure-based Priority Only": 15,
+      "Integrated Priority": 9
+    }
+  },
+  "GIS_geometry": [
+    {
+      "path": "Amsterdam_python-selected/data/processed/flood_hazard_results.gpkg",
+      "rows": 517,
+      "EPSG": 28992,
+      "valid_original_geometries": true
+    },
+    {
+      "path": "data/building_exposure_v2/buurt_building_exposure.gpkg",
+      "rows": 517,
+      "EPSG": 28992,
+      "valid_original_geometries": true
+    },
+    {
+      "path": "data/building_exposure_v2/hazard_exposure.gpkg",
+      "rows": 517,
+      "EPSG": 28992,
+      "valid_original_geometries": true
+    },
+    {
+      "path": "data/social_vulnerability/processed_v2/buurt_social_vulnerability.gpkg",
+      "rows": 517,
+      "EPSG": 28992,
+      "valid_original_geometries": true
+    },
+    {
+      "path": "data/integrated_assessment_v2/integrated_adaptation.gpkg",
+      "rows": 517,
+      "EPSG": 28992,
+      "valid_original_geometries": true
+    }
+  ],
+  "execution": {
+    "Amsterdam_python-selected/01_flood_hazard_analysis.ipynb": {
+      "notebook": "Amsterdam_python-selected/01_flood_hazard_analysis.ipynb",
+      "clean_kernel": true,
+      "success": true,
+      "code_cells": 116,
+      "seconds": 1174.98
+    },
+    "02_building_exposure_analysis.ipynb": {
+      "notebook": "02_building_exposure_analysis.ipynb",
+      "clean_kernel": true,
+      "success": true,
+      "code_cells": 128,
+      "seconds": 53.31
+    },
+    "03_social_vulnerability_analysis_v2.ipynb": {
+      "notebook": "03_social_vulnerability_analysis_v2.ipynb",
+      "clean_kernel": true,
+      "success": true,
+      "code_cells": 71,
+      "seconds": 15.63
+    },
+    "04_integrated_assessment_v2.ipynb": {
+      "notebook": "04_integrated_assessment_v2.ipynb",
+      "clean_kernel": true,
+      "success": true,
+      "code_cells": 104,
+      "seconds": 14.76
+    }
+  },
+  "repository": {
+    "candidate_files": 302,
+    "candidate_MiB": 270.44859504699707,
+    "over_100_MiB": [],
+    "warning_size_files": [
+      "analysis/data/fcab/amsterdam_fcab.gpkg"
+    ]
+  }
+}

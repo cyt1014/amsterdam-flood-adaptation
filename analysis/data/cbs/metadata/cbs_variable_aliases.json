@@ -1,0 +1,998 @@
+{
+  "buurtcode": {
+    "alias_nl": "Buurtcode",
+    "availability_2025": "x"
+  },
+  "buurtnaam": {
+    "alias_nl": "Buurtnaam",
+    "availability_2025": "x"
+  },
+  "wijkcode": {
+    "alias_nl": "Wijkcode",
+    "availability_2025": "x"
+  },
+  "wijknaam": {
+    "alias_nl": "Wijknaam",
+    "availability_2025": "x"
+  },
+  "gemeentecode": {
+    "alias_nl": "Gemeentecode",
+    "availability_2025": "x"
+  },
+  "gemeentenaam": {
+    "alias_nl": "Gemeentenaam",
+    "availability_2025": "x"
+  },
+  "indelingswijziging_wijken_en_buurten": {
+    "alias_nl": "Indelingswijziging wijken en buurten",
+    "availability_2025": "x"
+  },
+  "meest_voorkomende_postcode": {
+    "alias_nl": "Meest voorkomende postcode",
+    "availability_2025": "x"
+  },
+  "dekkingspercentage": {
+    "alias_nl": "Dekkingspercentage",
+    "availability_2025": "x"
+  },
+  "water": {
+    "alias_nl": "Water",
+    "availability_2025": "x"
+  },
+  "omgevingsadressendichtheid": {
+    "alias_nl": "Omgevingsadressendichtheid",
+    "availability_2025": "x"
+  },
+  "stedelijkheid_adressen_per_km2": {
+    "alias_nl": "Stedelijkheid adressen per km2",
+    "availability_2025": "x"
+  },
+  "aantal_inwoners": {
+    "alias_nl": "Aantal inwoners",
+    "availability_2025": "x"
+  },
+  "mannen": {
+    "alias_nl": "Mannen",
+    "availability_2025": "x"
+  },
+  "vrouwen": {
+    "alias_nl": "Vrouwen",
+    "availability_2025": "x"
+  },
+  "percentage_personen_0_tot_15_jaar": {
+    "alias_nl": "Percentage personen 0 tot 15 jaar",
+    "availability_2025": "x"
+  },
+  "percentage_personen_15_tot_25_jaar": {
+    "alias_nl": "Percentage personen 15 tot 25 jaar",
+    "availability_2025": "x"
+  },
+  "percentage_personen_25_tot_45_jaar": {
+    "alias_nl": "Percentage personen 25 tot 45 jaar",
+    "availability_2025": "x"
+  },
+  "percentage_personen_45_tot_65_jaar": {
+    "alias_nl": "Percentage personen 45 tot 65 jaar",
+    "availability_2025": "x"
+  },
+  "percentage_personen_65_jaar_en_ouder": {
+    "alias_nl": "Percentage personen 65 jaar en ouder",
+    "availability_2025": "x"
+  },
+  "percentage_ongehuwd": {
+    "alias_nl": "Percentage ongehuwd",
+    "availability_2025": "x"
+  },
+  "percentage_gehuwd": {
+    "alias_nl": "Percentage gehuwd",
+    "availability_2025": "x"
+  },
+  "percentage_gescheid": {
+    "alias_nl": "Percentage gescheid",
+    "availability_2025": "x"
+  },
+  "percentage_verweduwd": {
+    "alias_nl": "Percentage verweduwd",
+    "availability_2025": "x"
+  },
+  "geboorte_totaal": {
+    "alias_nl": "Geboorte totaal",
+    "availability_2025": "o"
+  },
+  "geboortes_per_1000_inwoners": {
+    "alias_nl": "Geboorte relatief",
+    "availability_2025": "o"
+  },
+  "sterfte_totaal": {
+    "alias_nl": "Sterfte totaal",
+    "availability_2025": "o"
+  },
+  "sterfte_relatief": {
+    "alias_nl": "Sterfte relatief",
+    "availability_2025": "o"
+  },
+  "bevolkingsdichtheid_inwoners_per_km2": {
+    "alias_nl": "Bevolkingsdichtheid inwoners per km2",
+    "availability_2025": "x"
+  },
+  "aantal_huishoudens": {
+    "alias_nl": "Aantal huishoudens",
+    "availability_2025": "x"
+  },
+  "percentage_eenpersoonshuishoudens": {
+    "alias_nl": "Percentage eenpersoonshuishoudens",
+    "availability_2025": "x"
+  },
+  "percentage_huishoudens_zonder_kinderen": {
+    "alias_nl": "Percentage huishoudens zonder kinderen",
+    "availability_2025": "x"
+  },
+  "percentage_huishoudens_met_kinderen": {
+    "alias_nl": "Percentage huishoudens met kinderen",
+    "availability_2025": "x"
+  },
+  "gemiddelde_huishoudsgrootte": {
+    "alias_nl": "Gemiddelde huishoudensgrootte",
+    "availability_2025": "x"
+  },
+  "percentage_met_herkomstland_nederland": {
+    "alias_nl": "Percentage met herkomstland Nederland",
+    "availability_2025": "x"
+  },
+  "percentage_met_herkomstland_uit_europa_excl_nl": {
+    "alias_nl": "Percentage met herkomstland Europa ( excl. NL )",
+    "availability_2025": "x"
+  },
+  "percentage_met_herkomstland_buiten_europa": {
+    "alias_nl": "Percentage met herkomstland buiten Europa",
+    "availability_2025": "x"
+  },
+  "percentage_geb_in_nl_met_herkomstland_nederland": {
+    "alias_nl": "Percentage geboren in NL, herkomstland Nederland",
+    "availability_2025": "x"
+  },
+  "perc_geb_in_nl_met_herkomstland_in_europa_ex_nl": {
+    "alias_nl": "Percentage geboren in NL,  herkomstland Europa ( excl. NL )",
+    "availability_2025": "x"
+  },
+  "perc_geb_in_nl_met_herkomstland_buiten_europa": {
+    "alias_nl": "Percentage geboren in NL, herkomstland buiten Europa",
+    "availability_2025": "x"
+  },
+  "perc_geb_buiten_nl_met_herkomstlnd_in_europa_ex_nl": {
+    "alias_nl": "Percentage geboren buiten NL , herkomstland Europa (excl. NL)",
+    "availability_2025": "x"
+  },
+  "perc_geb_buiten_nl_met_herkomstlnd_buiten_europa": {
+    "alias_nl": "Percentage geboren buiten NL , herkomstland buiten Europa",
+    "availability_2025": "x"
+  },
+  "aantal_bedrijfsvestigingen": {
+    "alias_nl": "Aantal bedrijfsvestigingen",
+    "availability_2025": "o"
+  },
+  "aantal_bedrijven_landbouw_bosbouw_visserij": {
+    "alias_nl": "Aantal bedrijven landbouw, bosbouw, visserij",
+    "availability_2025": "o"
+  },
+  "aantal_bedrijven_nijverheid_energie": {
+    "alias_nl": "Aantal bedrijven nijverheid, energie",
+    "availability_2025": "o"
+  },
+  "aantal_bedrijven_handel_en_horeca": {
+    "alias_nl": "Aantal bedrijven handel en horeca",
+    "availability_2025": "o"
+  },
+  "aantal_bedrijven_vervoer_informatie_communicatie": {
+    "alias_nl": "Aantal bedrijven Vervoer, informatie, communicatie",
+    "availability_2025": "o"
+  },
+  "aantal_bedrijven_financieel_onroerend_goed": {
+    "alias_nl": "Aantal bedrijven financieël, onroerend goed",
+    "availability_2025": "o"
+  },
+  "aantal_bedrijven_zakelijke_dienstverlening": {
+    "alias_nl": "Aantal bedrijven zakelijke dienstverlening",
+    "availability_2025": "o"
+  },
+  "aantal_bedrijven_overheid_onderwijs_en_zorg": {
+    "alias_nl": "Aantal bedrijven overheid, onderwijs en zorg",
+    "availability_2025": "o"
+  },
+  "aantal_bedrijven_cultuur_recreatie_overige": {
+    "alias_nl": "Aantal bedrijven cultuur, recreatie, overige",
+    "availability_2025": "o"
+  },
+  "woningvoorraad": {
+    "alias_nl": "Woningvoorraad",
+    "availability_2025": "o"
+  },
+  "gemiddelde_woningwaarde": {
+    "alias_nl": "Gemiddelde woningwaarde",
+    "availability_2025": "o"
+  },
+  "aantal_nieuwbouw_woningen": {
+    "alias_nl": "Nieuwbouw woningen",
+    "availability_2025": "o"
+  },
+  "aantal_niet_woningvoorraad": {
+    "alias_nl": "Niet-woningvoorraad",
+    "availability_2025": "o"
+  },
+  "aantal_nieuwbouw_niet_woningen": {
+    "alias_nl": "Nieuwbouw niet-woningen",
+    "availability_2025": "o"
+  },
+  "percentage_eengezinswoning": {
+    "alias_nl": "Percentage eengezinswoning",
+    "availability_2025": "o"
+  },
+  "perc_eengezinswoning_tussenwoning": {
+    "alias_nl": "Percentage tussenwoning (eengezins)",
+    "availability_2025": "o"
+  },
+  "perc_eengezinswoning_hoekwoning": {
+    "alias_nl": "Percentage hoekwoning (eengezins)",
+    "availability_2025": "o"
+  },
+  "perc_eengezinswoning_2onder1kap": {
+    "alias_nl": "Percentage twee-onder-één-kap-woning (eengezins)",
+    "availability_2025": "o"
+  },
+  "perc_eengezinswoning_vrijstaand": {
+    "alias_nl": "Percentage vrijstaande woning (eengezins)",
+    "availability_2025": "o"
+  },
+  "percentage_meergezinswoning": {
+    "alias_nl": "Percentage meergezinswoning",
+    "availability_2025": "o"
+  },
+  "percentage_bewoond": {
+    "alias_nl": "Percentage bewoond",
+    "availability_2025": "v"
+  },
+  "percentage_koopwoningen": {
+    "alias_nl": "Percentage koopwoningen",
+    "availability_2025": "o"
+  },
+  "percentage_huurwoningen": {
+    "alias_nl": "Percentage huurwoningen",
+    "availability_2025": "o"
+  },
+  "perc_huurwoningen_in_bezit_woningcorporaties": {
+    "alias_nl": "Perc Huurwoningen in bezit woningcorporaties",
+    "availability_2025": "o"
+  },
+  "perc_huurwoningen_in_bezit_overige_verhuurders": {
+    "alias_nl": "Perc Huurwoningen in bezit overige verhuurders",
+    "availability_2025": "o"
+  },
+  "percentage_woningen_met_eigendom_onbekend": {
+    "alias_nl": "Percentage Woningen met eigendom onbekend",
+    "availability_2025": "v"
+  },
+  "percentage_bouwjaarklasse_tot_2000": {
+    "alias_nl": "Percentage bouwjaarklasse vanaf 2000",
+    "availability_2025": "v"
+  },
+  "percentage_bouwjaarklasse_vanaf_2000": {
+    "alias_nl": "Percentage bouwjaarklasse tot 2000",
+    "availability_2025": "v"
+  },
+  "perc_bouwjaar_meer_dan_10_jaar_geleden": {
+    "alias_nl": "Bouwjaar meer dan tien jaar geleden",
+    "availability_2025": "o"
+  },
+  "perc_bouwjaar_afgelopen_10_jaar": {
+    "alias_nl": "Bouwjaar afgelopen tien jaar",
+    "availability_2025": "o"
+  },
+  "percentage_leegstand_woningen": {
+    "alias_nl": "Percentage leegstand woningen",
+    "availability_2025": "v"
+  },
+  "percentage_onbewoond": {
+    "alias_nl": "Percentage onbewoond",
+    "availability_2025": "o"
+  },
+  "gemiddeld_aardgasverbruik": {
+    "alias_nl": "Gemiddeld aardgasverbruik",
+    "availability_2025": "o"
+  },
+  "percentage_aardgaswoningen": {
+    "alias_nl": "Percentage aardgaswoningen",
+    "availability_2025": "o"
+  },
+  "percentage_aardgasvrije_woningen": {
+    "alias_nl": "Percentage aardgasvrije woningen",
+    "availability_2025": "o"
+  },
+  "gemiddeld_gasverbruik_appartement": {
+    "alias_nl": "Gemiddeld gasverbruik appartement",
+    "availability_2025": "v"
+  },
+  "gemiddeld_gasverbruik_tussenwoning": {
+    "alias_nl": "Gemiddeld gasverbruik tussenwoning",
+    "availability_2025": "v"
+  },
+  "gemiddeld_gasverbruik_hoekwoning": {
+    "alias_nl": "Gemiddeld gasverbruik hoekwoning",
+    "availability_2025": "v"
+  },
+  "gemiddeld_gasverbruik_2_onder_1_kap_woning": {
+    "alias_nl": "Gemiddeld gasverbruik 2 onder 1 kap woning",
+    "availability_2025": "v"
+  },
+  "gemiddeld_gasverbruik_vrijstaande_woning": {
+    "alias_nl": "Gemiddeld gasverbruik vrijstaande woning",
+    "availability_2025": "v"
+  },
+  "gemiddeld_gasverbruik_huurwoning": {
+    "alias_nl": "Gemiddeld gasverbruik huurwoning",
+    "availability_2025": "v"
+  },
+  "gemiddeld_gasverbruikkoopwoning": {
+    "alias_nl": "Gemiddeld gasverbruikkoopwoning",
+    "availability_2025": "v"
+  },
+  "gemiddelde_elektriciteitslevering": {
+    "alias_nl": "Gemiddelde elektriciteitslevering",
+    "availability_2025": "o"
+  },
+  "gemiddelde_elektriciteitsteruglevering": {
+    "alias_nl": "Gemiddelde elektriciteitsteruglevering",
+    "availability_2025": "o"
+  },
+  "percentage_woningen_met_zonnestroom": {
+    "alias_nl": "Percentage woningen met zonnestroom",
+    "availability_2025": "o"
+  },
+  "perc_woningen_hoofdz_elektr_verwarmd": {
+    "alias_nl": "Percentage woningen hoofdz. elektr. verwarmd",
+    "availability_2025": "o"
+  },
+  "gemiddeld_elektriciteitsverbruik_appartement": {
+    "alias_nl": "Gemiddeld elektriciteitsverbruik appartement",
+    "availability_2025": "v"
+  },
+  "gemiddeld_elektriciteitsverbruik_tussenwoning": {
+    "alias_nl": "Gemiddeld elektriciteitsverbruik tussenwoning",
+    "availability_2025": "v"
+  },
+  "gemiddeld_elektriciteitsverbruik_hoekwoning": {
+    "alias_nl": "Gemiddeld elektriciteitsverbruik hoekwoning",
+    "availability_2025": "v"
+  },
+  "gem_elektriciteitsverbruik_2_onder_1_kap_woning": {
+    "alias_nl": "Gem elektriciteitsverbruik 2 onder 1 kap woning",
+    "availability_2025": "v"
+  },
+  "gem_elektriciteitsverbruik_vrijstaande_woning": {
+    "alias_nl": "Gem elektriciteitsverbruik vrijstaande woning",
+    "availability_2025": "v"
+  },
+  "gemiddeld_elektriciteitsverbruik_huurwoning": {
+    "alias_nl": "Gemiddeld elektriciteitsverbruik huurwoning",
+    "availability_2025": "v"
+  },
+  "gemiddeld_elektriciteitsverbruikkoopwoning": {
+    "alias_nl": "Gemiddeld elektriciteitsverbruikkoopwoning",
+    "availability_2025": "v"
+  },
+  "percentage_woningen_met_stadsverwarming": {
+    "alias_nl": "Percentage woningen met stadsverwarming",
+    "availability_2025": "o"
+  },
+  "aantal_publieke_laadpalen": {
+    "alias_nl": "Aantal publieke laadpalen",
+    "availability_2025": "o"
+  },
+  "opleidingsniveau_laag": {
+    "alias_nl": "Opleidingsniveau hoog",
+    "availability_2025": "v"
+  },
+  "opleidingsniveau_middelbaar": {
+    "alias_nl": "Opleidingsniveau middelbaar",
+    "availability_2025": "v"
+  },
+  "opleidingsniveau_hoog": {
+    "alias_nl": "Opleidingsniveau laag",
+    "availability_2025": "v"
+  },
+  "aantal_leerlingen_ primair_onderwijs": {
+    "alias_nl": "Leerlingen primair onderwijs",
+    "availability_2025": "o"
+  },
+  "aantal_leerlingen_voortgezet_onderwijs": {
+    "alias_nl": "Leerlingen voortgezet onderwijs inclusief voortgezet algemeen volwassenenonderwijs",
+    "availability_2025": "o"
+  },
+  "aantal_studenten_mbo": {
+    "alias_nl": "Studenten middelbaar beroepsonderwijs (exclusief extranei).",
+    "availability_2025": "o"
+  },
+  "aantal_studenten_hbo": {
+    "alias_nl": "Aantal tudenten hoger beroepsonderwijs",
+    "availability_2025": "o"
+  },
+  "aantal_studenten_wo": {
+    "alias_nl": "Studenten wetenschappelijk onderwijs",
+    "availability_2025": "o"
+  },
+  "aantal_personen_met_bvm_als_hoogst_beh_ond_niv": {
+    "alias_nl": "Aantal personen met hoogste onderwijs niveau: Basisonderwijs, vmbo, mbo1",
+    "availability_2025": "o"
+  },
+  "aantal_personen_met_hvm_als_hoogst_beh_ond_niv": {
+    "alias_nl": "Aantal personen met hoogste onderwijs niveau: Havo, vwo, mbo2-4",
+    "availability_2025": "o"
+  },
+  "aantal_personen_met_hw_als_hoogst_beh_ond_niv": {
+    "alias_nl": "Aantal personen met hoogste onderwijs niveau: Hbo, wo",
+    "availability_2025": "o"
+  },
+  "netto_arbeidsparticipatie": {
+    "alias_nl": "Netto arbeidsparticipatie",
+    "availability_2025": "o"
+  },
+  "percentage_werknemers": {
+    "alias_nl": "Percentage werknemers",
+    "availability_2025": "o"
+  },
+  "percentage_zelfstandigen": {
+    "alias_nl": "Percentage zelfstandigen",
+    "availability_2025": "o"
+  },
+  "aantal_pers_werkzame_beroepsbevolking": {
+    "alias_nl": "Werkzame beroepsbevolking",
+    "availability_2025": "o"
+  },
+  "percentage_werknemers_met_vaste_arbeidsrelatie": {
+    "alias_nl": "Werknemers met vaste arbeidsrelatie",
+    "availability_2025": "o"
+  },
+  "percentage_werknemers_met_flexibele_arbeidsrelatie": {
+    "alias_nl": "Werknemers met flexibele arbeidsrelatie",
+    "availability_2025": "o"
+  },
+  "aantal_inkomensontvangers": {
+    "alias_nl": "Aantal inkomensontvangers",
+    "availability_2025": "o"
+  },
+  "gemiddeld_inkomen_per_inkomensontvanger": {
+    "alias_nl": "Gemiddeld inkomen per inkomensontvanger",
+    "availability_2025": "o"
+  },
+  "gemiddeld_inkomen_per_inwoner": {
+    "alias_nl": "Gemiddeld inkomen per inwoner",
+    "availability_2025": "o"
+  },
+  "percentage_personen_met_laag_inkomen": {
+    "alias_nl": "Percentage personen met laag inkomen",
+    "availability_2025": "o"
+  },
+  "percentage_personen_met_hoog_inkomen": {
+    "alias_nl": "Percentage personen met hoog inkomen",
+    "availability_2025": "o"
+  },
+  "percentage_huishoudens_met_laagste_inkomen": {
+    "alias_nl": "Percentage huishoudens met laagste inkomen",
+    "availability_2025": "o"
+  },
+  "percentage_huishoudens_met_hoog_inkomen": {
+    "alias_nl": "Percentage huishoudens met hoogste inkomen",
+    "availability_2025": "o"
+  },
+  "percentage_huishoudens_met_een_laag_inkomen": {
+    "alias_nl": "percentage huishoudens met lage koopkracht",
+    "availability_2025": "o"
+  },
+  "percentage_huishoudens_onder_of_rond_sociaal_minimum": {
+    "alias_nl": "Perc huishoudens onder of rond sociaal minimum",
+    "availability_2025": "o"
+  },
+  "aantal_personen_met_een_alg_bijstandsuitkering_tot": {
+    "alias_nl": "Algemene bijstandsuitkeringen totaal",
+    "availability_2025": "o"
+  },
+  "aantal_personen_met_een_aow_uitkering_totaal": {
+    "alias_nl": "Aantal personen met een AOW-uitkering totaal",
+    "availability_2025": "o"
+  },
+  "aantal_personen_met_een_ao_uitkering_totaal": {
+    "alias_nl": "AO uitkeringen totaal",
+    "availability_2025": "o"
+  },
+  "aantal_personen_met_een_ww_uitkering_totaal": {
+    "alias_nl": "WW uitkeringen totaal",
+    "availability_2025": "o"
+  },
+  "gemiddeld_gestandaardiseerd_inkomen_van_huishoudens": {
+    "alias_nl": "Gemiddeld gestandaardiseerd inkomen van huishoudens",
+    "availability_2025": "o"
+  },
+  "huishoudens_tot_110_percent_van_sociaal_minimum": {
+    "alias_nl": "Huishoudens tot 110 percent van sociaal minimum",
+    "availability_2025": "o"
+  },
+  "huishoudens_tot_120_percent_van_sociaal_minimum": {
+    "alias_nl": "Huishoudens tot 120 percent van sociaal minimum",
+    "availability_2025": "o"
+  },
+  "mediaan_vermogen_van_particuliere_huish": {
+    "alias_nl": "Mediaan vermogen van particuliere huish",
+    "availability_2025": "o"
+  },
+  "aantal_jongeren_met_jeugdzorg_in_natura": {
+    "alias_nl": "Aantal jongeren met jeugdzorg in natura",
+    "availability_2025": "o"
+  },
+  "percentage_jongeren_met_jeugdzorg_in_natura": {
+    "alias_nl": "Percentage jongeren met jeugdzorg in natura",
+    "availability_2025": "o"
+  },
+  "aantal_wmo_clienten": {
+    "alias_nl": "Aantal Wmo-cliënten",
+    "availability_2025": "o"
+  },
+  "aantal_wmo_clienten_per_1000_inwoners": {
+    "alias_nl": "Aantal Wmo-cliënten per 1000 inwoners",
+    "availability_2025": "o"
+  },
+  "personenautos_totaal": {
+    "alias_nl": "Personenauto s totaal",
+    "availability_2025": "o"
+  },
+  "personenautos_per_huishouden": {
+    "alias_nl": "Personenauto s per huishouden",
+    "availability_2025": "o"
+  },
+  "personenautos_per_km2": {
+    "alias_nl": "Personenauto s per km2",
+    "availability_2025": "o"
+  },
+  "motortweewielers_totaal": {
+    "alias_nl": "Motortweewielers totaal",
+    "availability_2025": "o"
+  },
+  "aantal_personenautos_met_brandstof_benzine": {
+    "alias_nl": "Aantal personenauto’s met brandstof benzine",
+    "availability_2025": "o"
+  },
+  "aantal_personenautos_met_overige_brandstof": {
+    "alias_nl": "Aantal personenauto’s met overige brandstof",
+    "availability_2025": "o"
+  },
+  "oppervlakte_totaal_in_ha": {
+    "alias_nl": "Oppervlakte totaal in ha",
+    "availability_2025": "x"
+  },
+  "oppervlakte_land_in_ha": {
+    "alias_nl": "Oppervlakte land in ha",
+    "availability_2025": "x"
+  },
+  "oppervlakte_water_in_ha": {
+    "alias_nl": "Oppervlakte water in ha",
+    "availability_2025": "x"
+  },
+  "huisartsenpraktijk_gemiddelde_afstand_in_km": {
+    "alias_nl": "Huisartsenpraktijk gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "huisartsenpraktijk_gemiddeld_aantal_binnen_1_km": {
+    "alias_nl": "Huisartsenpraktijk gemiddeld aantal binnen 1 km",
+    "availability_2025": "o"
+  },
+  "huisartsenpraktijk_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Huisartsenpraktijk gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "huisartsenpraktijk_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Huisartsenpraktijk gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "huisartsenpost_gemiddelde_afstand_in_km": {
+    "alias_nl": "Huisartsenpost gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "apotheek_gemiddelde_afstand_in_km": {
+    "alias_nl": "Apotheek gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "ziekenhuis_incl_buitenpolikliniek_gem_afst_in_km": {
+    "alias_nl": "Ziekenhuis incl buitenpolikliniek gem afst in km",
+    "availability_2025": "o"
+  },
+  "ziekenhuis_incl_buitenpoli_gem_aantal_binnen_5_km": {
+    "alias_nl": "Ziekenhuis incl buitenpoli gem aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "ziekenhuis_incl_buitenpoli_gem_aantal_binnen_10_km": {
+    "alias_nl": "Ziekenhuis incl buitenpoli gem aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "ziekenhuis_incl_buitenpoli_gem_aantal_binnen_20_km": {
+    "alias_nl": "Ziekenhuis incl buitenpoli gem aantal binnen 20 km",
+    "availability_2025": "o"
+  },
+  "ziekenhuis_excl_buitenpolikliniek_gem_afst_in_km": {
+    "alias_nl": "Ziekenhuis excl buitenpolikliniek gem afst in km",
+    "availability_2025": "o"
+  },
+  "ziekenhuis_excl_buitenpoli_gem_aantal_binnen_5_km": {
+    "alias_nl": "Ziekenhuis excl buitenpoli gem aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "ziekenhuis_excl_buitenpoli_gem_aantal_binnen_10_km": {
+    "alias_nl": "Ziekenhuis excl buitenpoli gem aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "ziekenhuis_excl_buitenpoli_gem_aantal_binnen_20_km": {
+    "alias_nl": "Ziekenhuis excl buitenpoli gem aantal binnen 20 km",
+    "availability_2025": "o"
+  },
+  "grote_supermarkt_gemiddelde_afstand_in_km": {
+    "alias_nl": "Grote supermarkt gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "grote_supermarkt_gemiddeld_aantal_binnen_1_km": {
+    "alias_nl": "Grote supermarkt gemiddeld aantal binnen 1 km",
+    "availability_2025": "o"
+  },
+  "grote_supermarkt_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Grote supermarkt gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "grote_supermarkt_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Grote supermarkt gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "winkels_ov_dagelijkse_levensm_gem_afst_in_km": {
+    "alias_nl": "Winkels ov. dagelijkse levensm. gem afst in km",
+    "availability_2025": "o"
+  },
+  "winkels_ov_dagel_levensm_gem_aantal_binnen_1_km": {
+    "alias_nl": "Winkels ov. dagel. levensm. gem aantal binnen 1 km",
+    "availability_2025": "o"
+  },
+  "winkels_ov_dagel_levensm_gem_aantal_binnen_3_km": {
+    "alias_nl": "Winkels ov. dagel. levensm. gem aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "winkels_ov_dagel_levensm_gem_aantal_binnen_5_km": {
+    "alias_nl": "Winkels ov. dagel. levensm. gem aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "warenhuis_gemiddelde_afstand_in_km": {
+    "alias_nl": "Warenhuis gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "warenhuis_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Warenhuis gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "warenhuis_gemiddeld_aantal_binnen_10_km": {
+    "alias_nl": "Warenhuis gemiddeld aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "warenhuis_gemiddeld_aantal_binnen_20_km": {
+    "alias_nl": "Warenhuis gemiddeld aantal binnen 20 km",
+    "availability_2025": "o"
+  },
+  "cafe_gemiddelde_afstand_in_km": {
+    "alias_nl": "Café gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "cafe_gemiddeld_aantal_binnen_1_km": {
+    "alias_nl": "Café gemiddeld aantal binnen 1 km",
+    "availability_2025": "o"
+  },
+  "cafe_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Café gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "cafe_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Café gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "cafetaria_gemiddelde_afstand_in_km": {
+    "alias_nl": "Cafetaria gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "cafetaria_gemiddeld_aantal_binnen_1_km": {
+    "alias_nl": "Cafetaria gemiddeld aantal binnen 1 km",
+    "availability_2025": "o"
+  },
+  "cafetaria_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Cafetaria gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "cafetaria_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Cafetaria gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "restaurant_gemiddelde_afstand_in_km": {
+    "alias_nl": "Restaurant gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "restaurant_gemiddeld_aantal_binnen_1_km": {
+    "alias_nl": "Restaurant gemiddeld aantal binnen 1 km",
+    "availability_2025": "o"
+  },
+  "restaurant_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Restaurant gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "restaurant_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Restaurant gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "hotel_gemiddelde_afstand_in_km": {
+    "alias_nl": "Hotel gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "hotel_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Hotel gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "hotel_gemiddeld_aantal_binnen_10_km": {
+    "alias_nl": "Hotel gemiddeld aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "hotel_gemiddeld_aantal_binnen_20_km": {
+    "alias_nl": "Hotel gemiddeld aantal binnen 20 km",
+    "availability_2025": "o"
+  },
+  "kinderdagverblijf_gemiddelde_afstand_in_km": {
+    "alias_nl": "Kinderdagverblijf gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "kinderdagverblijf_gemiddeld_aantal_binnen_1_km": {
+    "alias_nl": "Kinderdagverblijf gemiddeld aantal binnen 1 km",
+    "availability_2025": "o"
+  },
+  "kinderdagverblijf_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Kinderdagverblijf gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "kinderdagverblijf_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Kinderdagverblijf gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "buitenschoolse_opvang_gem_afstand_in_km": {
+    "alias_nl": "Buitenschoolse opvang gem afstand in km",
+    "availability_2025": "o"
+  },
+  "buitenschoolse_opvang_gemiddeld_aantal_binnen_1_km": {
+    "alias_nl": "Buitenschoolse opvang gemiddeld aantal binnen 1 km",
+    "availability_2025": "o"
+  },
+  "buitenschoolse_opvang_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Buitenschoolse opvang gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "buitenschoolse_opvang_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Buitenschoolse opvang gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "basisonderwijs_gemiddelde_afstand_in_km": {
+    "alias_nl": "Basisonderwijs gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "basisonderwijs_gemiddeld_aantal_binnen_1_km": {
+    "alias_nl": "Basisonderwijs aantal binnen 1 km",
+    "availability_2025": "o"
+  },
+  "basisonderwijs_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Basisonderwijs aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "basisonderwijs_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Basisonderwijs aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "voortgezet_onderwijs_gem_afstand_in_km": {
+    "alias_nl": "Voortgezet onderwijs gem afstand in km",
+    "availability_2025": "o"
+  },
+  "voortgezet_onderwijs_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Voortgezet onderwijs gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "voortgezet_onderwijs_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Voortgezet onderwijs gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "voortgezet_onderwijs_gemiddeld_aantal_binnen_10_km": {
+    "alias_nl": "Voortgezet onderwijs gemiddeld aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "vmbo_gemiddelde_afstand_in_km": {
+    "alias_nl": "Vmbo gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "vmbo_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Vmbo gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "vmbo_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Vmbo gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "vmbo_gemiddeld_aantal_binnen_10_km": {
+    "alias_nl": "Vmbo gemiddeld aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "havo_vwo_gemiddelde_afstand_in_km": {
+    "alias_nl": "Havo vwo gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "havo_vwo_gemiddeld_aantal_binnen_3_km": {
+    "alias_nl": "Havo vwo gemiddeld aantal binnen 3 km",
+    "availability_2025": "o"
+  },
+  "havo_vwo_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Havo vwo gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "havo_vwo_gemiddeld_aantal_binnen_10_km": {
+    "alias_nl": "Havo vwo gemiddeld aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "oprit_hoofdverkeersweg_gemiddelde_afstand_in_km": {
+    "alias_nl": "Oprit hoofdverkeersweg gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "treinstation_gemiddelde_afstand_in_km": {
+    "alias_nl": "Treinstation gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "overstapstation_gemiddelde_afstand_in_km": {
+    "alias_nl": "Overstapstation gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "bibliotheek_gemiddelde_afstand_in_km": {
+    "alias_nl": "Bibliotheek gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "zwembad_gemiddelde_afstand_in_km": {
+    "alias_nl": "Zwembad gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "kunstijsbaan_gemiddelde_afstand_in_km": {
+    "alias_nl": "Kunstijsbaan gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "theater_gemiddelde_afstand_in_km": {
+    "alias_nl": "Theater gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "theater_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Theater gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "theater_gemiddeld_aantal_binnen_10_km": {
+    "alias_nl": "Theater gemiddeld aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "theater_gemiddeld_aantal_binnen_20_km": {
+    "alias_nl": "Theater gemiddeld aantal binnen 20 km",
+    "availability_2025": "o"
+  },
+  "bioscoop_gemiddelde_afstand_in_km": {
+    "alias_nl": "Bioscoop gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "bioscoop_gemiddeld_aantal_binnen_5_km": {
+    "alias_nl": "Bioscoop gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "bioscoop_gemiddeld_aantal_binnen_10_km": {
+    "alias_nl": "Bioscoop gemiddeld aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "bioscoop_gemiddeld_aantal_binnen_20_km": {
+    "alias_nl": "Bioscoop gemiddeld aantal binnen 20 km",
+    "availability_2025": "o"
+  },
+  "sauna_gemiddelde_afstand_in_km": {
+    "alias_nl": "Sauna gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "zonnebank_gemiddelde_afstand_in_km": {
+    "alias_nl": "Zonnebank gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "attractiepark_gemiddelde_afstand_in_km": {
+    "alias_nl": "Attractiepark gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "attractiepark_gemiddeld_aantal_binnen_10_km": {
+    "alias_nl": "Attractiepark gemiddeld aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "attractiepark_gemiddeld_aantal_binnen_20_km": {
+    "alias_nl": "Attractiepark gemiddeld aantal binnen 20 km",
+    "availability_2025": "o"
+  },
+  "attractiepark_gemiddeld_aantal_binnen_50_km": {
+    "alias_nl": "Attractiepark gemiddeld aantal binnen 50 km",
+    "availability_2025": "o"
+  },
+  "poppodium_gemiddelde_afstand_in_km": {
+    "alias_nl": "Poppodium gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "brandweerkazerne_gemiddelde_afstand_in_km": {
+    "alias_nl": "Brandweerkazerne gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "gemiddelde_afstand_tot_museum": {
+    "alias_nl": "Museum gemiddelde afstand in km",
+    "availability_2025": "o"
+  },
+  "gemiddeld_aantal_musea_binnen_5_km": {
+    "alias_nl": "Museum gemiddeld aantal binnen 5 km",
+    "availability_2025": "o"
+  },
+  "gemiddeld_aantal_musea_binnen_10_km": {
+    "alias_nl": "Museum gemiddeld aantal binnen 10 km",
+    "availability_2025": "o"
+  },
+  "gemiddeld_aantal_musea_binnen_20_km": {
+    "alias_nl": "Museum gemiddeld aantal binnen 20 km",
+    "availability_2025": "o"
+  },
+  "afstand_tot_openbaar_groen_totaal": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_park_of_plantsoen": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_dagrcreatief_terrein": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_bos": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_open_natuur_terrein_totaal": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_open_droog_natuur_terrein": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_open_nat_natuurlijk_terrein": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_semiopenbaar_groen_totaal": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_sportterrein": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_volkstuin": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_verblijfsrecreatief_terrein": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_recreatief_binnenwater": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  },
+  "afstand_tot_begraafplaats": {
+    "alias_nl": "",
+    "availability_2025": "o"
+  }
+}

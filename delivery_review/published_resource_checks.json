@@ -1,0 +1,352 @@
+[
+  {
+    "path": "licenses/THIRD-PARTY-NOTICES.txt",
+    "status": 200,
+    "bytes": 112081,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/construction-period.svg",
+    "status": 200,
+    "bytes": 12540,
+    "same_bytes": true,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/construction-periods.js",
+    "status": 200,
+    "bytes": 40650,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/dashboard.css",
+    "status": 200,
+    "bytes": 1911,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/dashboard.js",
+    "status": 200,
+    "bytes": 10793,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/exposure-rate.svg",
+    "status": 200,
+    "bytes": 897322,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/hazard-exposure-data.js",
+    "status": 200,
+    "bytes": 1472618,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/hazard-exposure.html",
+    "status": 200,
+    "bytes": 2002,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/hazard-exposure.js",
+    "status": 200,
+    "bytes": 6088,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/historic-buildings.svg",
+    "status": 200,
+    "bytes": 894082,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/neighborhood-explorer.html",
+    "status": 200,
+    "bytes": 1763074,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/use-counts.svg",
+    "status": 200,
+    "bytes": 16374,
+    "same_bytes": true,
+    "same_content": true
+  },
+  {
+    "path": "outputs/exposure/use-rates.svg",
+    "status": 200,
+    "bytes": 16880,
+    "same_bytes": true,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/correlation_matrix.html",
+    "status": 200,
+    "bytes": 5626,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/fhi_dashboard.html",
+    "status": 200,
+    "bytes": 1436420,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/fhi_dashboard.js",
+    "status": 200,
+    "bytes": 4205,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/flood_area_thresholds.html",
+    "status": 200,
+    "bytes": 1440778,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/flood_depth_p95_1440.png",
+    "status": 200,
+    "bytes": 548141,
+    "same_bytes": true,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/flood_depth_p95.png",
+    "status": 200,
+    "bytes": 2115620,
+    "same_bytes": true,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/flood_indicator_dashboard.html",
+    "status": 200,
+    "bytes": 1561592,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/flood_indicator_dashboard.js",
+    "status": 200,
+    "bytes": 5930,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/median_flood_depth.html",
+    "status": 200,
+    "bytes": 1793795,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/ranking_stability.html",
+    "status": 200,
+    "bytes": 1808111,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/scenario_weights.html",
+    "status": 200,
+    "bytes": 4966,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/hazard/study_area.png",
+    "status": 200,
+    "bytes": 678264,
+    "same_bytes": true,
+    "same_content": true
+  },
+  {
+    "path": "outputs/priority/integrated-priority-data.js",
+    "status": 200,
+    "bytes": 620230,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/priority/integrated-priority.css",
+    "status": 200,
+    "bytes": 6977,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/priority/integrated-priority.html",
+    "status": 200,
+    "bytes": 2753,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/priority/integrated-priority.js",
+    "status": 200,
+    "bytes": 8093,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/priority/physical-dashboard-data.js",
+    "status": 200,
+    "bytes": 1514262,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/priority/priority-dashboard-spec.js",
+    "status": 200,
+    "bytes": 9338,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/shared/chapter-theme.css",
+    "status": 200,
+    "bytes": 2327,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/shared/frame.js",
+    "status": 200,
+    "bytes": 1104,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/shared/linked-neighborhood-charts.js",
+    "status": 200,
+    "bytes": 4059,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/shared/single-map.css",
+    "status": 200,
+    "bytes": 235,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/shared/single-map.js",
+    "status": 200,
+    "bytes": 1779,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/shared/vega-embed.js",
+    "status": 200,
+    "bytes": 61215,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/shared/vega-lite.js",
+    "status": 200,
+    "bytes": 248208,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/shared/vega.js",
+    "status": 200,
+    "bytes": 521123,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/explorer.css",
+    "status": 200,
+    "bytes": 1825,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/map-age-65.svg",
+    "status": 200,
+    "bytes": 876925,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/map-poverty.svg",
+    "status": 200,
+    "bytes": 876374,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/map-under-15.svg",
+    "status": 200,
+    "bytes": 876381,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/neighborhood-explorer.html",
+    "status": 200,
+    "bytes": 1945366,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/svi-classes.svg",
+    "status": 200,
+    "bytes": 893611,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/svi-completeness.svg",
+    "status": 200,
+    "bytes": 886343,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/svi-dashboard.js",
+    "status": 200,
+    "bytes": 11376,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/svi-top15.svg",
+    "status": 200,
+    "bytes": 880683,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "outputs/vulnerability/svi-weights.svg",
+    "status": 200,
+    "bytes": 16690,
+    "same_bytes": false,
+    "same_content": true
+  },
+  {
+    "path": "styles.css",
+    "status": 200,
+    "bytes": 13056,
+    "same_bytes": false,
+    "same_content": true
+  }
+]

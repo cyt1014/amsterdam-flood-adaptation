@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/buurten/queryables",
+  "title": "Buurten",
+  "description": "Het Bestand Wijk- en Buurtkaart 2025 bevat de geometrie van alle gemeenten, wijken en buurten in Nederland met als attribuut een aantal statistische kerncijfers. De begrenzingen van wijken en buurten zijn voor een groot deel gebaseerd op wat de gemeenten aan het CBS doorgeven. De gemeentegrens is afkomstig uit de BRK van het Kadaster. De land-watergrens uit het Bestand Bodemgebruik 2017.",
+  "type": "object",
+  "properties": {
+    "buurtcode": {
+      "description": "Filter features by this property",
+      "type": "string"
+    },
+    "buurtnaam": {
+      "description": "Filter features by this property",
+      "type": "string"
+    },
+    "gemeentecode": {
+      "description": "Filter features by this property",
+      "type": "string"
+    },
+    "gemeentenaam": {
+      "description": "Filter features by this property",
+      "type": "string"
+    },
+    "geometry": {
+      "x-ogc-role": "primary-geometry",
+      "format": "geometry-multipolygon"
+    },
+    "jrstatcode": {
+      "description": "Filter features by this property",
+      "type": "string"
+    },
+    "wijkcode": {
+      "description": "Filter features by this property",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

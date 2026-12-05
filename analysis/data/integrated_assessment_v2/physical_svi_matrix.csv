@@ -1,0 +1,5 @@
+physical_class,Very Low,Low,Medium,High,Very High
+High Hazard and Exposure,5,7,10,8,1
+High Exposure Only,11,14,18,9,6
+High Hazard Only,15,11,13,11,8
+Neither High,55,53,45,57,71

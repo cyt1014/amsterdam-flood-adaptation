@@ -1,0 +1,122 @@
+[
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1296.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"2552647bee5c47c9835e6cc73927037f-16\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1297.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"55b254be836e3792d2df93e28b2d53b0-18\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1298.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"5caf5efe5acb2bd78e17c4aea2d9be2d-14\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1359.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"bf6b8b687d83bf4f941b0359e9487300-14\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1360.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"7f4166f0943ce5d301e4420690ed2961-16\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1361.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"4744032d494d7946aee330ccf0d7a839-12\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1421.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"e61d48c02e2d90e3c45747a2e357cc0c-18\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1422.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"06efa9d6c0bbef3da42db0fc27b09bd8-17\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1423.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"16e27da2ea0967a7623b6561943a5c47-12\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1424.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"3c73f5f05df1aac995172c6916917be4-16\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1484.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"a25a40544e602f51f8b4204a90ed544a-17\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1485.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"467b787dd65bd9ad719b9492e780c85f-15\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1486.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"a5baca4045be2d5c9fff54205106f3bc-12\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1487.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"c74731bd19804a03b2e79824a80f3340-22\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1547.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"a26cc63f62e7b640fe419b199c5d4713-16\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1548.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"b70fb738210f609f5ae06c4a3a1d2370-14\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1549.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"88f07f49593b2e85f85ffb02752bd764\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1550.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"46a777a4db73b2725f0dae496d59149a-15\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1610.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"37c9f41514bd908f7b5ac7c5b07a2018-19\""
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1611.tif",
+    "status": 200,
+    "size_matches": true,
+    "etag": "\"95b5d6d107daea531e8cbf23acf2ee14-9\""
+  }
+]

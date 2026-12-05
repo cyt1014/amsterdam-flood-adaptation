@@ -1,0 +1,190 @@
+{
+  "verified_at_utc": "2026-12-01T04:02:02.518959+00:00",
+  "fcab_count": 139068,
+  "fcab_unique_bag_ids": 139068,
+  "crs": "EPSG:28992",
+  "bounds": [
+    110381.092,
+    476804.095,
+    135438.481,
+    493756.595
+  ],
+  "geometry_types": {
+    "Polygon": 139068
+  },
+  "empty_geometry": 0,
+  "null_geometry": 0,
+  "invalid_geometry": 0,
+  "area_m2_quantiles": {
+    "0.0": 1.86682399998689,
+    "0.01": 17.489589115015942,
+    "0.5": 66.9378094999783,
+    "0.99": 2387.6270227545115,
+    "1.0": 90618.46570599887
+  },
+  "area_below_1m2": 0,
+  "area_above_100000m2": 0,
+  "class_counts": {
+    "0 tot 2 cm": 71991,
+    "2 tot 10 cm": 31767,
+    "meer dan 30 cm": 10797,
+    "10 tot 15 cm": 9684,
+    "20 tot 30 cm": 6128,
+    "15 tot 20 cm": 5581,
+    "Onbekend": 3120
+  },
+  "missing_pct": {
+    "identificatie_bag": 0.0,
+    "bouwjaar": 0.0,
+    "ahn_invliegjaar": 0.0,
+    "waterdiepte_p99": 0.08341243132855869,
+    "waterdiepte_klasse": 0.0,
+    "wfs_feature_id": 0.0,
+    "geometry": 0.0,
+    "score_valid": 0.0,
+    "score_high_or_very_high": 0.0,
+    "score_state": 0.0,
+    "fcab_owner_buurtcode": 0.1459717548249777
+  },
+  "p99_negative": 0,
+  "valid_low_class_zero_p99": 61128,
+  "valid_low_class_positive_p99": 10863,
+  "unknown_year_relations": {
+    "bouwjaar_gt_ahn": 2291,
+    "bouwjaar_eq_ahn": 750,
+    "bouwjaar_lt_ahn": 79,
+    "missing_year": 0
+  },
+  "valid_year_relations": {
+    "bouwjaar_gt_ahn": 0,
+    "bouwjaar_eq_ahn": 0,
+    "bouwjaar_lt_ahn": 135948,
+    "missing_year": 0
+  },
+  "unknown_with_nonnull_depth": 3004,
+  "unknown_with_positive_depth": 1869,
+  "bag_all": {
+    "total": 211539,
+    "matched": 139068,
+    "match_pct": 65.7410690227334,
+    "states": {
+      "valid_score": 135948,
+      "not_matched_current_zero_vbo": 67966,
+      "not_matched_current_positive_vbo": 4505,
+      "published_unknown": 3120
+    }
+  },
+  "bag_existing": {
+    "total": 197045,
+    "matched": 137620,
+    "match_pct": 69.8419142835393,
+    "states": {
+      "valid_score": 135746,
+      "not_matched_current_zero_vbo": 59312,
+      "published_unknown": 1874,
+      "not_matched_current_positive_vbo": 113
+    }
+  },
+  "bag_existing_positive_vbo": {
+    "total": 137733,
+    "matched": 137620,
+    "match_pct": 99.91795720706004,
+    "states": {
+      "valid_score": 135746,
+      "published_unknown": 1874,
+      "not_matched_current_positive_vbo": 113
+    }
+  },
+  "bag_existing_zero_vbo": {
+    "total": 59312,
+    "matched": 0,
+    "match_pct": 0.0,
+    "states": {
+      "not_matched_current_zero_vbo": 59312
+    }
+  },
+  "bag_weesp_existing": {
+    "total": 13468,
+    "matched": 7876,
+    "match_pct": 58.47935847935848,
+    "states": {
+      "valid_score": 6899,
+      "not_matched_current_zero_vbo": 5591,
+      "published_unknown": 977,
+      "not_matched_current_positive_vbo": 1
+    }
+  },
+  "fcab_not_in_current_bag": 0,
+  "fcab_native_buurt_assigned": 138865,
+  "fcab_native_buurt_unassigned": 203,
+  "fcab_native_multibuurt": 81,
+  "nonwater_buurten_with_fcab": 514,
+  "nonwater_buurten_without_fcab": [
+    {
+      "buurtcode": "BU0363MK01",
+      "buurtnaam": "Buiteneiland"
+    },
+    {
+      "buurtcode": "BU0363MK03",
+      "buurtnaam": "Pampusbuurt-Oost"
+    },
+    {
+      "buurtcode": "BU0363NF05",
+      "buurtnaam": "Nieuwendammerdijk-Zuid"
+    }
+  ],
+  "current_vs_native_owner_differences": 0,
+  "geometry_version_comparison": {
+    "matched": 139068,
+    "exact_coordinate_equality": 138268,
+    "topologically_equal": 138471,
+    "iou_median": 1.0,
+    "iou_below_0_9": 420,
+    "zero_overlap": 2
+  },
+  "eight_buurt_total": 3063,
+  "eight_buurt_previous_states": {
+    "unknown": 2612,
+    "exposed": 447,
+    "not_exposed": 4
+  },
+  "eight_buurt_current_fcab_states": {
+    "valid_score": 2190,
+    "not_matched_current_zero_vbo": 861,
+    "published_unknown": 10,
+    "not_matched_current_positive_vbo": 2
+  },
+  "eight_buurt_previous_unknown_by_fcab": {
+    "valid_score": 1817,
+    "not_matched_current_zero_vbo": 788,
+    "published_unknown": 6,
+    "not_matched_current_positive_vbo": 1
+  },
+  "eight_buurt_spearman_previous_lower_vs_fcab_valid": 0.9523809523809524,
+  "eight_buurt_spearman_common_valid": 1.0,
+  "model_metadata_city_parts": 39,
+  "model_source_dates": {
+    "2023-07-01": 30,
+    "2021-07-01": 9
+  },
+  "model_ahn5_percentages": {
+    "100.0": 39
+  },
+  "protected_inputs_unchanged": {
+    "data\\bag\\amsterdam_panden.gpkg": true,
+    "data\\cbs\\amsterdam_gemeenten_2025.gpkg": true,
+    "data\\cbs\\amsterdam_buurten_2025.gpkg": true,
+    "02_building_exposure_test.ipynb": true,
+    "Amsterdam_python-selected\\01_flood_hazard_analysis.ipynb": true,
+    "Amsterdam_python-selected\\data\\processed\\pluvial_70mm_1h_amsterdam.tif": true,
+    "data\\building_exposure_test\\reference_community_results.csv": true,
+    "data\\building_exposure_test\\test_zone_statistics.csv.gz": true
+  },
+  "software": {
+    "python": "3.14.6",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "rasterio": "1.5.2",
+    "pandas": "3.0.3"
+  }
+}

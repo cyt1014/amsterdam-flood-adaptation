@@ -9,7 +9,7 @@ import geopandas as gpd
 
 
 WEB = Path(__file__).resolve().parents[1]
-DATA = WEB.parent / "data"
+DATA = WEB / "analysis/data"
 PHYSICAL_CLASSES = (
     "High Hazard and Exposure", "High Exposure Only", "High Hazard Only", "Neither High",
 )

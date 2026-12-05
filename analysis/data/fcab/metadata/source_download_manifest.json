@@ -1,0 +1,107 @@
+[
+  {
+    "file": "sources\\portal.html",
+    "url": "https://www.klimaateffectatlas.nl/nl/download-data-waterdiepte-bij-hevige-neerslag",
+    "bytes": 12649,
+    "sha256": "3d0dd021211d235c6766aac505317b7b072fe51512ddda1d9ed89d7f3de3011c",
+    "local_write_time_utc": "2026-12-01T04:04:41.073704+00:00"
+  },
+  {
+    "file": "sources\\portal_app.js",
+    "url": "https://kea-downloadportal.cas-platform.nl/_app/immutable/nodes/2.DXMxnk18.js",
+    "bytes": 19834,
+    "sha256": "00812003da454538c6f8cee627e1f4034ab03727607f394283554bfb3cd2d37f",
+    "local_write_time_utc": "2026-12-01T04:01:46.736484+00:00"
+  },
+  {
+    "file": "sources\\wfs_capabilities.xml",
+    "url": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wfs?service=WFS&version=2.0.0&request=GetCapabilities",
+    "bytes": 134577,
+    "sha256": "7d53e39a23de16f69eea01e6e60c05d52121ee4d303ea7feec4ff81c48af93bb",
+    "local_write_time_utc": "2026-12-01T03:54:37.604194+00:00"
+  },
+  {
+    "file": "sources\\fcab_schema.xsd",
+    "url": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wfs?service=WFS&version=2.0.0&request=DescribeFeatureType&typeNames=kea_public:nl_fcab_omgevingsscore_wateroverlast_v20260806",
+    "bytes": 1577,
+    "sha256": "3d67f720c3344ee52141c7b45797e4819e50ab9d36126e059047ecfeade1f3a7",
+    "local_write_time_utc": "2026-12-01T03:54:37.438425+00:00"
+  },
+  {
+    "file": "sources\\fcab_styles.xml",
+    "url": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wms?service=WMS&version=1.1.1&request=GetStyles&layers=kea_public:nl_fcab_omgevingsscore_wateroverlast_v20260806",
+    "bytes": 25450,
+    "sha256": "7d1ad69de9f3d314c3c08a70c782b7ae2443191556ed5ed724c8414ed6551dc6",
+    "local_write_time_utc": "2026-12-01T03:54:37.435438+00:00"
+  },
+  {
+    "file": "sources\\official_story.json",
+    "url": "https://www.arcgis.com/sharing/rest/content/items/b4441896915d4c109dba95cb979efff0/data?f=json",
+    "bytes": 31028,
+    "sha256": "ca343df0a2c49f26907b8c112b739161a815709cbe57343eaaa33d812d4a7b98",
+    "local_write_time_utc": "2026-12-01T03:54:37.595197+00:00"
+  },
+  {
+    "file": "sources\\model_metadata.zip",
+    "url": "https://www.klimaateffectatlas.nl/l/nl/library/download/urn:uuid:d01498d1-0c17-4996-b49d-93ffe622df30/metadata_waterdiepte_bij_korte_extreme_regen+%281%29.zip?format=save_to_disk",
+    "bytes": 17456908,
+    "sha256": "5f0a9b8ba6b1d377ed132462f6832c763036f708f5fb79576f7b9c90b31e6649",
+    "local_write_time_utc": "2026-12-01T03:54:40.676750+00:00"
+  },
+  {
+    "file": "sources\\water_depth_technical_documentation.pdf",
+    "url": "https://www.klimaateffectatlas.nl/l/nl/library/download/urn:uuid:da935ee3-0fdc-46cb-82b0-da012faec5d8/waterdiepte+bij+extreme+regen+-+technische+documentatie.pdf?format=save_to_disk",
+    "bytes": 1731081,
+    "sha256": "b1692e7e8db0951e884601725ab920fcbaae61fd1cdabd376d9b93203b0c57ac",
+    "local_write_time_utc": "2026-12-01T03:58:31.739536+00:00"
+  },
+  {
+    "file": "sources\\0c740e84-a48f-4684-aaf1-0b4a6c4eef76.jpeg",
+    "url": "https://www.arcgis.com/sharing/rest/content/items/b4441896915d4c109dba95cb979efff0/resources/0c740e84-a48f-4684-aaf1-0b4a6c4eef76.jpeg",
+    "bytes": 827667,
+    "sha256": "7b69681d5c0bb803225180faf30ec4b38d3e742c0c17def83acd586e323311ab",
+    "local_write_time_utc": "2026-12-01T03:57:40.345412+00:00"
+  },
+  {
+    "file": "sources\\original_download_styling.sld",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/fcab_omgevingsscore_wateroverlast/nl_fcab_omgevingsscore_wateroverlast_v20260806_styling.sld",
+    "bytes": 7213,
+    "sha256": "6af7ba88915d75e8cd33ce0ada9ddbcad1286e00d2389cfaff3f738797b815fd",
+    "local_write_time_utc": "2026-12-01T03:58:07.065755+00:00"
+  },
+  {
+    "file": "metadata\\download_api_datasets.json",
+    "url": "https://api.cas-platform.com/download-api/datasets",
+    "bytes": 19375,
+    "sha256": "def5d0eeeb13a30afe0f93a6bfc1f99caa433f75bc5521cf2c6c3ed7a269ee4b",
+    "local_write_time_utc": "2026-12-01T03:52:03.171306+00:00"
+  },
+  {
+    "file": "metadata\\download_api_openapi_json.json",
+    "url": "https://api.cas-platform.com/download-api/openapi.json",
+    "bytes": 10011,
+    "sha256": "2177d26ed56c9da87029986193e74e2a9a855ccf7d994ed17cb364224b5bcadb",
+    "local_write_time_utc": "2026-12-01T03:52:03.641834+00:00"
+  },
+  {
+    "file": "metadata\\fcab_dataset_details.json",
+    "url": "https://api.cas-platform.com/download-api/datasets/wateroverlast/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/fcab_omgevingsscore_wateroverlast",
+    "bytes": 921,
+    "sha256": "6c832adb2834d50fc11d5cf4f35ae164fff8dbdc8c72b3978a5ce596c3805e7c",
+    "local_write_time_utc": "2026-12-01T03:54:56.682607+00:00"
+  },
+  {
+    "file": "metadata\\waterdepth_dataset_details.json",
+    "url": "https://api.cas-platform.com/download-api/datasets/wateroverlast/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte",
+    "bytes": 268801,
+    "sha256": "ec413dba0b16111a3145d81d7d48ef24dd224fffde317c23fdf6df13a3818224",
+    "local_write_time_utc": "2026-12-01T03:57:09.436472+00:00"
+  },
+  {
+    "file": "metadata\\portal_municipality_tiles.csv",
+    "url": "https://kea-downloadportal.cas-platform.nl/nederland_tegels_waterdieptekaarten_bestuurlijke_gebieden.csv",
+    "bytes": 128851,
+    "sha256": "667f77fd6cc411a1586cf34d50f05f299e13ce01cc1288c329602f7689706703",
+    "local_write_time_utc": "2026-12-01T03:52:03.703941+00:00"
+  }
+]

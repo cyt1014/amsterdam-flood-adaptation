@@ -1,0 +1,76 @@
+﻿use_membership,waterdiepte_klasse,count
+bijeenkomstfunctie,0 tot 2 cm,1972
+bijeenkomstfunctie,10 tot 15 cm,489
+bijeenkomstfunctie,15 tot 20 cm,317
+bijeenkomstfunctie,2 tot 10 cm,1186
+bijeenkomstfunctie,20 tot 30 cm,444
+bijeenkomstfunctie,Onbekend,169
+bijeenkomstfunctie,meer dan 30 cm,1009
+celfunctie,0 tot 2 cm,1
+celfunctie,10 tot 15 cm,1
+celfunctie,15 tot 20 cm,1
+celfunctie,2 tot 10 cm,3
+celfunctie,meer dan 30 cm,1
+gezondheidszorgfunctie,0 tot 2 cm,206
+gezondheidszorgfunctie,10 tot 15 cm,51
+gezondheidszorgfunctie,15 tot 20 cm,34
+gezondheidszorgfunctie,2 tot 10 cm,162
+gezondheidszorgfunctie,20 tot 30 cm,34
+gezondheidszorgfunctie,Onbekend,7
+gezondheidszorgfunctie,meer dan 30 cm,111
+industriefunctie,0 tot 2 cm,2565
+industriefunctie,10 tot 15 cm,669
+industriefunctie,15 tot 20 cm,394
+industriefunctie,2 tot 10 cm,1580
+industriefunctie,20 tot 30 cm,502
+industriefunctie,Onbekend,206
+industriefunctie,meer dan 30 cm,955
+kantoorfunctie,0 tot 2 cm,1805
+kantoorfunctie,10 tot 15 cm,482
+kantoorfunctie,15 tot 20 cm,309
+kantoorfunctie,2 tot 10 cm,1225
+kantoorfunctie,20 tot 30 cm,442
+kantoorfunctie,Onbekend,130
+kantoorfunctie,meer dan 30 cm,1326
+logiesfunctie,0 tot 2 cm,223
+logiesfunctie,10 tot 15 cm,59
+logiesfunctie,15 tot 20 cm,52
+logiesfunctie,2 tot 10 cm,95
+logiesfunctie,20 tot 30 cm,62
+logiesfunctie,Onbekend,28
+logiesfunctie,meer dan 30 cm,227
+onderwijsfunctie,0 tot 2 cm,236
+onderwijsfunctie,10 tot 15 cm,87
+onderwijsfunctie,15 tot 20 cm,63
+onderwijsfunctie,2 tot 10 cm,221
+onderwijsfunctie,20 tot 30 cm,55
+onderwijsfunctie,Onbekend,18
+onderwijsfunctie,meer dan 30 cm,140
+overige gebruiksfunctie,0 tot 2 cm,3701
+overige gebruiksfunctie,10 tot 15 cm,950
+overige gebruiksfunctie,15 tot 20 cm,498
+overige gebruiksfunctie,2 tot 10 cm,2458
+overige gebruiksfunctie,20 tot 30 cm,505
+overige gebruiksfunctie,Onbekend,222
+overige gebruiksfunctie,meer dan 30 cm,1053
+sportfunctie,0 tot 2 cm,208
+sportfunctie,10 tot 15 cm,63
+sportfunctie,15 tot 20 cm,40
+sportfunctie,2 tot 10 cm,145
+sportfunctie,20 tot 30 cm,41
+sportfunctie,Onbekend,22
+sportfunctie,meer dan 30 cm,84
+winkelfunctie,0 tot 2 cm,3218
+winkelfunctie,10 tot 15 cm,694
+winkelfunctie,15 tot 20 cm,494
+winkelfunctie,2 tot 10 cm,1802
+winkelfunctie,20 tot 30 cm,724
+winkelfunctie,Onbekend,51
+winkelfunctie,meer dan 30 cm,1353
+woonfunctie,0 tot 2 cm,65390
+woonfunctie,10 tot 15 cm,8382
+woonfunctie,15 tot 20 cm,4910
+woonfunctie,2 tot 10 cm,28155
+woonfunctie,20 tot 30 cm,5474
+woonfunctie,Onbekend,1490
+woonfunctie,meer dan 30 cm,9300

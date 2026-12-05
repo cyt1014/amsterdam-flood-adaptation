@@ -16,7 +16,7 @@ from svi_map_style import SVI_COLORS
 
 
 WEBSITE = Path(__file__).resolve().parents[1]
-SOURCE = WEBSITE.parent / "data/integrated_assessment_v2/integrated_adaptation.gpkg"
+SOURCE = WEBSITE / "analysis/data/integrated_assessment_v2/integrated_adaptation.gpkg"
 OUTPUT = WEBSITE / "outputs/priority"
 EXPOSURE_PALETTE = json.loads(Path(__file__).with_name("exposure-palette.json").read_text(encoding="utf-8"))
 PHYSICAL = EXPOSURE_PALETTE["highlight"]
@@ -131,12 +131,15 @@ def export_equity_dashboard(neighborhoods, physical_thresholds):
 
 
 def main():
-    columns = [
-        "integrated_class", "physical_class", "physical_priority", "equity_priority", "joint_complete",
-        "buurtcode", "buurtnaam", "eligible_count", "high_exposure_count", "exposure_rate_lower", "valid_count",
-        "historic_focus", "pre_1900_count", "exposed_pre_1900", "pre_1900_exposure_rate", "svi", "svi_class",
-    ]
-    neighborhoods = gpd.read_file(SOURCE, columns=columns)
+    neighborhoods = gpd.read_file(SOURCE.with_name("physical_adaptation.gpkg"))
+    equity = gpd.read_file(SOURCE.with_name("buurt_integrated_assessment.gpkg"),
+                           columns=["buurtcode", "svi", "svi_class", "joint_complete", "assessment_class"],
+                           ignore_geometry=True)
+    neighborhoods = neighborhoods.merge(equity, on="buurtcode", validate="one_to_one")
+    final = gpd.read_file(SOURCE, columns=["buurtcode", "integrated_class"], ignore_geometry=True)
+    neighborhoods = neighborhoods.merge(final, on="buurtcode", validate="one_to_one")
+    neighborhoods["physical_priority"] = neighborhoods.physical_class.eq("High Count & High Rate")
+    neighborhoods["equity_priority"] = neighborhoods.assessment_class.eq("High Exposure & High Vulnerability")
     physical_data = export_physical_dashboard(neighborhoods)
     equity_data = export_equity_dashboard(neighborhoods, physical_data["thresholds"])
     for kind, variable, dashboard in (
@@ -163,10 +166,10 @@ def main():
         "Insufficient Data": "Incomplete Assessment",
     })
     overall_palette = {
-        "Physical Priority Only": PHYSICAL,
-        "Social Equity Priority Only": EQUITY,
+        "Exposure-based Priority Only": PHYSICAL,
+        "Hazard-based Priority Only": EQUITY,
         "Integrated Priority": INTEGRATED,
-        "General Adaptation": CONTEXT,
+        "Other Assessed": CONTEXT,
         "Incomplete Assessment": INCOMPLETE,
     }
 

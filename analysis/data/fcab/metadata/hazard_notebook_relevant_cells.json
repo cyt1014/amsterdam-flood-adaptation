@@ -1,0 +1,104 @@
+[
+  {
+    "cell_1based": 12,
+    "cell_id": "476efc60-c407-48a5-834e-de4b2c200a90",
+    "source": "# Check raster properties\nprint(\"CRS:\", src.crs)\nprint(\"Resolution:\", src.res)\nprint(\"Width:\", src.width)\nprint(\"Height:\", src.height)\nprint(\"Number of bands:\", src.count)\nprint(\"NoData value:\", src.nodata)\nprint(\"Data type:\", src.dtypes)\nprint(\"Bounds:\", src.bounds)\nprint(\"Units:\", src.units)\nprint(\"Scale:\", src.scales)\nprint(\"Offset:\", src.offsets)\nprint(\"Metadata:\", src.tags())\nprint(\"Band metadata:\", src.tags(1))",
+    "saved_outputs_present": true
+  },
+  {
+    "cell_1based": 14,
+    "cell_id": "b737158e-46e2-49df-998f-b893a4c54b03",
+    "source": "# Inspect all raster tiles\ntile_info = []\n\nfor file in flood_files:\n    with rasterio.open(file) as tile:\n        tile_info.append({\n            \"File\": os.path.basename(file),\n            \"CRS\": str(tile.crs),\n            \"Resolution\": tile.res,\n            \"Data Type\": tile.dtypes[0],\n            \"NoData\": tile.nodata,\n            \"Left\": tile.bounds.left,\n            \"Bottom\": tile.bounds.bottom,\n            \"Right\": tile.bounds.right,\n            \"Top\": tile.bounds.top\n        })\n\ntile_info = pd.DataFrame(tile_info)\n\ntile_info",
+    "saved_outputs_present": true
+  },
+  {
+    "cell_1based": 32,
+    "cell_id": "3cd6d4bc-3ba0-4758-9865-02c05efb5330",
+    "source": "# Merge raster tiles directly to disk\nmerge(\n    flood_files,\n    res=0.5,\n    nodata=-9999,\n    dtype=\"float32\",\n    mem_limit=256,\n    dst_path=merged_path,\n    dst_kwds={\n        \"compress\": \"lzw\",\n        \"tiled\": True,\n        \"BIGTIFF\": \"YES\"\n    }\n)\n\nprint(\"Raster merge completed.\")",
+    "saved_outputs_present": true
+  },
+  {
+    "cell_1based": 37,
+    "cell_id": "ee1e5e95-96c1-4c88-80f1-16c7ca4affd2",
+    "source": "# Copy raster metadata\nclipped_meta = merged_src.meta.copy()\n\nclipped_meta.update({\n    \"compress\": \"lzw\",\n    \"tiled\": True,\n    \"BIGTIFF\": \"YES\",\n    \"nodata\": -9999\n})\n\n# Clip raster in blocks\nwith rasterio.open(clipped_path, \"w\", **clipped_meta) as dst:\n\n    for _, window in merged_src.block_windows(1):\n\n        # Read one raster block\n        data = merged_src.read(1, window=window)\n\n        # Create a mask for the study area\n        mask = geometry_mask(\n            [land_area],\n            out_shape=data.shape,\n            transform=merged_src.window_transform(window),\n            invert=True\n        )\n\n        # Set pixels outside the study area to NoData\n        data[~mask] = -9999\n\n        # Write the clipped block\n        dst.write(data, 1, window=window)\n\nprint(\"Raster clipping completed.\")",
+    "saved_outputs_present": true
+  },
+  {
+    "cell_1based": 51,
+    "cell_id": "8d282625-67ba-43c8-a760-8d0b29cabee7",
+    "source": "# Test zonal statistics on one neighborhood\ntest_stats = zonal_stats(\n    buurten_land.iloc[:1],\n    clipped_path,\n    stats=[\"min\", \"max\", \"mean\", \"median\", \"count\"],\n    nodata=-9999,\n    all_touched=False\n)\n\npd.DataFrame(test_stats)",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 52,
+    "cell_id": "db48eb6c-357d-4efb-ba6d-99fab9c87434",
+    "source": "# Calculate zonal statistics for all land neighborhoods\nflood_stats = zonal_stats(\n    buurten_land,\n    clipped_path,\n    stats=[\"min\", \"max\", \"mean\", \"median\", \"count\"],\n    nodata=-9999,\n    all_touched=False\n)\n\n# Convert results into a DataFrame\nflood_stats = pd.DataFrame(flood_stats)\n\nprint(\"Number of records:\", len(flood_stats))\n\nflood_stats.head()",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 62,
+    "cell_id": "a9c74f0a-5641-4fee-ae2f-569ca34c7c74",
+    "source": "# Calculate valid raster area for each neighborhood\nbuurten_flood[\"valid_area_m2\"] = (\n    buurten_flood[\"valid_pixel_count\"] * pixel_area\n)\n\n# Inspect the results\nbuurten_flood[[\n    \"buurtcode\",\n    \"buurtnaam\",\n    \"valid_pixel_count\",\n    \"valid_area_m2\"\n]].head()",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 63,
+    "cell_id": "ea39c7b8-1ece-4ef2-b2e9-260b93593121",
+    "source": "# Calculate neighborhood geometry area\nbuurten_flood[\"neighborhood_area_m2\"] = (\n    buurten_flood.geometry.area\n)\n\n# Calculate valid raster coverage percentage\nbuurten_flood[\"valid_coverage_pct\"] = (\n    buurten_flood[\"valid_area_m2\"]\n    / buurten_flood[\"neighborhood_area_m2\"]\n    * 100\n)\n\nbuurten_flood[\"valid_coverage_pct\"].describe()",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 71,
+    "cell_id": "bcc188e0-57a3-4f2e-beb5-2fc2ea36b893",
+    "source": "# Define flood depth threshold statistics\ndef count_10cm(values):\n    return int(np.sum(values >= 0.10))\n\ndef count_20cm(values):\n    return int(np.sum(values >= 0.20))\n\ndef count_30cm(values):\n    return int(np.sum(values >= 0.30))",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 72,
+    "cell_id": "1f875513-f436-4042-87e0-bf34f808e20f",
+    "source": "# Calculate flood depth threshold statistics for all neighborhoods\nthreshold_stats = zonal_stats(\n    buurten_land,\n    clipped_path,\n    stats=[\"count\"],\n    add_stats={\n        \"count_10cm\": count_10cm,\n        \"count_20cm\": count_20cm,\n        \"count_30cm\": count_30cm\n    },\n    nodata=-9999,\n    all_touched=False\n)\n\n# Convert results into a DataFrame\nthreshold_stats = pd.DataFrame(threshold_stats)\n\nprint(\"Number of records:\", len(threshold_stats))\n\nthreshold_stats.head()",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 77,
+    "cell_id": "9182ea6f-7d13-49e6-88d2-978fb396876e",
+    "source": "# Calculate the area of each raster pixel\npixel_area = clipped_src.res[0] * clipped_src.res[1]\n\nprint(\"Pixel area (m²):\", pixel_area)\n\n# Calculate flooded area at different depth thresholds\nbuurten_flood[\"flood_area_10cm_m2\"] = (\n    buurten_flood[\"count_10cm\"] * pixel_area\n)\n\nbuurten_flood[\"flood_area_20cm_m2\"] = (\n    buurten_flood[\"count_20cm\"] * pixel_area\n)\n\nbuurten_flood[\"flood_area_30cm_m2\"] = (\n    buurten_flood[\"count_30cm\"] * pixel_area\n)\n\n# Inspect flooded area statistics\nbuurten_flood[[\n    \"buurtnaam\",\n    \"flood_area_10cm_m2\",\n    \"flood_area_20cm_m2\",\n    \"flood_area_30cm_m2\"\n]].head()",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 78,
+    "cell_id": "330c0fd2-f515-4fc8-953e-86a808d1b79c",
+    "source": "# Calculate flooded area percentage relative to neighborhood area\nbuurten_flood[\"flood_pct_10cm\"] = (\n    buurten_flood[\"flood_area_10cm_m2\"]\n    / buurten_flood[\"neighborhood_area_m2\"]\n    * 100\n)\n\nbuurten_flood[\"flood_pct_20cm\"] = (\n    buurten_flood[\"flood_area_20cm_m2\"]\n    / buurten_flood[\"neighborhood_area_m2\"]\n    * 100\n)\n\nbuurten_flood[\"flood_pct_30cm\"] = (\n    buurten_flood[\"flood_area_30cm_m2\"]\n    / buurten_flood[\"neighborhood_area_m2\"]\n    * 100\n)\n\n# Inspect flooded area percentages\nbuurten_flood[[\n    \"buurtnaam\",\n    \"flood_pct_10cm\",\n    \"flood_pct_20cm\",\n    \"flood_pct_30cm\"\n]].head()",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 79,
+    "cell_id": "12f5d10a-8d1c-4f7a-90f2-131616420e38",
+    "source": "# Calculate flooded area percentage relative to valid raster area\nbuurten_flood[\"valid_flood_pct_10cm\"] = (\n    buurten_flood[\"flood_area_10cm_m2\"]\n    / buurten_flood[\"valid_area_m2\"]\n    * 100\n)\n\nbuurten_flood[\"valid_flood_pct_20cm\"] = (\n    buurten_flood[\"flood_area_20cm_m2\"]\n    / buurten_flood[\"valid_area_m2\"]\n    * 100\n)\n\nbuurten_flood[\"valid_flood_pct_30cm\"] = (\n    buurten_flood[\"flood_area_30cm_m2\"]\n    / buurten_flood[\"valid_area_m2\"]\n    * 100\n)\n\n# Inspect valid raster flooded area percentages\nbuurten_flood[[\n    \"buurtnaam\",\n    \"valid_flood_pct_10cm\",\n    \"valid_flood_pct_20cm\",\n    \"valid_flood_pct_30cm\"\n]].head()",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 126,
+    "cell_id": "fc71d694-7694-4a5a-a8ee-8a5357503bcb",
+    "source": "import numpy as np\n\n# Release the previously loaded raster array\ndel flood_values\n\n# Initialize pixel counts\nvalid_count = 0\nzero_count = 0\nnan_count = 0\nnodata_count = 0\n\nmin_value = np.inf\nmax_value = -np.inf\ntotal_value = 0.0\n\n# Examine raster values block by block\nfor _, window in clipped_src.block_windows(1):\n\n    values = clipped_src.read(1, window=window)\n\n    # Count NaN and NoData pixels\n    nan_count += np.isnan(values).sum()\n    nodata_count += (values == clipped_src.nodata).sum()\n\n    # Exclude invalid raster values\n    valid_values = values[\n        np.isfinite(values)\n        & (values != clipped_src.nodata)\n    ]\n\n    if valid_values.size > 0:\n\n        valid_count += valid_values.size\n        zero_count += (valid_values == 0).sum()\n\n        min_value = min(min_value, valid_values.min())\n        max_value = max(max_value, valid_values.max())\n\n        total_value += valid_values.sum(dtype=np.float64)\n\n# Display raster statistics\nprint(\"NaN pixel count:\", nan_count)\nprint(\"NoData pixel count:\", nodata_count)\nprint(\"Valid pixel count:\", valid_count)\nprint(\"Zero-value pixel count:\", zero_count)\n\nif valid_count > 0:\n    print(\"Minimum valid value:\", min_value)\n    print(\"Maximum valid value:\", max_value)\n    print(\"Mean valid value:\", total_value / valid_count)",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 139,
+    "cell_id": "f838c713-a970-4962-9acf-b2f391381448",
+    "source": "# Select indicators for the Flood Hazard Index\nselected_hazard_indicators = [\n    \"flood_median\",\n    \"flood_pct_10cm\",\n    \"flood_pct_30cm\"\n]\n\n# Examine the selected indicators\nbuurten_flood[selected_hazard_indicators].describe().round(3)",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 140,
+    "cell_id": "34900f49-65ca-49c5-a14a-3f9c7269a0ae",
+    "source": "## 8. Flood Hazard Index Construction\n\n### 8.1 Min-Max Normalization\n\nThe selected flood hazard indicators have different\nmeasurement scales and numerical ranges.\n\nMin-max normalization is applied to rescale each\nindicator to a common range between 0 and 1,\nallowing the indicators to be combined into a\ncomposite Flood Hazard Index.\n\nHigher normalized values represent relatively\nhigher flood hazard within the study area.",
+    "saved_outputs_present": false
+  },
+  {
+    "cell_1based": 144,
+    "cell_id": "1e490321-d133-4034-8bbf-5aab1358afce",
+    "source": "# Calculate the composite Flood Hazard Index\nbuurten_flood[\"flood_hazard_index\"] = (\n    buurten_flood[\"flood_median_norm\"]\n    + buurten_flood[\"flood_pct_10cm_norm\"]\n    + buurten_flood[\"flood_pct_30cm_norm\"]\n) / 3\n\n# Examine the distribution of the Flood Hazard Index\nbuurten_flood[\"flood_hazard_index\"].describe().round(3)",
+    "saved_outputs_present": false
+  }
+]

@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?><sld:StyledLayerDescriptor xmlns:sld="http://www.opengis.net/sld" xmlns="http://www.opengis.net/sld" xmlns:gml="http://www.opengis.net/gml" xmlns:ogc="http://www.opengis.net/ogc" version="1.0.0">
+    <sld:NamedLayer>
+        <sld:Name>kea_public:nl_fcab_omgevingsscore_wateroverlast_v20260806</sld:Name>
+        <sld:UserStyle>
+            <sld:Name>nl_fcab_omgevingsscore_wateroverlast_v20260806</sld:Name>
+            <sld:IsDefault>1</sld:IsDefault>
+            <sld:FeatureTypeStyle>
+                <sld:Name>name</sld:Name>
+                <sld:Rule>
+                    <sld:Name>Onbekend</sld:Name>
+                    <sld:Title>Onbekend</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>Onbekend</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#b2b2b2</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Geen hinderlijke waterdiepte</sld:Name>
+                    <sld:Title>Geen hinderlijke waterdiepte</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>0 tot 2 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ffffff</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Zeer laag</sld:Name>
+                    <sld:Title>Zeer laag</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>2 tot 10 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ffbebe</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Laag</sld:Name>
+                    <sld:Title>Laag</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>10 tot 15 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ff7f7f</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Middel</sld:Name>
+                    <sld:Title>Middel</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>15 tot 20 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ff0000</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Hoog</sld:Name>
+                    <sld:Title>Hoog</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>20 tot 30 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#700000</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Zeer hoog</sld:Name>
+                    <sld:Title>Zeer hoog</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>meer dan 30 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#280000</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+            </sld:FeatureTypeStyle>
+        </sld:UserStyle>
+        <sld:UserStyle>
+            <sld:Name>nl_fcab_omgevingsscore_wateroverlast_v20260806_ENG</sld:Name>
+            <sld:FeatureTypeStyle>
+                <sld:Name>name</sld:Name>
+                <sld:Rule>
+                    <sld:Name>Unknown</sld:Name>
+                    <sld:Title>Unknown</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>Onbekend</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#b2b2b2</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>No problematic water depth</sld:Name>
+                    <sld:Title>No problematic water depth</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>0 tot 2 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ffffff</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Very low</sld:Name>
+                    <sld:Title>Very low</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>2 tot 10 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ffbebe</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Low</sld:Name>
+                    <sld:Title>Low</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>10 tot 15 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ff7f7f</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Medium</sld:Name>
+                    <sld:Title>Medium</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>15 tot 20 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ff0000</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>High</sld:Name>
+                    <sld:Title>High</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>20 tot 30 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#700000</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Very high</sld:Name>
+                    <sld:Title>Very high</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>meer dan 30 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#280000</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+            </sld:FeatureTypeStyle>
+        </sld:UserStyle>
+        <sld:UserStyle>
+            <sld:Name>nl_fcab_omgevingsscore_wateroverlast_v20260806</sld:Name>
+            <sld:FeatureTypeStyle>
+                <sld:Name>name</sld:Name>
+                <sld:Rule>
+                    <sld:Name>Onbekend</sld:Name>
+                    <sld:Title>Onbekend</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>Onbekend</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#b2b2b2</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Geen hinderlijke waterdiepte</sld:Name>
+                    <sld:Title>Geen hinderlijke waterdiepte</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>0 tot 2 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ffffff</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Zeer laag</sld:Name>
+                    <sld:Title>Zeer laag</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>2 tot 10 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ffbebe</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Laag</sld:Name>
+                    <sld:Title>Laag</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>10 tot 15 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ff7f7f</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Middel</sld:Name>
+                    <sld:Title>Middel</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>15 tot 20 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#ff0000</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Hoog</sld:Name>
+                    <sld:Title>Hoog</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>20 tot 30 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#700000</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+                <sld:Rule>
+                    <sld:Name>Zeer hoog</sld:Name>
+                    <sld:Title>Zeer hoog</sld:Title>
+                    <ogc:Filter>
+                        <ogc:PropertyIsEqualTo>
+                            <ogc:PropertyName>waterdiepte_klasse</ogc:PropertyName>
+                            <ogc:Literal>meer dan 30 cm</ogc:Literal>
+                        </ogc:PropertyIsEqualTo>
+                    </ogc:Filter>
+                    <sld:PolygonSymbolizer>
+                        <sld:Fill>
+                            <sld:CssParameter name="fill">#280000</sld:CssParameter>
+                        </sld:Fill>
+                        <sld:Stroke>
+                            <sld:CssParameter name="stroke">#2f2f2f</sld:CssParameter>
+                            <sld:CssParameter name="stroke-linejoin">round</sld:CssParameter>
+                            <sld:CssParameter name="stroke-opacity">0.4</sld:CssParameter>
+                            <sld:CssParameter name="stroke-width">0.1</sld:CssParameter>
+                        </sld:Stroke>
+                    </sld:PolygonSymbolizer>
+                </sld:Rule>
+            </sld:FeatureTypeStyle>
+        </sld:UserStyle>
+    </sld:NamedLayer>
+</sld:StyledLayerDescriptor>
+

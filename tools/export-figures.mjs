@@ -8,9 +8,9 @@ import { exposurePalette, styleExposureDashboard, exposureDashboardHtml } from '
 import { styleSviExplorer, sviExplorerHtml } from './svi-explorer.mjs';
 
 const website = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const project = path.dirname(website);
+const project = path.join(website, 'analysis');
 const output = path.join(website, 'outputs');
-const dependencies = path.join(project, 'data/social_vulnerability/processed/assets');
+const dependencies = path.join(output, 'shared');
 const files = {
   exposure: '02_building_exposure_analysis.ipynb',
   vulnerability: '03_social_vulnerability_analysis_v2.ipynb',
@@ -24,11 +24,12 @@ for (const dir of ['shared', ...Object.keys(files)]) {
 }
 const libraries = ['vega', 'vega-lite', 'vega-embed'];
 for (const [i, name] of libraries.entries()) {
-  fs.copyFileSync(path.join(dependencies, 'vega_dependency_' + (i + 1) + '.js'),
-    path.join(output, 'shared', name + '.js'));
+  if (!fs.existsSync(path.join(dependencies, name + '.js'))) throw new Error('Missing bundled ' + name);
 }
 
 function saved(chapter, cell, mime, accept = () => true) {
+  // Notebook 02 added eight cells before its interactive section.
+  if (chapter === 'exposure' && cell >= 160) cell += 8;
   const value = notebooks[chapter][cell].outputs
     .map(item => item.data?.[mime])
     .filter(Boolean)

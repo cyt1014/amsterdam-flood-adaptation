@@ -1,0 +1,122 @@
+[
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1296.tif",
+    "bytes": 82594052,
+    "sha256": "0a1d4729da7960e99ee49e9ab7f15c98bdd40d506e6c60f9dba800b1363e728d",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1296.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1297.tif",
+    "bytes": 91192994,
+    "sha256": "a972b9886106d109d99508dee1efc9f6836e5c8f12788b9f173968f0b1dd2e7f",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1297.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1298.tif",
+    "bytes": 71659932,
+    "sha256": "8b09b68a62e51cc722b534d5b77ba4ebfe242e6e5800024691e6d0e9aa20caf0",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1298.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1359.tif",
+    "bytes": 70842477,
+    "sha256": "06caa411e4a26b2983a0278c191d1f7f676668637f714aeb9e971f108c2c6f7e",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1359.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1360.tif",
+    "bytes": 78762031,
+    "sha256": "08aa1f21fc2be3d3a982ed2a44b24c14335c669b56dfc2b95094c10c62f475d5",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1360.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1361.tif",
+    "bytes": 59726743,
+    "sha256": "60cb3fbfb98a35e4294510317059143584b5b6b4103162fa53687aa6ea150ac9",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1361.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1421.tif",
+    "bytes": 91902892,
+    "sha256": "38072fa834f4211ae0ca85eb9eb36068247455305887826ad20496d965377106",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1421.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1422.tif",
+    "bytes": 84388931,
+    "sha256": "30f128d5324c96c60d478bc0fd2926c1c77c39e8500afe561da940e4aaaf29f0",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1422.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1423.tif",
+    "bytes": 62313067,
+    "sha256": "c9881876b89fc89bcbede86097e5450abf07da86968950b12cabd633a7334525",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1423.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1424.tif",
+    "bytes": 80452415,
+    "sha256": "13183e9fc7b0512b24c9a93b99fc721755d79461396bb5c55f7b418c2bd836ff",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1424.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1484.tif",
+    "bytes": 86879870,
+    "sha256": "71cdb5795be2cbaa503eba91d8c0bd3f34f672eeed725871660f08b05b6acd26",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1484.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1485.tif",
+    "bytes": 78339077,
+    "sha256": "b946f95a857f741917f0f6c39a0bdc90457b68e9ac605148a75a8d2c8d002184",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1485.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1486.tif",
+    "bytes": 58975325,
+    "sha256": "2a0694ef1132dec0269c6065b76ec109e18a11b0bfa63082946ae0ac2c26754d",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1486.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1487.tif",
+    "bytes": 110628678,
+    "sha256": "49638c9052f820c5db39bbc0df10206905d5c5eb3f03de1a15041ad9283a955b",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1487.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1547.tif",
+    "bytes": 82305814,
+    "sha256": "20f280c0274f341282ac8fe657d386bbb539808f860a21c36b5752efa5f05d4c",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1547.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1548.tif",
+    "bytes": 68982775,
+    "sha256": "679fe6e655131fefcee3dd319389f3fdd3df2b007b8d9002f07da20648bb120e",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1548.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1549.tif",
+    "bytes": 1324847,
+    "sha256": "163235856550a355cdec16bbca3d621a098d56e41cd47ee6806ac8949b0aec08",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1549.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1550.tif",
+    "bytes": 73999253,
+    "sha256": "777f0bc67af5cf6d743e3f15ba150d41d492a40ddbb2d8f7f14bfa38cde28da0",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1550.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1610.tif",
+    "bytes": 96329357,
+    "sha256": "8060de62ec8890aaeb00b4a7748ba27b4d892775b7ffea590a87f60e0d79bd0a",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1610.tif"
+  },
+  {
+    "path": "Amsterdam_python-selected/data/raw/pluvial_2026/70mm_1h_1611.tif",
+    "bytes": 43458618,
+    "sha256": "07134ec9f303032b3710c5ca6e32f1d28316fda717e81bf833287e104b6c2e7c",
+    "url": "https://kea-nl-wateroverlast.nbg1.your-objectstorage.com/waterdiepte_hevige_neerslag/waterdiepte_70mm_1h/waterdiepte/70mm_1h_1611.tif"
+  }
+]

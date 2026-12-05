@@ -3,30 +3,20 @@
 /docs/
 /.quarto/
 /_site/
+/delivery_review/temporary-audit-evidence/
 
-# Local analysis inputs and notebook files are outside the website build.
-/data/
-/raw/
-/gis/
-*.ipynb
+# Reproducible analysis materials are included under analysis/.
+# Exact exclusions: restored snapshot and downloadable/regenerable large rasters.
+/analysis/data/bag/amsterdam_panden.gpkg
+/analysis/Amsterdam_python-selected/data/raw/pluvial_2026/*.tif
+/analysis/Amsterdam_python-selected/data/processed/*.tif
+# Redundant request caches generated only when refreshing source snapshots.
+/analysis/data/bag/raw/
+/analysis/data/fcab/raw/
+# Old untracked deployment-time Notebook copy; canonical 01 is in analysis/.
+/01_flood_hazard_analysis.ipynb
 .ipynb_checkpoints/
-*.[tT][iI][fF]
-*.[tT][iI][fF][fF]
-*.gpkg
-*.gdb/
-*.shp
-*.shx
-*.dbf
-*.prj
-*.cpg
-*.qix
-*.las
-*.laz
-*.geotiff
-*.parquet
-*.geoparquet
-*.zip
-*.7z
+*.quarto_ipynb
 
 # Local environments, dependencies, caches and editor artifacts.
 /.venv/
@@ -81,3 +71,8 @@ Desktop.ini
 /outputs/vulnerability/svi-classes.png
 
 **/*.quarto_ipynb
+
+# Reproduction runtime outputs and GIS locks.
+*.download
+*.gpkg-shm
+*.gpkg-wal

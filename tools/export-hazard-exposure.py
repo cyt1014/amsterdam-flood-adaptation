@@ -8,7 +8,7 @@ import numpy as np
 
 
 WEBSITE = Path(__file__).resolve().parents[1]
-SOURCE = WEBSITE.parent / "data/integrated_assessment_v2/buurt_integrated_assessment.gpkg"
+SOURCE = WEBSITE / "analysis/data/integrated_assessment_v2/buurt_integrated_assessment.gpkg"
 OUTPUT = WEBSITE / "outputs/exposure/hazard-exposure-data.js"
 PALETTE = {
     "High Hazard Only": "#3978D4",

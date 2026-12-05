@@ -1,0 +1,1031 @@
+{
+  "Amsterdam_python-selected\\data\\processed\\pluvial_70mm_1h_amsterdam.tif": {
+    "crs": "EPSG:28992",
+    "width": 60000,
+    "height": 40000,
+    "bounds": [
+      110000.0,
+      475000.0,
+      140000.0,
+      495000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      110000.0,
+      0.0,
+      -0.5,
+      495000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\processed\\pluvial_70mm_1h_amsterdam.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1296.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      110000.0,
+      480000.0,
+      115000.0,
+      485000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      110000.0,
+      0.0,
+      -0.5,
+      485000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1296.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1297.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      110000.0,
+      485000.0,
+      115000.0,
+      490000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      110000.0,
+      0.0,
+      -0.5,
+      490000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1297.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1298.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      110000.0,
+      490000.0,
+      115000.0,
+      495000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      110000.0,
+      0.0,
+      -0.5,
+      495000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1298.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1359.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      115000.0,
+      480000.0,
+      120000.0,
+      485000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      115000.0,
+      0.0,
+      -0.5,
+      485000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1359.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1360.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      115000.0,
+      485000.0,
+      120000.0,
+      490000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      115000.0,
+      0.0,
+      -0.5,
+      490000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1360.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1361.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      115000.0,
+      490000.0,
+      120000.0,
+      495000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      115000.0,
+      0.0,
+      -0.5,
+      495000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1361.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1421.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      120000.0,
+      475000.0,
+      125000.0,
+      480000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      120000.0,
+      0.0,
+      -0.5,
+      480000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1421.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1422.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      120000.0,
+      480000.0,
+      125000.0,
+      485000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      120000.0,
+      0.0,
+      -0.5,
+      485000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1422.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1423.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      120000.0,
+      485000.0,
+      125000.0,
+      490000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      120000.0,
+      0.0,
+      -0.5,
+      490000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1423.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1424.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      120000.0,
+      490000.0,
+      125000.0,
+      495000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      120000.0,
+      0.0,
+      -0.5,
+      495000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1424.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1484.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      125000.0,
+      475000.0,
+      130000.0,
+      480000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      125000.0,
+      0.0,
+      -0.5,
+      480000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1484.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1485.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      125000.0,
+      480000.0,
+      130000.0,
+      485000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      125000.0,
+      0.0,
+      -0.5,
+      485000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1485.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1486.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      125000.0,
+      485000.0,
+      130000.0,
+      490000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      125000.0,
+      0.0,
+      -0.5,
+      490000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1486.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1487.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      125000.0,
+      490000.0,
+      130000.0,
+      495000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      125000.0,
+      0.0,
+      -0.5,
+      495000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1487.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1547.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      130000.0,
+      475000.0,
+      135000.0,
+      480000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      130000.0,
+      0.0,
+      -0.5,
+      480000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1547.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1548.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      130000.0,
+      480000.0,
+      135000.0,
+      485000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      130000.0,
+      0.0,
+      -0.5,
+      485000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1548.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1549.tif": {
+    "crs": "EPSG:28992",
+    "width": 3900,
+    "height": 10000,
+    "bounds": [
+      130000.0,
+      485000.0,
+      131950.0,
+      490000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      130000.0,
+      0.0,
+      -0.5,
+      490000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1549.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1550.tif": {
+    "crs": "EPSG:28992",
+    "width": 9893,
+    "height": 10000,
+    "bounds": [
+      130000.0,
+      490000.0,
+      134946.5,
+      495000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      130000.0,
+      0.0,
+      -0.5,
+      495000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1550.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1610.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      135000.0,
+      475000.0,
+      140000.0,
+      480000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      135000.0,
+      0.0,
+      -0.5,
+      480000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1610.tif"
+    ]
+  },
+  "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1611.tif": {
+    "crs": "EPSG:28992",
+    "width": 10000,
+    "height": 10000,
+    "bounds": [
+      135000.0,
+      480000.0,
+      140000.0,
+      485000.0
+    ],
+    "resolution": [
+      0.5,
+      0.5
+    ],
+    "transform": [
+      0.5,
+      0.0,
+      135000.0,
+      0.0,
+      -0.5,
+      485000.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "nodata": -9999.0,
+    "dtype": [
+      "float32"
+    ],
+    "units": [
+      null
+    ],
+    "scales": [
+      1.0
+    ],
+    "offsets": [
+      0.0
+    ],
+    "tags": {
+      "AREA_OR_POINT": "Area"
+    },
+    "band_tags": {},
+    "mask_flags": [
+      "8"
+    ],
+    "files": [
+      "Amsterdam_python-selected\\data\\raw\\pluvial_2026\\70mm_1h_1611.tif"
+    ]
+  }
+}

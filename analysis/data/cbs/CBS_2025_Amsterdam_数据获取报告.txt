@@ -1,0 +1,108 @@
+﻿CBS Wijken en Buurten 2025：Amsterdam 数据获取报告
+
+获取时间 UTC：2026-11-25T08:20:23.668861+00:00
+API：https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1
+仅获取 Amsterdam（GM0363），没有下载全国矢量数据或无关城市记录。
+
+一、获取方法
+实际 collections：gemeenten、wijken、buurten。
+每个要素请求及后续分页均包含 gemeentecode=GM0363，并要求 EPSG:28992。
+未指定属性子集；保留返回的全部属性、几何、水域记录与特殊值。
+按官方 rel=next 链接读到终页，并检查每条记录的市代码、年份和 UUID。
+接口未提供 numberMatched 时，只能确认分页穷尽；不能宣称有独立服务器总数核对。
+
+二、文件、图层与记录数
+gemeenten: 2 条；1 个唯一行政代码；water={'JA': 1, 'NEE': 1}。
+文件：data\cbs\amsterdam_gemeenten_2025.gpkg；图层：gemeenten
+原始 API 属性 37 个，另保留 pdok_feature_id 和 geometry。
+CRS=EPSG:28992；bounds=[110188.38400000334, 476708.62000000477, 135932.86300000548, 493893.6360000111]；空几何=0；空对象=0；无效几何=0。
+原始几何、全部属性与 GeoPackage 回读逐项比较：True。
+wijken: 111 条；111 个唯一行政代码；water={'NEE': 110, 'JA': 1}。
+文件：data\cbs\amsterdam_wijken_2025.gpkg；图层：wijken
+原始 API 属性 39 个，另保留 pdok_feature_id 和 geometry。
+CRS=EPSG:28992；bounds=[110188.38400000334, 476708.62000000477, 135932.86300000548, 493893.6360000111]；空几何=0；空对象=0；无效几何=0。
+原始几何、全部属性与 GeoPackage 回读逐项比较：True。
+buurten: 519 条；519 个唯一行政代码；water={'NEE': 517, 'JA': 2}。
+文件：data\cbs\amsterdam_buurten_2025.gpkg；图层：buurten
+原始 API 属性 42 个，另保留 pdok_feature_id 和 geometry。
+CRS=EPSG:28992；bounds=[110188.38400000334, 476708.62000000477, 135932.86300000548, 493893.6360000111]；空几何=0；空对象=0；无效几何=0。
+原始几何、全部属性与 GeoPackage 回读逐项比较：True。
+
+三、完整性与层级
+{
+  "buurten_with_unknown_wijk": [],
+  "wijken_without_buurten": [],
+  "buurtcode_wijkcode_mismatch": [],
+  "all_municipality_codes_GM0363": true,
+  "wijken_union_vs_gemeente": {
+    "gemeente_union_area_m2": 243652457.99006325,
+    "layer_union_area_m2": 243652457.99006248,
+    "missing_from_layer_m2": 0.0,
+    "outside_gemeente_m2": 0.0,
+    "symmetric_difference_m2": 0.0
+  },
+  "buurten_union_vs_gemeente": {
+    "gemeente_union_area_m2": 243652457.99006325,
+    "layer_union_area_m2": 243652457.99006337,
+    "missing_from_layer_m2": 0.0,
+    "outside_gemeente_m2": 0.0,
+    "symmetric_difference_m2": 0.0
+  }
+}
+要素数不等于行政单元数：相同代码可因水陆分开而出现多条记录；不据此去重。
+空间差异单位为平方米，属于边界质量核对；微小差异不等同于漏下载。
+
+四、缺失值与统计属性
+原始 null、空字符串和 -99997/-99995/-99991 均分别统计；文件中不替换、不填补。
+API 实测以负值返回特殊码；CBS 说明页面以 99997/99995/99991 列示其语义，保留原始符号。
+-99997=保密或没有数据；-99995=后续版本公布；-99991=不再在该空间层级公布。
+它们不能作为真实人口、比例或面积参与后续运算。
+人口、年龄比例、家庭数量与家庭结构等现有字段已完整保留。
+当前 API schema/实际响应没有收入、住房存量、房价、产权等字段；没有删除这些字段，也没有另行补数。
+私人家庭数量 aantal_huishoudens 不等于住房数量。
+字段清单 field_inventory.csv 覆盖各层全部保存字段，列明类型、中文含义、单位、参考时间、null 和特殊码数量。
+逐字段缺失值结果亦见 validation_report.json；水域记录的统计缺失应单独识别。
+gemeenten：所有字段合计 null 单元格=0；特殊码单元格={'-99997': 32, '-99995': 0, '-99991': 0}。
+  aantal_inwoners：null=0，特殊码={"-99997": 1, "-99995": 0, "-99991": 0}，可用值=1/2。
+  percentage_personen_65_jaar_en_ouder：null=0，特殊码={"-99997": 1, "-99995": 0, "-99991": 0}，可用值=1/2。
+  aantal_huishoudens：null=0，特殊码={"-99997": 1, "-99995": 0, "-99991": 0}，可用值=1/2。
+  gemiddelde_huishoudsgrootte：null=0，特殊码={"-99997": 1, "-99995": 0, "-99991": 0}，可用值=1/2。
+wijken：所有字段合计 null 单元格=0；特殊码单元格={'-99997': 48, '-99995': 0, '-99991': 0}。
+  aantal_inwoners：null=0，特殊码={"-99997": 1, "-99995": 0, "-99991": 0}，可用值=110/111。
+  percentage_personen_65_jaar_en_ouder：null=0，特殊码={"-99997": 2, "-99995": 0, "-99991": 0}，可用值=109/111。
+  aantal_huishoudens：null=0，特殊码={"-99997": 1, "-99995": 0, "-99991": 0}，可用值=110/111。
+  gemiddelde_huishoudsgrootte：null=0，特殊码={"-99997": 1, "-99995": 0, "-99991": 0}，可用值=110/111。
+buurten：所有字段合计 null 单元格=0；特殊码单元格={'-99997': 1394, '-99995': 0, '-99991': 0}。
+  aantal_inwoners：null=0，特殊码={"-99997": 2, "-99995": 0, "-99991": 0}，可用值=517/519。
+  percentage_personen_65_jaar_en_ouder：null=0，特殊码={"-99997": 61, "-99995": 0, "-99991": 0}，可用值=458/519。
+  aantal_huishoudens：null=0，特殊码={"-99997": 2, "-99995": 0, "-99991": 0}，可用值=517/519。
+  gemiddelde_huishoudsgrootte：null=0，特殊码={"-99997": 23, "-99995": 0, "-99991": 0}，可用值=496/519。
+
+五、年份与来源限制
+所有记录 jaar=2025；区划代码 jrstatcode 含 2025 前缀。
+人口、性别、年龄、婚姻、来源和私人家庭指标：根据 CBS 定义，为该年 1 月 1 日，即 2025-01-01。
+地址相关指标依据该年 1 月 1 日；面积是 2025 区划对应面积，水陆划分底图依 API 为 Bodemgebruik 2017。
+PDOK collection 更新时间为 {'gemeenten': '2026-06-03T12:22:51Z', 'wijken': '2026-06-03T12:22:51Z', 'buurten': '2026-06-03T12:22:51Z'}
+更新时间不是统计参考年份；收入、住房字段未返回，因此本次没有可报告的这些指标年份。
+CBS 官方说明：Wijk/Buurt 人口等计数随机舍入至 5 的倍数，汇总可能与市级不完全相等。
+官方说明为多年份通用文档，不能据其列出的全部变量认定本 API 都已提供。
+
+六、后续读取与使用
+GeoPackage 均为 EPSG:28992，与现有 LIWO 洪水栅格一致。
+后续可用 geopandas.read_file(path, layer='gemeenten'/'wijken'/'buurten') 读取。
+water='JA' 与 water='NEE' 均已保留；研究区域选择应显式决定是否包含水域。
+不要将 wijkcode/buurtcode 转为数字，也不要仅按 jrstatcode 静默删除水陆记录。
+本次不裁剪洪水、不计算暴露、不创建 Notebook、不开展风险或优先级分析。
+
+七、原始文件保护
+现有 TIFF 和日志的 SHA-256 前后比较结果：True
+
+八、来源与授权
+提供方：CBS；几何来源包括 CBS 与 Kadaster；PDOK API 许可 CC BY 4.0。
+cbs_field_definitions: https://www.cbs.nl/nl-nl/longread/diversen/2025/toelichting-wijk-en-buurtkaart-2023-2024-en-2025/5-beschrijving-kerncijfers
+cbs_special_values: https://www.cbs.nl/nl-nl/longread/diversen/2025/toelichting-wijk-en-buurtkaart-2023-2024-en-2025/3-definities-en-verklaring-van-bijzondere-waarden
+cbs_variable_availability: https://www.cbs.nl/nl-nl/longread/diversen/2025/toelichting-wijk-en-buurtkaart-2023-2024-en-2025/bijlage
+
+完整获取代码：fetch_cbs_2025_amsterdam.py；依赖版本：requirements-cbs.txt。
+raw/ 保存只含 Amsterdam 的逐页原始 JSON；metadata/ 保存 API schema、queryables 和官方说明网页。
+已有 GeoPackage 不会被脚本覆盖；再次运行请用 --output-dir 指定新的输出目录。

@@ -1,0 +1,58 @@
+[
+  {
+    "script": "export-exposure-periods.py",
+    "success": true,
+    "seconds": 10.28,
+    "stdout": "Verified all six periods against Chapter 02.3, including Pre-1900 counts for 517 neighborhoods.\n           eligible_count  high_exposure_count  valid_count  exposure_rate  coverage_rate  exposure_rate_upper\nperiod                                                                                                        \nPre-1900            16439                 6657        16416          40.50          99.86                40.64\n1900-1945           44250                 5875        44224          13.28          99.94                13.34\n1946-1970           22300                  913        22277           4.09          99.90                 4.20\n1971-2000           34067                 1868        34041           5.48          99.92                 5.56\nPost-2000           20460                 1499        18593           7.33          90.87                16.45\nUnknown               169                   57          158          33.73          93.49                40.24\n",
+    "stderr": ""
+  },
+  {
+    "script": "export-single-maps.py",
+    "success": true,
+    "seconds": 1.43,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "export-svi-map.py",
+    "success": true,
+    "seconds": 1.04,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "export-svi-chapter.py",
+    "success": true,
+    "seconds": 1.93,
+    "stdout": "Top 15 appearances: {1: 11, 2: 8, 3: 7, 4: 3}\nTop 15 under all four weights: ['Johan Jongkindbuurt', 'Bedrijventerrein Van Houten', 'Melkweg/Oostzanerwerf']\n",
+    "stderr": ""
+  },
+  {
+    "script": "export-priority-maps.py",
+    "success": true,
+    "seconds": 1.44,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "export-hazard-exposure.py",
+    "success": true,
+    "seconds": 0.71,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "export-integrated-priority.py",
+    "success": true,
+    "seconds": 0.69,
+    "stdout": "",
+    "stderr": ""
+  },
+  {
+    "script": "export-figures.mjs",
+    "success": true,
+    "seconds": 1.44,
+    "stdout": "",
+    "stderr": ""
+  }
+]

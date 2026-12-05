@@ -1,0 +1,30 @@
+{
+  "Amsterdam_python-selected/01_flood_hazard_analysis.ipynb": {
+    "notebook": "Amsterdam_python-selected/01_flood_hazard_analysis.ipynb",
+    "clean_kernel": true,
+    "success": true,
+    "code_cells": 116,
+    "seconds": 1174.98
+  },
+  "02_building_exposure_analysis.ipynb": {
+    "notebook": "02_building_exposure_analysis.ipynb",
+    "clean_kernel": true,
+    "success": true,
+    "code_cells": 128,
+    "seconds": 53.31
+  },
+  "03_social_vulnerability_analysis_v2.ipynb": {
+    "notebook": "03_social_vulnerability_analysis_v2.ipynb",
+    "clean_kernel": true,
+    "success": true,
+    "code_cells": 71,
+    "seconds": 15.63
+  },
+  "04_integrated_assessment_v2.ipynb": {
+    "notebook": "04_integrated_assessment_v2.ipynb",
+    "clean_kernel": true,
+    "success": true,
+    "code_cells": 104,
+    "seconds": 14.76
+  }
+}

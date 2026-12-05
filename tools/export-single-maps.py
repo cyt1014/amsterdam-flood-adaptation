@@ -65,7 +65,7 @@ def export_neighborhood_map(
 
 
 def export_historic_buildings(output):
-    source = WEBSITE.parent / "data/building_exposure_v2/buurt_building_age.gpkg"
+    source = WEBSITE / "analysis/data/building_exposure_v2/buurt_building_age.gpkg"
     neighborhoods = gpd.read_file(source)
     counts = neighborhoods["exposed_pre_1900"]
     export_neighborhood_map(
@@ -83,7 +83,7 @@ def export_historic_buildings(output):
 
 
 def main():
-    source = WEBSITE.parent / "data/building_exposure_v2/buurt_building_exposure.gpkg"
+    source = WEBSITE / "analysis/data/building_exposure_v2/buurt_building_exposure.gpkg"
     neighborhoods = gpd.read_file(source)
     output = WEBSITE / "outputs/exposure"
 

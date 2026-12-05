@@ -1,0 +1,38 @@
+﻿status,current_vbo_eligible,coverage_state,count
+Bouw gestart,False,not_matched_current_zero_vbo,259
+Bouw gestart,True,not_matched_current_positive_vbo,4
+Bouw gestart,True,published_unknown,529
+Bouw gestart,True,valid_score,47
+Bouwvergunning verleend,False,not_matched_current_zero_vbo,609
+Bouwvergunning verleend,True,not_matched_current_positive_vbo,168
+Bouwvergunning verleend,True,published_unknown,711
+Bouwvergunning verleend,True,valid_score,61
+Niet gerealiseerd pand,False,not_matched_current_zero_vbo,2425
+Niet gerealiseerd pand,True,not_matched_current_positive_vbo,605
+Niet gerealiseerd pand,True,published_unknown,4
+Niet gerealiseerd pand,True,valid_score,3
+Pand gesloopt,False,not_matched_current_zero_vbo,5238
+Pand gesloopt,False,valid_score,1
+Pand gesloopt,True,not_matched_current_positive_vbo,3594
+Pand gesloopt,True,published_unknown,1
+Pand gesloopt,True,valid_score,88
+Pand in gebruik,False,not_matched_current_zero_vbo,59176
+Pand in gebruik,True,not_matched_current_positive_vbo,107
+Pand in gebruik,True,published_unknown,1831
+Pand in gebruik,True,valid_score,134862
+Pand in gebruik (niet ingemeten),False,not_matched_current_zero_vbo,41
+Pand in gebruik (niet ingemeten),True,not_matched_current_positive_vbo,5
+Pand in gebruik (niet ingemeten),True,published_unknown,37
+Pand in gebruik (niet ingemeten),True,valid_score,90
+Pand ten onrechte opgevoerd,False,not_matched_current_zero_vbo,123
+Pand ten onrechte opgevoerd,False,published_unknown,1
+Pand ten onrechte opgevoerd,False,valid_score,1
+Pand ten onrechte opgevoerd,True,not_matched_current_positive_vbo,21
+Pand ten onrechte opgevoerd,True,valid_score,1
+Sloopvergunning verleend,False,not_matched_current_zero_vbo,80
+Sloopvergunning verleend,True,published_unknown,2
+Sloopvergunning verleend,True,valid_score,102
+Verbouwing pand,False,not_matched_current_zero_vbo,15
+Verbouwing pand,True,not_matched_current_positive_vbo,1
+Verbouwing pand,True,published_unknown,4
+Verbouwing pand,True,valid_score,692

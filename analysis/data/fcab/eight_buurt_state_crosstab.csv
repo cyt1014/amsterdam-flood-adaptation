@@ -1,0 +1,21 @@
+﻿previous_state,coverage_state,waterdiepte_klasse,count
+exposed,not_matched_current_positive_vbo,,1
+exposed,not_matched_current_zero_vbo,,70
+exposed,published_unknown,Onbekend,4
+exposed,valid_score,0 tot 2 cm,5
+exposed,valid_score,10 tot 15 cm,21
+exposed,valid_score,15 tot 20 cm,37
+exposed,valid_score,2 tot 10 cm,15
+exposed,valid_score,20 tot 30 cm,89
+exposed,valid_score,meer dan 30 cm,205
+not_exposed,not_matched_current_zero_vbo,,3
+not_exposed,valid_score,2 tot 10 cm,1
+unknown,not_matched_current_positive_vbo,,1
+unknown,not_matched_current_zero_vbo,,788
+unknown,published_unknown,Onbekend,6
+unknown,valid_score,0 tot 2 cm,1113
+unknown,valid_score,10 tot 15 cm,146
+unknown,valid_score,15 tot 20 cm,55
+unknown,valid_score,2 tot 10 cm,482
+unknown,valid_score,20 tot 30 cm,14
+unknown,valid_score,meer dan 30 cm,7

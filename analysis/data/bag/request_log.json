@@ -1,0 +1,218 @@
+[
+  {
+    "started_utc": "2026-12-01T02:30:13.074050+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2?f=json",
+    "status": 200,
+    "bytes": 4310,
+    "content_crs": null,
+    "response_sha256": "51e2c4115fb22d236511dcad01aef7d2e3a51152745edefacf6497dfa2ecb4fe"
+  },
+  {
+    "started_utc": "2026-12-01T02:30:13.415219+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/api?f=json",
+    "status": 200,
+    "bytes": 414318,
+    "content_crs": null,
+    "response_sha256": "5be2aa2d4714fd7f4661cac0b58cdda0ada890cd1a9e3586e46884bc779aa71f"
+  },
+  {
+    "started_utc": "2026-12-01T02:30:14.349441+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/conformance?f=json",
+    "status": 200,
+    "bytes": 3026,
+    "content_crs": null,
+    "response_sha256": "acba41210ecca639f1e6d4ed3abcaec1084d77d691909322a4f67d6f77a9a976"
+  },
+  {
+    "started_utc": "2026-12-01T02:30:14.621917+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections?f=json",
+    "status": 200,
+    "bytes": 19392,
+    "content_crs": null,
+    "response_sha256": "958b4411b444100c96abb5b633ca4ae0561e6779ac86a86aa38d5f757d331dce"
+  },
+  {
+    "started_utc": "2026-12-01T02:30:14.910501+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand?f=json",
+    "status": 200,
+    "bytes": 3359,
+    "content_crs": null,
+    "response_sha256": "c9c7b8d9b0c9965a7914e760b65142c4f79a7a693d298558612461716be5e15e"
+  },
+  {
+    "started_utc": "2026-12-01T02:30:15.244807+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json",
+    "status": 200,
+    "bytes": 1741,
+    "content_crs": null,
+    "response_sha256": "d86df0198180362fec2d8fbb512ecd490283e501812a4e532ef703fa887c2de2"
+  },
+  {
+    "started_utc": "2026-12-01T02:30:15.567440+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/queryables?f=json",
+    "status": 200,
+    "bytes": 1486,
+    "content_crs": null,
+    "response_sha256": "3a5e7b2276e381eac8f782a67857e50726c9f3f031eb31308cce30620e89710f"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:45.073268+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?f=json&limit=1000&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox=121000%2C487000%2C122000%2C488000&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28122000+487000%2C+122000+488000%2C+121000+488000%2C+121000+487000%2C+122000+487000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 1498784,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "9abddb3ec933809f336fc43286590ec0f05405b91a7497fa125571d10f632613"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:48.208433+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=121000%2C487000%2C122000%2C488000&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=O8tP%7ClxkyMg&f=json&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28122000+487000%2C+122000+488000%2C+121000+488000%2C+121000+487000%2C+122000+487000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&limit=1000&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 1138651,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "b252e33288fa7be3b5c595ac50aa10b0d06b1843b77b631aac2c7f92aceefe3c"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:49.760671+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=121000%2C487000%2C122000%2C488000&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=O95W%7ClxkyMg&f=json&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28122000+487000%2C+122000+488000%2C+121000+488000%2C+121000+487000%2C+122000+487000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&limit=1000&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 1218927,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "452e1c61713e9bf486cd9d51ae2c5b5ce9a8d6d8e5fbec397f4fa1724d1f66b1"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:51.240398+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=121000%2C487000%2C122000%2C488000&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=PMsG%7ClxkyMg&f=json&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28122000+487000%2C+122000+488000%2C+121000+488000%2C+121000+487000%2C+122000+487000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&limit=1000&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 263005,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "7571f51c5726e1b6c1c3905485ce1e499c3a48261ba15e78304ad6a7923505d3"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:52.112229+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?f=json&limit=1000&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox=113000%2C489000%2C115000%2C490000&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28115000+489000%2C+115000+490000%2C+113000+490000%2C+113000+489000%2C+115000+489000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 671460,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "cf81104d47c4e36e1c91ed3ead99ee3550a71ed05095b6a26b3902f7059340df"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:53.033413+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?f=json&limit=1000&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox=119000%2C483000%2C121000%2C484000&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28121000+483000%2C+121000+484000%2C+119000+484000%2C+119000+483000%2C+121000+483000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 1575793,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "b1b1a00da51affef7af18df4094438cade310fc18167fcbeb282fa85ecd07155"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:54.489695+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?f=json&limit=1000&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox=130500%2C478000%2C132500%2C479500&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28132500+478000%2C+132500+479500%2C+130500+479500%2C+130500+478000%2C+132500+478000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 724782,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "b11ac7f0f690160a65f16a08067cff175393de199e16aa4a9ac7d98fd4bc4b1c"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:55.447650+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=130500%2C478000%2C132500%2C479500&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=Suj7%7CcCzUqg&f=json&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28132500+478000%2C+132500+479500%2C+130500+479500%2C+130500+478000%2C+132500+478000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&limit=1000&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 690273,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "de282695bf75813cb5e4589d3ff5ca81cf8a5efb794f375b8b0b07600d3d4839"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:56.192405+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=130500%2C478000%2C132500%2C479500&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=Su-e%7CcCzUqg&f=json&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28132500+478000%2C+132500+479500%2C+130500+479500%2C+130500+478000%2C+132500+478000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&limit=1000&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 691049,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "fddc77058655c56d82112147fb3455546208d75c4417dd360163b35e145578fc"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:57.247193+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=130500%2C478000%2C132500%2C479500&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=Svhx%7CcCzUqg&f=json&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28132500+478000%2C+132500+479500%2C+130500+479500%2C+130500+478000%2C+132500+478000%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&limit=1000&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 123427,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "91aa194cd7f423ed728fd6b161f02c0e8cb84bda6161aa79c350732b9fcc1872"
+  },
+  {
+    "started_utc": "2026-12-01T02:33:58.023550+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand?f=json",
+    "status": 200,
+    "bytes": 3359,
+    "content_crs": null,
+    "response_sha256": "c9c7b8d9b0c9965a7914e760b65142c4f79a7a693d298558612461716be5e15e"
+  },
+  {
+    "started_utc": "2026-12-01T02:39:46.291856+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?f=json&limit=1000&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox=125500%2C478500%2C127500%2C480000&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28127500+478500%2C+127500+480000%2C+125500+480000%2C+125500+478500%2C+127500+478500%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 1326547,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "eb6eff815caa9caf9599a493e609d55866e675b9dfa78dc1260a6f5a93e3b407"
+  },
+  {
+    "started_utc": "2026-12-01T02:39:48.079276+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=125500%2C478500%2C127500%2C480000&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=Os44%7C2H-WWQ&f=json&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28127500+478500%2C+127500+480000%2C+125500+480000%2C+125500+478500%2C+127500+478500%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&limit=1000&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 1231708,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "e9f22ca880d7b0d2492319c7308d35c83c6cf30e05091c7cb33fb83116e56d22"
+  },
+  {
+    "started_utc": "2026-12-01T02:39:50.651295+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?bbox=125500%2C478500%2C127500%2C480000&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=O_Vh%7C2H-WWQ&f=json&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28127500+478500%2C+127500+480000%2C+125500+480000%2C+125500+478500%2C+127500+478500%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&limit=1000&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 923432,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "bcb41192ce077c6d7e1d4f63d26d2ed2cd6a6ce943fbdd9eb3242dd1d3d55d4c"
+  },
+  {
+    "started_utc": "2026-12-01T02:39:52.303588+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?f=json&limit=1000&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox=128630.15900000185%2C486566.48500000313%2C129618.23920000345%2C486750.69629999995&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28128767.97100000829+486566.48500000313%2C+128762.14999999851+486567.014000006%2C+128635.64220000058+486591.6307000071%2C+128635.634200003+486591.63450000435%2C+128631.82310000062+486593.6518000029%2C+128631.81720000505+486593.65530000627%2C+128631.81180000305+486593.6623999998%2C+128631.66569999978+486593.86330000684%2C+128630.39809999987+486595.6064000018%2C+128630.1630000025+486595.9298000075%2C+128630.15920000523+486595.93520000204%2C+128630.15900000185+486595.9519000016%2C+128630.15900000185+486597.9905000031%2C+128630.15920000523+486598.00810001045%2C+128630.16190000251+486598.0159999989%2C+128631.10760000348+486600.6653000079%2C+128631.19180000201+486600.90090000257%2C+128631.19480000064+486600.9084999971%2C+128631.20010000095+486600.91550000757%2C+128633.30660000443+486603.1630000025%2C+128633.59840000048+486603.474300012%2C+128633.60509999841+486603.47939999774%2C+128633.61600000039+486603.48120000213%2C+129581.1770000048+486750.69629999995%2C+129612.53790000454+486748.0126999952%2C+129612.55010000244+486748.0098000057%2C+129612.8666000031+486747.91629999503%2C+129615.94370000437+486747.003700003%2C+129616.40370000526+486746.8672000058%2C+129617.05900000036+486746.6724999994%2C+129617.06630000845+486746.66930000484%2C+129617.06980000064+486746.6571000032%2C+129617.11370000243+486746.5017000064%2C+129618.1042000018+486742.9622999951%2C+129618.23669999838+486742.4886999987%2C+129618.23920000345+486742.4781999998%2C+129618.23580000177+486742.47000000626%2C+129616.02530000359+486738.3434999995%2C+129615.79760000482+486737.9185000062%2C+129615.72790000215+486737.7885000035%2C+129615.7228000015+486737.78180000186%2C+129498.22200000286+486682.901000008%2C+129489.75600000098+486679.19700000435%2C+129482.87600000203+486677.6099999994%2C+129468.58900000155+486674.96400000155%2C+129450.59700000286+486671.7890000008%2C+129205.06300000101+486630.51400000975%2C+129122.51300000027+486617.8139999956%2C+128767.97100000829+486566.48500000313%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 7684,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "b490c7851bbb3058ec3cd2ec90f48c48d217b70122d3ad7e26a9511af6089fc0"
+  },
+  {
+    "started_utc": "2026-12-01T02:39:52.619663+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/items?f=json&limit=1000&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&bbox=129971.98770000413%2C485396.33100000024%2C130018.67640000209%2C485453.44800000265&filter=S_INTERSECTS%28geometry%2C+POLYGON+%28%28129975.48000000045+485396.33100000024%2C+129971.98770000413+485444.19249999896%2C+129989.2850000076+485451.8710000068%2C+129995.22800000384+485453.326000005%2C+130001.53500000015+485453.44800000265%2C+130006.38700000197+485451.75000000745%2C+130010.26799999923+485449.5670000054%2C+130013.78500000015+485445.68499999866%2C+130016.08999999985+485440.5909999944%2C+130018.67640000209+485418.53640000895%2C+129975.48000000045+485396.33100000024%29%29%29&filter-crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&filter-lang=cql2-text&profile=rel-as-uri",
+    "status": 200,
+    "bytes": 3115,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "response_sha256": "501d903c79ee48f31347ebd590be18980194209db8bcce4407ce321d4583f2ee"
+  },
+  {
+    "started_utc": "2026-12-01T02:40:17.513975+00:00",
+    "attempt": 1,
+    "url": "https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand?f=json",
+    "status": 200,
+    "bytes": 3359,
+    "content_crs": null,
+    "response_sha256": "c9c7b8d9b0c9965a7914e760b65142c4f79a7a693d298558612461716be5e15e"
+  }
+]

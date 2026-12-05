@@ -17,7 +17,7 @@ from svi_map_style import (
 
 
 WEBSITE = Path(__file__).resolve().parents[1]
-SOURCE = WEBSITE.parent / "data/social_vulnerability/processed_v2/buurt_social_vulnerability.gpkg"
+SOURCE = WEBSITE / "analysis/data/social_vulnerability/processed_v2/buurt_social_vulnerability.gpkg"
 OUTPUT = WEBSITE / "outputs/vulnerability/svi-classes.svg"
 # Keep the Chapter 02 opening-map slot dimensions.
 FIGURE_SIZE = (3020 / 300, 1590 / 300)

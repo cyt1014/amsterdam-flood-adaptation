@@ -1,0 +1,34 @@
+{
+  "data\\bag\\amsterdam_panden.gpkg": {
+    "sha256": "1d4ed3df3d2d168dc5b2b6724c128b67ffc0b4b83b5fae155a2cf4206d538c12",
+    "bytes": 383913984
+  },
+  "data\\cbs\\amsterdam_gemeenten_2025.gpkg": {
+    "sha256": "68cf2fe4f87fa2da9d59e4bb15c90966a05fb50f5f267046820110442c31027b",
+    "bytes": 557056
+  },
+  "data\\cbs\\amsterdam_buurten_2025.gpkg": {
+    "sha256": "cdcd139353395ad423be04c008ceb2003064f6542470dcf471a047007e6fc278",
+    "bytes": 1060864
+  },
+  "02_building_exposure_test.ipynb": {
+    "sha256": "b50b5d049a3c33725a145e88e5713bd8b9891c49e62841f77b8574d3760bff6b",
+    "bytes": 2010217
+  },
+  "Amsterdam_python-selected\\01_flood_hazard_analysis.ipynb": {
+    "sha256": "4782ca75b6c971324346b0196aca903c0e8e1fb7955795713dfd0b6b9983d8dd",
+    "bytes": 858652
+  },
+  "Amsterdam_python-selected\\data\\processed\\pluvial_70mm_1h_amsterdam.tif": {
+    "sha256": "7d1f117ab14ff98848a48425c5603fbc21c03d9d4741055b254c172d83cd6fb1",
+    "bytes": 498115059
+  },
+  "data\\building_exposure_test\\reference_community_results.csv": {
+    "sha256": "0c5f68cde8fda3320f2fca1526a5d7266af689b1125c0c4b1b981cde2e25d7bf",
+    "bytes": 1334
+  },
+  "data\\building_exposure_test\\test_zone_statistics.csv.gz": {
+    "sha256": "8594d427fb23b9afff7c02c6c69b5c12083da2e1fc07e85e9e8ec7a60565f510",
+    "bytes": 781892
+  }
+}

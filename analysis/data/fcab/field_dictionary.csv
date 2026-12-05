@@ -1,0 +1,15 @@
+﻿field,storage_type,unit,definition,origin,interpretation_and_missing_rule
+identificatie_bag,string,,BAG Pand ID；原样保存16位字符串，保留前导零,FCAB原生,0%缺失；139068唯一ID；禁止仅筛0363前缀，会漏Weesp等ID
+geometry / geom,Polygon,"EPSG:28992, metre",官方完整建筑轮廓,FCAB原生,只按市域正面积相交选择；不裁切建筑
+bouwjaar,integer,year,FCAB使用的建筑建造年份,FCAB原生,与当前BAG bag_bouwjaar分开保存；不能推断FCAB的BAG快照时间
+ahn_invliegjaar,number,year,地形航测年份，不是AHN版本号,FCAB原生,本市139068条均为2023；0%缺失
+waterdiepte_p99,number,m above ground,官方发布的建筑及0.5m周边水深P99摘要；不是全部原始像元,FCAB原生,116条NULL(0.0834%)；Onbekend即使本字段非空仍未知；不能据此填补原始TIFF NoData
+waterdiepte_klasse,string,category,官方暴露等级，保留荷兰语原标签,FCAB原生,0–2、2–10、10–15、15–20、20–30、meer dan 30 cm及Onbekend；不得把Onbekend当0
+wfs_feature_id,string,,原始WFS要素ID,WFS信封属性,不是BAG ID；分页重复检查辅助键
+score_valid,boolean,,类别已知且P99非空、非负,QA派生，CSV中,与原始类别并存；未知类别优先
+score_state,string,,valid_score / published_unknown / missing_or_invalid_attributes,QA派生，CSV中,本批135948有效、3120官方未知
+score_high_or_very_high,boolean,,有效且属于20 tot 30 cm或meer dan 30 cm,QA派生，CSV中,用于8社区方法比较，不是综合指数；保留源类别，不重新推导边界
+fcab_owner_buurtcode,string,CBS 2025 Buurt,官方FCAB完整几何与517陆地Buurt最大正面积相交唯一归属,QA派生，CSV中,并列取代码升序首条；203条全部位于水体Buurt，未强制就近分配
+identificatie / bag_bouwjaar / status / aantal_verblijfsobjecten / gebruiksdoel,mixed,,来自现有BAG的关联属性；用途保持多值,BAG补充，仅匹配表,不是FCAB原生字段；按用途展开统计不具可加性
+coverage_state,string,,有效、官方未知、字段异常、当前零VBO未匹配、当前有VBO未匹配,QA派生，匹配表,未匹配原因只作可验证资格分类，不把数据时间差推测当事实
+owner_buurtcode,string,CBS 2025 Buurt,当前现有建筑在前次测试中确定的唯一归属,复用已验证归属表,当前BAG与FCAB本地几何可能有版本差异；未更改原建筑几何

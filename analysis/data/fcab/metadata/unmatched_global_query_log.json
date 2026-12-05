@@ -1,0 +1,18 @@
+{
+  "purpose": "Additional national ID check for 113 existing positive-VBO BAG IDs missing from city FCAB download",
+  "service": "https://cas.cloud.sogelink.com/public/data/org/gws/YWFMLMWERURF/kea_public/wfs",
+  "parameters": {
+    "service": "WFS",
+    "version": "2.0.0",
+    "request": "GetFeature",
+    "typeNames": "kea_public:nl_fcab_omgevingsscore_wateroverlast_v20260806",
+    "srsName": "EPSG:28992",
+    "outputFormat": "application/json",
+    "count": 200,
+    "sortBy": "identificatie_bag A",
+    "cql_filter": "identificatie_bag IN (113 string IDs from bag_fcab_match.csv.gz where existing_building and current_vbo_eligible and not fcab_match)"
+  },
+  "result": "ReadTimeout after 60 seconds; no data response saved",
+  "does_not_affect_completed_spatial_download": true,
+  "interpretation": "Missing in all city bbox response pages is verified; absence from nationwide dataset is unverified."
+}

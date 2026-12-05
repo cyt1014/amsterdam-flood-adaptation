@@ -1,0 +1,233 @@
+[
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1?f=json",
+    "retrieved_utc": "2026-11-25T08:20:16.056996+00:00",
+    "status": 200,
+    "bytes": 3396,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "a592868e1e595d15af019225d82986884d32ded2ad2b69ce97b5f2eda2951d76",
+    "feature_collection": null
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections?f=json",
+    "retrieved_utc": "2026-11-25T08:20:16.154387+00:00",
+    "status": 200,
+    "bytes": 11103,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "dbad7e0d0c183a0fa0a7141b736366d5920b092f01a5e89b4c6126fab97684fa",
+    "feature_collection": null
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/api?f=json",
+    "retrieved_utc": "2026-11-25T08:20:16.520056+00:00",
+    "status": 200,
+    "bytes": 187064,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "2b1f5a32c88bd786018c884dc2ae50b6c8ab8ef675b1dc8af68a20e701c3263f",
+    "feature_collection": null
+  },
+  {
+    "url": "https://www.cbs.nl/nl-nl/longread/diversen/2025/toelichting-wijk-en-buurtkaart-2023-2024-en-2025/5-beschrijving-kerncijfers",
+    "retrieved_utc": "2026-11-25T08:20:17.229161+00:00",
+    "status": 200,
+    "bytes": 164829,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "baeeecb11db1b9086232c01f83322ff982b67b0c4084a04b219d809ac85bd652",
+    "feature_collection": null
+  },
+  {
+    "url": "https://www.cbs.nl/nl-nl/longread/diversen/2025/toelichting-wijk-en-buurtkaart-2023-2024-en-2025/3-definities-en-verklaring-van-bijzondere-waarden",
+    "retrieved_utc": "2026-11-25T08:20:17.343692+00:00",
+    "status": 200,
+    "bytes": 49862,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "a1fe17d258a033a1832597b180c6b9686a8d6e7cc4a5f4c579e494655ef4cadc",
+    "feature_collection": null
+  },
+  {
+    "url": "https://www.cbs.nl/nl-nl/longread/diversen/2025/toelichting-wijk-en-buurtkaart-2023-2024-en-2025/bijlage",
+    "retrieved_utc": "2026-11-25T08:20:17.626668+00:00",
+    "status": 200,
+    "bytes": 455068,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "1ed6d45ded17c82ec2fca8d42cc6b3fba3acc20056a195da66efe620934aae18",
+    "feature_collection": null
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/gemeenten/schema?f=json",
+    "retrieved_utc": "2026-11-25T08:20:17.747097+00:00",
+    "status": 200,
+    "bytes": 3345,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "95c2aebfffa34244ca1cc19d3e3e7370bca1b73c9ef7e2ace52ec02dcf1b1323",
+    "feature_collection": null
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/gemeenten/queryables?f=json",
+    "retrieved_utc": "2026-11-25T08:20:17.840792+00:00",
+    "status": 200,
+    "bytes": 1055,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "9b2406b9f88b2d10e027c1db4d9d7d26cb358250ed408e78070ca12aac6c51c8",
+    "feature_collection": null
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/gemeenten/items?f=json&gemeentecode=GM0363&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&limit=100",
+    "retrieved_utc": "2026-11-25T08:20:18.231622+00:00",
+    "status": 200,
+    "bytes": 1112406,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "last_modified": null,
+    "etag": null,
+    "sha256": "ca33e45e1871803bedf95ceccfae45545d3d26e08bf4d58ec0e8e9f72a4a4f9f",
+    "feature_collection": "gemeenten"
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/wijken/schema?f=json",
+    "retrieved_utc": "2026-11-25T08:20:18.571459+00:00",
+    "status": 200,
+    "bytes": 3421,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "ff42ad3f5649e4d12f02b32fe05ca30a360702ef97d09c511515f507d95746fd",
+    "feature_collection": null
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/wijken/queryables?f=json",
+    "retrieved_utc": "2026-11-25T08:20:18.668128+00:00",
+    "status": 200,
+    "bytes": 1239,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "41cf6234f05b031750a5a31507ce35ea03664643d490d024402db60058e48648",
+    "feature_collection": null
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/wijken/items?f=json&gemeentecode=GM0363&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&limit=100",
+    "retrieved_utc": "2026-11-25T08:20:19.068229+00:00",
+    "status": 200,
+    "bytes": 1469114,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "last_modified": null,
+    "etag": null,
+    "sha256": "27cb6ecea9f6c1520c5595a4f6bbd3d273aaeee3bcc0f8fbedc3f9048f9b33d6",
+    "feature_collection": "wijken"
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/wijken/items?crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=BEw%7Cs5M-TA&f=json&gemeentecode=GM0363&limit=100",
+    "retrieved_utc": "2026-11-25T08:20:19.217370+00:00",
+    "status": 200,
+    "bytes": 97086,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "last_modified": null,
+    "etag": null,
+    "sha256": "a91f80d86fbacd36a719eb2ddd08ed04b72e86942c55b2c935c82c8f4f607f8f",
+    "feature_collection": "wijken"
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/buurten/schema?f=json",
+    "retrieved_utc": "2026-11-25T08:20:19.485046+00:00",
+    "status": 200,
+    "bytes": 3577,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "2577975569dadde4bddf9a571a9887070d41690b4c5826472e20c456c8e423cd",
+    "feature_collection": null
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/buurten/queryables?f=json",
+    "retrieved_utc": "2026-11-25T08:20:19.579320+00:00",
+    "status": 200,
+    "bytes": 1338,
+    "content_crs": null,
+    "last_modified": null,
+    "etag": null,
+    "sha256": "82a68cf87962d959c1618cfe5398d77aa3091cc6da9430db7479df2fceaff973",
+    "feature_collection": null
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/buurten/items?f=json&gemeentecode=GM0363&crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&limit=100",
+    "retrieved_utc": "2026-11-25T08:20:19.796333+00:00",
+    "status": 200,
+    "bytes": 661025,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "last_modified": null,
+    "etag": null,
+    "sha256": "7fa468a434bdd1b208c0b0f52a0598e116ddf1d5d28173314bf8a9148a6e4076",
+    "feature_collection": "buurten"
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/buurten/items?crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=EW8%7Cs5M-TA&f=json&gemeentecode=GM0363&limit=100",
+    "retrieved_utc": "2026-11-25T08:20:19.927775+00:00",
+    "status": 200,
+    "bytes": 263202,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "last_modified": null,
+    "etag": null,
+    "sha256": "a43dd039d48ef48f79d81fa72829ead9c863758577a91502576909c798b0dd71",
+    "feature_collection": "buurten"
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/buurten/items?crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=EdM%7Cs5M-TA&f=json&gemeentecode=GM0363&limit=100",
+    "retrieved_utc": "2026-11-25T08:20:20.042050+00:00",
+    "status": 200,
+    "bytes": 286873,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "last_modified": null,
+    "etag": null,
+    "sha256": "6552eb51d59c49cd632ac9bbf305f4c4db1e3cae50ca46df0f8465f18c9009df",
+    "feature_collection": "buurten"
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/buurten/items?crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=Ejc%7Cs5M-TA&f=json&gemeentecode=GM0363&limit=100",
+    "retrieved_utc": "2026-11-25T08:20:20.243980+00:00",
+    "status": 200,
+    "bytes": 565985,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "last_modified": null,
+    "etag": null,
+    "sha256": "665fc358447011da30c51809e0fd500375b0da8ba39233fa82d394c32302ba4f",
+    "feature_collection": "buurten"
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/buurten/items?crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=Eps%7Cs5M-TA&f=json&gemeentecode=GM0363&limit=100",
+    "retrieved_utc": "2026-11-25T08:20:20.458847+00:00",
+    "status": 200,
+    "bytes": 677639,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "last_modified": null,
+    "etag": null,
+    "sha256": "f55dc561e792e3688dfce35b590a79cd1b0ff743e7a8e8ec36a8632cce5c9e2d",
+    "feature_collection": "buurten"
+  },
+  {
+    "url": "https://api.pdok.nl/cbs/wijken-en-buurten-2025/ogc/v1/collections/buurten/items?crs=http%3A%2F%2Fwww.opengis.net%2Fdef%2Fcrs%2FEPSG%2F0%2F28992&cursor=Ev8%7Cs5M-TA&f=json&gemeentecode=GM0363&limit=100",
+    "retrieved_utc": "2026-11-25T08:20:20.594991+00:00",
+    "status": 200,
+    "bytes": 102817,
+    "content_crs": "<http://www.opengis.net/def/crs/EPSG/0/28992>",
+    "last_modified": null,
+    "etag": null,
+    "sha256": "9310c8eb3a7700603e514882dcefd2d7b9fedfa223b86608420fc38ed187c0f9",
+    "feature_collection": "buurten"
+  }
+]

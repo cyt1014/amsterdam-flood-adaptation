@@ -105,7 +105,7 @@ def validate(counts, codes, data):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data-dir", type=Path, default=WEBSITE.parent / "data")
+    parser.add_argument("--data-dir", type=Path, default=WEBSITE / "analysis/data")
     args = parser.parse_args()
     counts, codes = aggregate(args.data_dir)
     validate(counts, codes, args.data_dir)

@@ -1,0 +1,26 @@
+﻿field,original_api_field,storage_type,unit_or_role,description_zh,source_schema
+aantal_verblijfsobjecten,True,nullable integer,count,API 返回的关联使用单元数量，不等于住户或人口数量,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+bouwjaar,True,nullable integer,year,建造年份；0、过早及未来年份保留并标记核查,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+documentdatum,True,nullable string,date,原始文书日期，不是数据快照时间或保证的最近更新日期,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+documentnummer,True,nullable string,identifier,原始文书编号,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+gebruiksdoel,True,nullable string,multiple categories,原始逗号分隔用途组合；由关联使用单元汇总，不简化为单一用途,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+geconstateerd,True,nullable string,flag,原始已发现标识；不据此改变状态,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+identificatie,True,string,identifier,BAG Pand 标识；16 位字符串，保留前导零,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+rdf_seealso,True,nullable string,URI,原始 BAG linked-data URI,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+status,True,string,category,API 返回的原始建筑生命周期状态；不按状态删除,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+verblijfsobject,True,nullable JSON array text,URI list,原始关系 URI 数组以 JSON 文本无损保存；null 保持 null,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+pdok_feature_id,False,string,UUID,原始 GeoJSON feature.id；PDOK UUID，与 BAG identificatie 分开保存,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+source_properties_json,False,JSON object text,source snapshot,全部原始 properties 的 JSON；保留数组、null、类型供追溯,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_gebruiksdoelen_json,False,JSON array text,categories,原始逗号分隔用途的列表形式；保留所有用途,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_gebruiksdoel_count,False,integer,count,用途标签数量，0 表示没有用途标签，不能当作非住宅分类,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_relation_count,False,integer,count,原始 verblijfsobject 关系数组元素数,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+geometry,True,Polygon/MultiPolygon,EPSG:28992; metre,原始完整建筑轮廓，不裁切、不缓冲、不修复,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_area_m2,False,real,m2,完整建筑轮廓平面面积；仅数据质量检查,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_geometry_valid,False,boolean,flag,OGC 几何有效性检查结果,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_geometry_empty,False,boolean,flag,几何为空检查结果,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_city_fully_covered,False,boolean,flag,完整轮廓是否被市界水陆并集覆盖,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_city_overlap_m2,False,real,m2,与市界的相交面积，仅用于边界质量诊断；不改变轮廓,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_city_touch_only,False,boolean,flag,与市界相接但面积交集为零,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_buurtcodes_json,False,JSON array text,identifier list,相交的 CBS 2025 Buurt 代码，允许跨界多匹配,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_buurt_match_count,False,integer,count,相交 Buurt 数量；不是唯一归属分配,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
+qa_intersects_weesp,False,boolean,flag,是否与 Weesp 的 CBS Buurt 集合相交，仅覆盖核查,https://api.pdok.nl/kadaster/bag/ogc/v2/collections/pand/schema?f=json
