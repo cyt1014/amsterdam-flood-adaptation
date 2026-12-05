@@ -21,18 +21,25 @@
     "text": "04.2 Integrated Adaptation Priority\nFilter the table by priority type, or select a neighborhood on the map or in the table to highlight it in both. The table reports the number of highly exposed buildings to describe the scale of potential work.\n\n\n\nFIG. 04.02 — INTEGRATED ADAPTATION PRIORITIES\n\nThe nine integrated priorities include four neighborhoods in Burgwallen-Nieuwe Zijde and two in Museumkwartier. Exposure-based priorities include parts of Jordaan and Nieuwmarkt/Lastage. Hazard-based priorities are more dispersed, reaching Slotermeer-Noordoost, IJplein/Vogelbuurt, southeastern Amsterdam and Weesp. The patterns point to different locations for building protection, surface-water interventions and community support."
   },
   {
-    "objectID": "priority.html#planning-recommendations",
-    "href": "priority.html#planning-recommendations",
+    "objectID": "priority.html#conclusion",
+    "href": "priority.html#conclusion",
     "title": "Integrated Adaptation Priority",
-    "section": "04.3 Planning Recommendations",
-    "text": "04.3 Planning Recommendations\n\n\nIntegrated Priority\nCoordinate drainage and surface-water storage with building-level protection. Pair physical improvements with accessible warnings, emergency assistance and targeted recovery support.\n\n\nExposure-based Priority Only\nAssess building entrances, ground floors and critical services for flood protection. Provide practical advice, retrofit assistance and recovery support to residents and building owners.\n\n\nHazard-based Priority Only\nInvestigate drainage bottlenecks, surface-water storage and safe routes through public space. Work with residents to identify access and mobility needs and plan emergency assistance."
+    "section": "04.3 Conclusion",
+    "text": "04.3 Conclusion\nAmsterdam can identify where to investigate pluvial flood adaptation by considering flood hazard, building exposure and social vulnerability together. A hazard-only screen would overlook some neighborhoods with high building exposure. Including building exposure brings these neighborhoods into consideration, while social vulnerability identifies where physical measures may need to be paired with additional support for flood preparedness, response and recovery.\nThe assessment identifies 43 priority neighborhoods where high or very high social vulnerability coincides with high flood hazard, high building exposure or both. The physical indicators guide where to investigate surface-water management, building protection or a coordinated response."
   },
   {
-    "objectID": "priority.html#limitations",
-    "href": "priority.html#limitations",
+    "objectID": "priority.html#planning-implications",
+    "href": "priority.html#planning-implications",
     "title": "Integrated Adaptation Priority",
-    "section": "04.4 Limitations",
-    "text": "04.4 Limitations\nPriorities depend on a single rainfall scenario, two relative P80 cutoffs and the existing SVI classes. Missing FCAB scores and incomplete social data limit the assessment. Site investigations and community consultation are needed before choosing interventions.\n\nPrevious Chapter — Social Vulnerability\nView the classification rules"
+    "section": "04.4 Planning Implications",
+    "text": "04.4 Planning Implications\n\n\nIntegrated Priority\nAssess surface-water flow paths, drainage and storage alongside building entry points. Coordinate public-space and building-level measures where site findings support both, and plan resident support alongside the physical work.\n\n\nExposure-based Priority Only\nStart with entrances, ground floors and building uses that may need protection. Use confirmed exposure counts to gauge the scale of the assessment, and check heritage constraints where older buildings are involved.\n\n\nHazard-based Priority Only\nCheck where water collects or flows through streets and public spaces. Investigate drainage and temporary storage options, and assess whether ponding could disrupt access to homes or essential services.\n\n\n\nSocial Equity Across Priority Areas\nUse the underlying age and poverty indicators to guide conversations with residents. Ask who can receive and act on flood warnings, who may need help during or after a flood, and whether tenants and households with limited resources can access retrofit or recovery assistance. Consider who would benefit from each measure and who would bear its cost."
+  },
+  {
+    "objectID": "priority.html#scope-and-limitations",
+    "href": "priority.html#scope-and-limitations",
+    "title": "Integrated Adaptation Priority",
+    "section": "04.5 Scope and Limitations",
+    "text": "04.5 Scope and Limitations\n\nData Limitations\nRaster gaps and missing FCAB scores limit interpretation of the physical indicators. Missing social data leave some neighborhoods without a complete classification. Use the available physical indicators to flag areas for follow-up where warranted.\n\n\nMethodological Limitations\nThe assessment uses relative neighborhood thresholds and one modeled rainfall event of 70 mm in one hour. The final combined classification has yet to undergo a full sensitivity analysis across alternative thresholds and indicator weights. Estimating annual flood probability, indoor damage or the number of residents directly exposed requires additional evidence.\n\n\nImplementation Considerations\nUse site surveys and available records of past flooding to check drainage, building entry points and access to essential services. Consult residents and service providers, then compare feasible measures by expected benefit, cost and maintenance needs.\n\nPrevious Chapter — Social Vulnerability\nView the classification rules"
   },
   {
     "objectID": "exposure.html",
